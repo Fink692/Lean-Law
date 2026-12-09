@@ -1,0 +1,157 @@
+{
+  "schema": "canada-law-release/v1",
+  "status": "passed",
+  "retrieved_date": "2026-12-08",
+  "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+  "archives": [
+    {
+      "schema": "canada-law-archive-receipt/v1",
+      "status": "passed",
+      "archive": "canada-federal-law-project.zip",
+      "sha256": "40481dcce07f20a0ac1db6bc63eca5009befad57e51754b8f0d2573904b22e96",
+      "archive_bytes": 181299082,
+      "files": 4920,
+      "uncompressed_bytes": 860426421,
+      "crc_check": "passed",
+      "embedded_manifest": "PROJECT_MANIFEST.json"
+    },
+    {
+      "schema": "canada-law-archive-receipt/v1",
+      "status": "passed",
+      "archive": "canada-federal-law-data.zip",
+      "sha256": "16efa7b2e9688729194eb9a7b6b93c8975fa7ecc624673eed36d760df532adb9",
+      "archive_bytes": 442085683,
+      "files": 15705,
+      "uncompressed_bytes": 2645566625,
+      "crc_check": "passed",
+      "embedded_manifest": "DATA_MANIFEST.json"
+    }
+  ],
+  "verification": {
+    "schema": "canada-law-release-verification/v1",
+    "status": "passed",
+    "verified_at_utc": "2026-12-08T17:11:28.457720+00:00",
+    "checks": {
+      "official_snapshot": {
+        "revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+        "files": 15689
+      },
+      "database": {
+        "sha256": "feefda37dd3b9814a52da7e4538755577caa2c15c85cd78fceb0f382b945b076",
+        "counts": {
+          "documents": 11754,
+          "nodes": 1622594,
+          "refs": 451066,
+          "findings": 4921
+        },
+        "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+        "quick_check": "ok"
+      },
+      "source_evidence": {
+        "status": "passed",
+        "database_source_files": 15690,
+        "reviewed_cases": 5,
+        "reviewed_node_records": 12,
+        "gazette_pdfs": 2,
+        "bill_source_documents": 2
+      },
+      "core_lean": {
+        "status": "passed",
+        "named_declarations": 28,
+        "receipt_sha256": "561c14c143c0854d6308e624d2446d5be76161f99ec25b586cf2f6bb81f3d090"
+      },
+      "full_corpus_lean": {
+        "status": "passed",
+        "modules": 4794,
+        "verified_counts": {
+          "nodes": 1622594,
+          "documents": 11754,
+          "references": 451066,
+          "certified_explicit_references": 144527,
+          "certified_inferred_references": 138914
+        },
+        "receipt_sha256": "ba731200dad5391de99bb0866f4d6bf0b9197722e53a9acaa625448a8d56ca42"
+      },
+      "supplemental_proofs": {
+        "arithmetic": {
+          "status": "passed",
+          "proof_count": 4,
+          "receipt_sha256": "da898353f445532b8927864f38a2803ac37943357017e947d2c597ad5523c0ab"
+        },
+        "designations": {
+          "status": "passed",
+          "proof_count": 5,
+          "receipt_sha256": "ac5d1d330ceaabcbfecda632a2f08cfd3c5063e32492b8aa3e61b03cef4aba4e"
+        }
+      },
+      "bill_demonstrations": {
+        "status": "passed",
+        "projection": {
+          "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+          "documents": 11754,
+          "section_identifiers": 244682,
+          "document_sentinels": 11754,
+          "included_reference_records": 133360,
+          "omitted_reference_records": {
+            "reference_not_uniquely_resolved_to_present_target": 306539,
+            "source_outside_main_body_or_enacting_order": 11155,
+            "unsupported_containing_section": 12
+          },
+          "duplicate_section_identifiers": [
+            {
+              "document": "eng:act:N-16.62",
+              "section": "15.1"
+            },
+            {
+              "document": "fra:act:N-16.62",
+              "section": "15.1"
+            }
+          ],
+          "granularity": "containing section, with explicit $document sentinels for instrument-level links",
+          "limitations": [
+            "Does not lint paragraph/subsection removals inside a surviving section.",
+            "Only uniquely resolved present-target references from supported contexts are projected.",
+            "An incoming citation can retain a valid section number while its legal meaning changes.",
+            "No arbitrary bill-prose parsing, historical baseline replay or legal validity conclusion."
+          ]
+        },
+        "introduced_missing_references": {
+          "c213_full_snapshot_result.json": 0,
+          "full_snapshot_synthetic_repeal_result.json": 19,
+          "full_snapshot_synthetic_repaired_result.json": 0
+        }
+      },
+      "python_tests": {
+        "status": "passed",
+        "python": "3.12.16",
+        "tests_run": 114,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "verified_at_utc": "2026-12-08T17:11:37.484836+00:00"
+      }
+    }
+  },
+  "scope": "Canadian federal source snapshot, structural Lean encoding and reference-target certificates, source-reviewed publication anomalies, explicit finite-model logic and normalized bill linting. Not complete semantic formalization of Canadian law.",
+  "report_source_files": [
+    {
+      "name": "CANADA_FEDERAL_LAW_REPORT.pdf",
+      "project_path": "output/pdf/CANADA_FEDERAL_LAW_REPORT.pdf",
+      "bytes": 78609,
+      "sha256": "fbed183c1ccca5cdd1197897fc284beb42fbbf8f879234542f641db0476ce364"
+    },
+    {
+      "name": "CANADA_LAW_EXPLORER.html",
+      "project_path": "results/CANADA_LAW_EXPLORER.html",
+      "bytes": 10749779,
+      "sha256": "fd0c26eb4b5bc86d27f8db79320ee315f9e71be1b30ee9485ebd384a2ba25583"
+    },
+    {
+      "name": "CANADA_LAW_REPORT.md",
+      "project_path": "results/CANADA_LAW_REPORT.md",
+      "bytes": 11558,
+      "sha256": "ccaa0aee73af4209781bfd1ea6f7908037945cc4cd9e5a28cf114aa17ebaa66c"
+    }
+  ],
+  "hash_scope": "Archive hashes identify the delivered ZIP files. Report hashes identify the original render and source files inside the project ZIP; separately delivered report containers may carry additional delivery metadata."
+}

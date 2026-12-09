@@ -1,0 +1,483 @@
+{
+  "schema": "canada-law-substantive-review-verification/v1",
+  "status": "passed",
+  "review_date": "2026-12-08",
+  "verified_at_utc": "2026-12-08T20:21:38.604700+00:00",
+  "mode": "corpus-and-models",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "verifier_sha256": "225b11f34b126dde0a54261335940e6fa28b627cc1b171e5cf3ea1c77ba17a58",
+  "source_verifiers": [
+    {
+      "verifier": "numeric/verify_models.py",
+      "exit_code": 0,
+      "output": "{\"status\": \"passed\", \"proof_count\": 19, \"axioms_found\": [\"Quot.sound\", \"propext\"], \"receipt\": \"/workspace/scratch/5634de0eb24e/canada-law/semantic_review/numeric/verification_receipt.json\", \"seconds\": 2.891}"
+    },
+    {
+      "verifier": "numeric/tax112/verify_models.py",
+      "exit_code": 0,
+      "output": "{\"status\": \"passed\", \"proof_count\": 15, \"axioms_found\": [], \"receipt\": \"/workspace/scratch/5634de0eb24e/canada-law/semantic_review/numeric/tax112/verification_receipt.json\", \"seconds\": 4.981}"
+    },
+    {
+      "verifier": "bilingual/verify_tobacco.py",
+      "exit_code": 0,
+      "output": "{\"status\": \"passed\", \"theorems\": 11, \"frozen_nodes_checked\": 2, \"evidence_files_checked\": 7}"
+    },
+    {
+      "verifier": "bilingual/verify_accessible.py",
+      "exit_code": 0,
+      "output": "{\"status\": \"passed\", \"theorems\": 10, \"frozen_nodes_checked\": 16, \"evidence_files_checked\": 13}"
+    }
+  ],
+  "root_source_bindings": {
+    "selected_node_records": 396,
+    "database_comparison": true,
+    "retained_files_checked": 20,
+    "files_sha256": {
+      "root/crown_leases/evidence/F-11.xml": "0d3ee418f8bea52e9e4fb728716b55a04f9bc34551b121ee5910f1b08742876d",
+      "root/crown_leases/evidence/SOR-95-226.xml": "a2131b09f6f9de90e13f15eff05de19e1a8b8e3cde31ab1dfd0bd8caacdaf97f",
+      "root/crown_leases/evidence/treasury-board-2026-plan.html": "0e16740ca65d3c91af3108de8352359418c2fe13deb3575451713a69dd0b7af5",
+      "root/crown_leases/evidence/treasury-board-red-tape-review.html": "f01d1a48036fa90eea60e88502520d55eee21dd58ae9bdd0ef904916b6ed8a06",
+      "root/crown_leases/evidence/introducing-amendment-2009.html": "ae2f8b441986f7fd453d354fcc070fad297bd7486b22c30bc16f3dce0d6309c9",
+      "root/crown_leases/evidence/crown-corporation-regulations-current.html": "0aec34391c5d01d2f3195a2588960eec5e1a5648602c2065a27d5de3b3e122a4",
+      "root/crown_leases/evidence/financial-administration-act-99-current.html": "011fa2f5cc9c565093322aeca191c5b629626e30d6fdd765b2e0473026a168a5",
+      "root/pension_elections/evidence/eng-P-36.xml": "b7121e1de25771fc8e999d526e9c741939ba9acb7640db997a3e6a2f4c748a63",
+      "root/pension_elections/evidence/fra-P-36.xml": "c10aa2bdb9688eee734b2296c78cb7e3eddc5c5927c2527754bd73152f83a4d9",
+      "root/pension_elections/evidence/eng-C.R.C.,_c._1358.xml": "92143eff87741c505bb2453ad88d9cbbf5871271025c71d17a0e6873c05a012d",
+      "root/pension_elections/evidence/fra-C.R.C.,_ch._1358.xml": "68d877647cdff66009682c805f1b66088774b6ab2f177744b93f23efdf65dc16",
+      "root/pension_elections/evidence/enacting-law-2000-c12.pdf": "26d4cb001fc67af2f563fd6ac5b491f383b3d32044a7212b90469ef699a4ad3f",
+      "root/pension_elections/evidence/commencement-gazette-2012-01-04.pdf": "0db82b5eb6c3e2c4438c8a95df7436bb9dbebeb4ac92205461f67c3af530e040",
+      "root/pension_elections/evidence/commencement-order-SI-2011-118.html": "9aceb562b801f5db1012f369275b4c135f2ca02d184d90d0f7b7bb7f4e1bec65",
+      "root/pension_elections/evidence/pssa-section13-1-current.html": "12f4042537f245443bb5b2365484e5420d44042e619e07d251b5acbe9649a6b1",
+      "root/pension_elections/evidence/pssa-section13-1-before-expansion.html": "0a65292faec40a9c5ef5a8bb4a5dbe425815ee05b44cde460af101a0797f7a7c",
+      "root/pension_elections/evidence/pssr-current.html": "c195a153678fdb52ffccbb5b47f1b522a16ac647e417610719a5fee8b59344da",
+      "root/pension_elections/evidence/official-retirement-examples.html": "8852ac0a5b3379d7383feffbeacf9ae31e873a414f40576aec6c5e82b8ffc5f8",
+      "root/pension_elections/evidence/treasury-board-2026-plan.html": "0e16740ca65d3c91af3108de8352359418c2fe13deb3575451713a69dd0b7af5",
+      "root/pension_elections/evidence/treasury-board-red-tape-review.html": "f01d1a48036fa90eea60e88502520d55eee21dd58ae9bdd0ef904916b6ed8a06"
+    }
+  },
+  "module_count": 8,
+  "theorem_count": 75,
+  "axiom_free_theorem_count": 61,
+  "axioms_found": [
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "source": "bilingual/AccessibleReference.lean",
+      "source_sha256": "758ca01e3981533cbbf5c42c7c317a7e4e17ba4d3dc726e524bd5453cc4cba2a",
+      "exit_code": 0,
+      "theorem_count": 10,
+      "log": ".verification/logs/bilingual/AccessibleReference.log",
+      "log_sha256": "7b3c8a9ffacd92f68025a5cc83a7b9e87a0036b423165829a43eec4c8b04a580",
+      "declarations": [
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.first_reading_reference_resolves",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.committee_reference_is_missing_in_reviewed_draft",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.current_english_reference_is_missing",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.current_french_reference_resolves",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.current_literal_targets_differ",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.original_and_french_targets_agree",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.hypothetical_repair_restores_current_target",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.hypothetical_repair_matches_french",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.english_target_section_has_different_subject",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.AccessibleReference.french_target_section_has_plan_subject",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "source": "bilingual/TobaccoRates.lean",
+      "source_sha256": "d8e137419858d322f45a26cb4bf27399faf0174bd949da8e0c16134789034f6f",
+      "exit_code": 0,
+      "theorem_count": 11,
+      "log": ".verification/logs/bilingual/TobaccoRates.log",
+      "log_sha256": "6b841219a3d88cbc43613b25eaf5c69e785fae57eedc59e2cab2f03a99630b30",
+      "declarations": [
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.dollar_cent_conversion",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.english_rate_conversion",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.french_rate_conversion",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.tenfold_rate",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.tenfold_total",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.every_positive_quantity_differs",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.thousand_pounds_english_is_25_dollars",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.thousand_pounds_french_is_250_cents",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.zero_quantity_equal_negative_control",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.original_rates_equal_negative_control",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.TobaccoRates.original_totals_equal_negative_control",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "source": "numeric/lean/SelectedSources.lean",
+      "source_sha256": "39837f272a766982483bed27ee08ec3964b673e0cc48691491613f511f8dffa5",
+      "exit_code": 0,
+      "theorem_count": 0,
+      "log": ".verification/logs/numeric/lean/SelectedSources.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "declarations": []
+    },
+    {
+      "source": "numeric/tax112/lean/Tax112Sources.lean",
+      "source_sha256": "dc0b16906356b957b6df9022581872cef53afe97f42bf6cea9217c4f8c8d378a",
+      "exit_code": 0,
+      "theorem_count": 0,
+      "log": ".verification/logs/numeric/tax112/lean/Tax112Sources.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "declarations": []
+    },
+    {
+      "source": "root/crown_leases/CrownLeaseRoutes.lean",
+      "source_sha256": "36d6607c9ecee5bd7ee0a79c4c7bb7b078881c190f1cf0811cc0f7c5bad763f0",
+      "exit_code": 0,
+      "theorem_count": 10,
+      "log": ".verification/logs/root/crown_leases/CrownLeaseRoutes.log",
+      "log_sha256": "928e828a952eddd8f6d274a721ca96dc7ef0d0b4da269772b548a7b8d13bddf2",
+      "declarations": [
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.valueDoesNotFillTheLeaseRoute",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.oneDollarDispositionHasARoute",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.oneDollarLeaseLacksThatRoute",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.gicApprovalResolvesLeaseGate",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.specificStatutoryPowerResolvesLeaseGate",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.exemptionResolvesLeaseGate",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairSuppliesMissingRoute",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsUpperLimit",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsRiskCondition",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsPlanCondition",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "source": "root/pension_elections/PensionElection.lean",
+      "source_sha256": "548a2f168b38bc895568f129316e696f7f8b327ee2e2dc82b81343c5a35c1a93",
+      "exit_code": 0,
+      "theorem_count": 10,
+      "log": ".verification/logs/root/pension_elections/PensionElection.log",
+      "log_sha256": "e04317fab7231e2525b1711b37db616ea4b9bd0a9b5f1177becce11514f97c8d",
+      "declarations": [
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.originalRelationshipBranchHasNoGap",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.expandedBranchExposesOneGap",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.oneYearCommonLawRelationshipIsStatutorilyIncluded",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.unmarriedPartnerCannotTruthfullySupplyEitherMarriageProof",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.missingCertificateSubstituteDoesNotSupplyAMissingMarriage",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.marriedCasePassesThisEvidenceGate",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.underOneYearIsNotAnEligibleMissingBranch",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairClosesThisGap",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnderOneYear",
+          "axioms": []
+        },
+        {
+          "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnrelatedPerson",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "source": "numeric/lean/ReviewModels.lean",
+      "source_sha256": "926d1d908b3cb808877647b16a04b09548461bec15f08dbef374a8ea053e7a6b",
+      "exit_code": 0,
+      "theorem_count": 19,
+      "log": ".verification/logs/numeric/lean/ReviewModels.log",
+      "log_sha256": "5d8a1f3afb3508d050cc96b6ee205eaba95b736dc2f25aca35f6dacb6b657610",
+      "declarations": [
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.englishSourceYear",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.frenchSourceYear",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.selectedSourceYearsDiffer",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.raw2020Witness",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.common2021Feasible",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.raw2021Equivalent",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.TrailerDormancy.suspensionRemovesSelectedBreach",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.countMultiplierExact",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.electricNumeratorsZero",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.averageDenominatorsPositive",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.homogeneousStandard",
+          "axioms": []
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.oldFormulaExact",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.correctedFormulaExact",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.correctionHasMultiplierEffect",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.correctedCreditsStrictlyGreater",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.HistoricalEV.zeroAverageCannotChangeOldResult",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.OBPSUnresolved.zeroReportUndefined",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.OBPSUnresolved.positiveReportDefined",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "SemanticReview.Numeric.OBPSUnresolved.omittedTenThousandWitness",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "numeric/tax112/lean/Tax112Model.lean",
+      "source_sha256": "074a5428320b50d02e92480fed1ba5c03ca28b866f12307b8bb20d596849a849",
+      "exit_code": 0,
+      "theorem_count": 15,
+      "log": ".verification/logs/numeric/tax112/lean/Tax112Model.log",
+      "log_sha256": "c16a5544b2369ac5262c66cfb43bd54a55b79d024eef2f9febb8395d3501bb0e",
+      "declarations": [
+        {
+          "name": "Tax112Review.englishReferenceBoundToImportedText",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.frenchReferenceBoundToImportedText",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.sameProvisionDifferentLiteralTargets",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.witnessHasValidShareCounts",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.optionWitnessHasNoActualButHasDeemedControl",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.relatedObligationExceptionsDiffer",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.selectedLiteralDenialPredicatesDiffer",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.antiAvoidanceOverrideRemovesWitnessDifference",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.absenceOf11225ScopeRemovesWitnessDifference",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.genuinelyRelatedCompaniesAgreeInThisModel",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.noOptionAndNoRelationshipAgreeInThisModel",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.statutoryOptionContingencyExceptionRemovesWitnessDifference",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.exemptShareRemovesWitnessDifference",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.independentSecuredUndertakingRemovesWitnessDifference",
+          "axioms": []
+        },
+        {
+          "name": "Tax112Review.unknownTextIsNotAssignedAMeaning",
+          "axioms": []
+        }
+      ]
+    }
+  ],
+  "trust_boundary": "Formal consequences of manually reviewed bounded models. Source authenticity, faithful legal interpretation, completeness of exceptions, adjudicative facts, and novelty are not proved by Lean.",
+  "proves_complete_canadian_law": false,
+  "proves_novel_operative_legal_contradiction": false
+}

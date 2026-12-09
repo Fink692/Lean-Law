@@ -1,0 +1,35 @@
+{
+  "schema": "canada-law-substantive-review-release/v1",
+  "review_date": "2026-12-08",
+  "verification": {
+    "status": "passed",
+    "mode": "corpus-and-models",
+    "modules": 8,
+    "theorems": 75,
+    "axiom_free_theorems": 61
+  },
+  "archive_contains": 206,
+  "archive_crc_and_manifest_validation": "passed",
+  "files": [
+    {
+      "file": "CANADA_SUBSTANTIVE_FINDINGS.md",
+      "bytes": 19346,
+      "sha256": "da70d3e0124205214997438bb9e4d5ade1a244ec0c8286e0a4399de2dd626799"
+    },
+    {
+      "file": "CANADA_LAW_POST.md",
+      "bytes": 2910,
+      "sha256": "54cc1e4f1c52feb6901db52a44943536b609ab311c7bf460b13fc2d55a3edc3e"
+    },
+    {
+      "file": "VERIFICATION.json",
+      "bytes": 18557,
+      "sha256": "7836c727b11a8bb86aa70d6b9d059e43688d6f2ee4b37bc937ffb2c7894e8945"
+    },
+    {
+      "file": "canada-law-substantive-review.zip",
+      "bytes": 88575385,
+      "sha256": "420982ffd7785a2999145f6f0852eaf30d673bbd085b95e3f9f2dcbd3a02bddd"
+    }
+  ]
+}
