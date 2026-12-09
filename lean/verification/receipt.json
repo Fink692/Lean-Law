@@ -1,0 +1,148 @@
+{
+  "verified_at_utc": "2026-12-08T16:34:53.713533+00:00",
+  "status": "passed",
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "dependency_policy": "Lean 4.19.0 standard distribution only; no external packages",
+  "named_theorems_and_regressions": 28,
+  "theorems": [
+    "CanadaLaw.mem_allWorlds",
+    "CanadaLaw.pairConflict_spec",
+    "CanadaLaw.conflict_no_compliant",
+    "CanadaLaw.hasConflict_iff",
+    "CanadaLaw.hasConflict_sound",
+    "CanadaLaw.no_conflict_compliant",
+    "CanadaLaw.hasConflict_false_iff_compliant",
+    "CanadaLaw.witnesses_sound",
+    "CanadaLaw.interval_empty_iff",
+    "CanadaLaw.interval_intersect_iff",
+    "CanadaLaw.interval_conflict_sound",
+    "CanadaLaw.interval_nonempty_witness",
+    "CanadaLaw.reference_endpoints_bounded",
+    "CanadaLaw.duplicateLabel_sound",
+    "CanadaLaw.missingLabel_sound",
+    "CanadaLaw.Synthetic.overlapping_demands_conflict",
+    "CanadaLaw.Synthetic.exception_prevents_conflict",
+    "CanadaLaw.Synthetic.explicit_priority_resolves_conflict",
+    "CanadaLaw.Synthetic.disjoint_contexts_are_consistent",
+    "CanadaLaw.Synthetic.inactive_context_is_consistent",
+    "CanadaLaw.Synthetic.fixture_witness_count",
+    "CanadaLaw.Synthetic.synthetic_numeric_conflict",
+    "CanadaLaw.Constitution.hypothetical_bill_conflict_sound",
+    "CanadaLaw.Constitution.hypothetical_seven_year_ordinary_bill_flagged",
+    "CanadaLaw.Constitution.ordinary_five_year_term_meets_selected_constraint",
+    "CanadaLaw.Constitution.exception_at_exactly_one_third_is_preserved",
+    "CanadaLaw.Constitution.opposition_above_one_third_blocks_selected_exception",
+    "CanadaLaw.Constitution.qualifying_emergency_alone_is_insufficient"
+  ],
+  "axioms_found": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_policy": "Standard Lean logical axioms only; no sorryAx, custom axioms, or native_decide assumptions",
+  "negative_proof_checks_rejected": 2,
+  "json_parser_invalid_index_rejected": true,
+  "json_roundtrip_cases_checked": 3,
+  "semantic_scope": "Finite explicit obligation/prohibition models, integer interval constraints and one manually selected section-4 model",
+  "full_canadian_law_semantics_formalized": false,
+  "source_sha256": {
+    "CanadaLaw/Logic.lean": "106044511e8ac227ccadfe140fef6e462d5f580eaf0d58ca2bd8b5c52cbe6be1",
+    "CanadaLaw/Intervals.lean": "28a14b0fcab58dd5a709a6869438dbcf9921b382b7b5fc873cab96b64a2c3d69",
+    "CanadaLaw/Structures.lean": "ff1273e872709416e7d295c7799c790affff77df305926358e6d02d57eea2433",
+    "CanadaLaw/Examples.lean": "9aad90d71a1ab5f4af8fedc9e222812c0e09fe2c61bec11ecf01b290bf7de543",
+    "CanadaLaw/Constitution.lean": "ed8a7bc9d7e0b811cc73a1301b104f78b7e3ac047e82fb3b1f8b7c201af76b16",
+    "CanadaLaw/JsonModel.lean": "acac796f4c13033b4141aaea4671b9059f2fafafbd1d017814cd617c75a1137c",
+    "CanadaLaw.lean": "6b4dcc9e4828395dca8ba84997be40cc961facbe95659f9e9700daad69d823c7",
+    "Main.lean": "a1a41360f91d6fdcea5b0395ee3b547fcf4f99f4a95b75f60ea5a58196333912",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "8921c39715830733b971dc30dbce350011c10e520947773422ee60ac45185054",
+    "verify.py": "e0963bbda27b43d1df847c76f96ca075e15c568bd5929bb2a35a527619d7cb29"
+  },
+  "commands": [
+    {
+      "command": [
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log": "verification/lean-version.txt"
+    },
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "verification/build.log"
+    },
+    {
+      "command": [
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/.lake/build/bin/canada-law-check"
+      ],
+      "exit_code": 0,
+      "log": "verification/demo-results.json"
+    },
+    {
+      "command": [
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/.lake/build/bin/canada-law-check",
+        "examples/synthetic-conflict-model.json"
+      ],
+      "exit_code": 0,
+      "log": "verification/json-model-conflict.json"
+    },
+    {
+      "command": [
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/.lake/build/bin/canada-law-check",
+        "examples/synthetic-exception-model.json"
+      ],
+      "exit_code": 0,
+      "log": "verification/json-model-exception.json"
+    },
+    {
+      "command": [
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/.lake/build/bin/canada-law-check",
+        "examples/synthetic-unsatisfiable-assumptions.json"
+      ],
+      "exit_code": 0,
+      "log": "verification/json-model-unsatisfiable.json"
+    },
+    {
+      "command": [
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/.lake/build/bin/canada-law-check",
+        "negative/out-of-range-model.json"
+      ],
+      "exit_code": 1,
+      "log": "verification/json-model-invalid.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "Audit.lean"
+      ],
+      "exit_code": 0,
+      "log": "verification/axioms.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "negative/FalseConsistency.lean"
+      ],
+      "exit_code": 1,
+      "log": "verification/negative-FalseConsistency.lean.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "negative/OutOfBoundsReference.lean"
+      ],
+      "exit_code": 1,
+      "log": "verification/negative-OutOfBoundsReference.lean.log"
+    }
+  ]
+}

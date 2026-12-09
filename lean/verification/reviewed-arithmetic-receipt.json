@@ -1,0 +1,64 @@
+{
+  "schema": "canada-law-reviewed-arithmetic-verification/v1",
+  "status": "passed",
+  "started_at_utc": "2026-12-08T16:54:26.469914+00:00",
+  "commands": [
+    {
+      "command": [
+        "/tmp/canada-law-lean-toolchain/lean-4.19.0-linux/bin/lean",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5634de0eb24e/canada-law/lean",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/tmp/canada-law-lean-toolchain/lean-4.19.0-linux/bin/lean",
+        "-o",
+        "/tmp/canada-law-arithmetic-v4wzgr37/CanadaLaw/Structures.olean",
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/CanadaLaw/Structures.lean"
+      ],
+      "cwd": "/workspace/scratch/5634de0eb24e/canada-law/lean",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/tmp/canada-law-lean-toolchain/lean-4.19.0-linux/bin/lean",
+        "-o",
+        "/tmp/canada-law-arithmetic-v4wzgr37/CanadaLaw/ReviewedArithmetic.olean",
+        "/workspace/scratch/5634de0eb24e/canada-law/lean/CanadaLaw/ReviewedArithmetic.lean"
+      ],
+      "cwd": "/workspace/scratch/5634de0eb24e/canada-law/lean",
+      "exit_code": 0
+    }
+  ],
+  "proof_count": 4,
+  "named_declarations": [
+    "CanadaLaw.ReviewedArithmetic.exact_conversion",
+    "CanadaLaw.ReviewedArithmetic.printed_thresholds_unequal",
+    "CanadaLaw.ReviewedArithmetic.distinguishing_32mm_example",
+    "CanadaLaw.ReviewedArithmetic.both_lower_bounds_are_satisfiable"
+  ],
+  "axiom_free_declarations": [
+    "CanadaLaw.ReviewedArithmetic.exact_conversion",
+    "CanadaLaw.ReviewedArithmetic.printed_thresholds_unequal",
+    "CanadaLaw.ReviewedArithmetic.distinguishing_32mm_example",
+    "CanadaLaw.ReviewedArithmetic.both_lower_bounds_are_satisfiable"
+  ],
+  "legal_interpretation_proved": false,
+  "semantic_scope": "Exact integer arithmetic for the manually reviewed printed unit thresholds.",
+  "source_sha256": {
+    "CanadaLaw/Structures.lean": "ff1273e872709416e7d295c7799c790affff77df305926358e6d02d57eea2433",
+    "CanadaLaw/ReviewedArithmetic.lean": "f13d39e80e4671f23e63a2199fb6d0a284eac0eb60343e302cdd866c388f84c5"
+  },
+  "proof_source": "CanadaLaw/ReviewedArithmetic.lean",
+  "proof_source_sha256": "f13d39e80e4671f23e63a2199fb6d0a284eac0eb60343e302cdd866c388f84c5",
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "axioms_found": [],
+  "compiler_exit_code": 0,
+  "olean_sha256": "853d2c79392ae1decbcc5bd50cd4975aa567d5dc943718d419ea9246490ebd60",
+  "dependency_olean_sha256": "b18f044fcac8f772b673085ed9c4b39fdb391b4274049c8602900f4c953f236a",
+  "completed_at_utc": "2026-12-08T16:54:27.178287+00:00",
+  "log": "verification/reviewed-arithmetic.log",
+  "log_sha256": "7d0d348b89781ce8fe5cf8552e3c4fa19d3ea4452cc7869039c81a7c4540630e"
+}

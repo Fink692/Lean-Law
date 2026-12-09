@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canada-law-audit"
+version = "0.1.0"
+description = "Pinned Canadian federal-law corpus, structural audits and Lean verification"
+requires-python = ">=3.11"
+dependencies = ["lxml==6.1.1"]
+
+[project.scripts]
+canada-law = "canadalaw.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["canadalaw*"]

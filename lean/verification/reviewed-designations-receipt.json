@@ -1,0 +1,325 @@
+{
+  "schema": "canada-law-reviewed-structures/v1",
+  "status": "passed",
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "database_sha256": "feefda37dd3b9814a52da7e4538755577caa2c15c85cd78fceb0f382b945b076",
+  "corpus_manifest_sha256": "3cd79fb1dfe4c2d8e5f9d526d789c855c53cd34c6e6a99e66676dfa462580d3f",
+  "schema_source_sha256": "41ff6cc68affc5e9b957af4f4aa5803b121c65bb14bd2d1613b6bd10289360dd",
+  "duplicate_record_witnesses": 5,
+  "proof_count": 5,
+  "named_declarations": [
+    "CanadaLaw.Corpus.Reviewed.duplicate_CA_55b443a03a64855f",
+    "CanadaLaw.Corpus.Reviewed.duplicate_CA_5955a82d9fd68884",
+    "CanadaLaw.Corpus.Reviewed.duplicate_CA_5a724e2839dc49c1",
+    "CanadaLaw.Corpus.Reviewed.duplicate_CA_9ba0507b3fdc2be6",
+    "CanadaLaw.Corpus.Reviewed.duplicate_CA_a8bdddcadad99d50"
+  ],
+  "source_sha256": {
+    "reviewed/CA_55b443a03a64855f.lean": "2c6332a60966abbdfce20d24229c64b1c0646f33fc86cd70a936e69b30f363ef",
+    "reviewed/CA_5955a82d9fd68884.lean": "692f13e1f469aba171d641ffa2f2ba680107d6c89c916f4be0e10f13e69133a1",
+    "reviewed/CA_5a724e2839dc49c1.lean": "b8e8ce5cec919fcb6ec89e492c414b8165c43c7205b19be23c18e7207443bfc1",
+    "reviewed/CA_9ba0507b3fdc2be6.lean": "7c414c595449524a05fc33a927ff5cf54fb5592e8ab047ecf9e37c206199bbdc",
+    "reviewed/CA_a8bdddcadad99d50.lean": "f7f5bdc4493371eaa08d843aeb0c7e773e037514b72bcbd27c58ba134dde5893"
+  },
+  "claims": "Distinct imported nodes share document, nonzero parent, kind, raw label and canonical citation, with distinct imported text. No legal contradiction is asserted.",
+  "proofs": [
+    {
+      "module": "reviewed.CA_55b443a03a64855f",
+      "source": "reviewed/CA_55b443a03a64855f.lean",
+      "source_sha256": "2c6332a60966abbdfce20d24229c64b1c0646f33fc86cd70a936e69b30f363ef",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.23,
+      "olean_sha256": "8764ffb8c850ce60c25602db6b4c6de8e3d62ef81eac8306d1992c7cb0b3d5ce",
+      "finding_id": "CA-55b443a03a64855f",
+      "source_review_id": "CA-REVIEW-004",
+      "node_ids": [
+        161454,
+        161455
+      ],
+      "nodes": [
+        {
+          "node_id": 161454,
+          "doc_id": "eng:act:F-11.4",
+          "parent_id": 161453,
+          "kind": "Subparagraph",
+          "label": "(ii)",
+          "citation": "5(2)(b)(ii)",
+          "text_sha256": "c870488b129f724cacdaf574ed23392fb3f65f5173f7c8d742b8eb243596eeb0",
+          "source_xpath": "/Statute[1]/Body[1]/Section[5]/Subsection[2]/Paragraph[2]/Subparagraph[1]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-11.4/FullText.html",
+          "source_path": "eng/acts/F-11.4.xml",
+          "source_sha256": "b81ab5eb071dd8e21cb0d481b50dac6a0368b754a03707528bd0a29a73fe2a8a",
+          "title": "Financial Institutions Depositors Compensation Act"
+        },
+        {
+          "node_id": 161455,
+          "doc_id": "eng:act:F-11.4",
+          "parent_id": 161453,
+          "kind": "Subparagraph",
+          "label": "(ii)",
+          "citation": "5(2)(b)(ii)",
+          "text_sha256": "4e0671d79e563ed075b80d454b5d1a4991a72564dcda744af19f036ee21f3cf4",
+          "source_xpath": "/Statute[1]/Body[1]/Section[5]/Subsection[2]/Paragraph[2]/Subparagraph[2]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-11.4/FullText.html",
+          "source_path": "eng/acts/F-11.4.xml",
+          "source_sha256": "b81ab5eb071dd8e21cb0d481b50dac6a0368b754a03707528bd0a29a73fe2a8a",
+          "title": "Financial Institutions Depositors Compensation Act"
+        }
+      ],
+      "theorem": "CanadaLaw.Corpus.Reviewed.duplicate_CA_55b443a03a64855f"
+    },
+    {
+      "module": "reviewed.CA_5955a82d9fd68884",
+      "source": "reviewed/CA_5955a82d9fd68884.lean",
+      "source_sha256": "692f13e1f469aba171d641ffa2f2ba680107d6c89c916f4be0e10f13e69133a1",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.164,
+      "olean_sha256": "07175e794adf07c365c32b1701e0e28e81cd025c7eff2e8f1ad9f100f6e30a55",
+      "finding_id": "CA-5955a82d9fd68884",
+      "source_review_id": "CA-REVIEW-001",
+      "node_ids": [
+        897796,
+        897797
+      ],
+      "nodes": [
+        {
+          "node_id": 897796,
+          "doc_id": "fra:act:C-46",
+          "parent_id": 897791,
+          "kind": "Paragraph",
+          "label": "e)",
+          "citation": "84(1){Definition:arme à feu prohibée}(e)",
+          "text_sha256": "5d0d630a5eff938c5f45c4daf1ceb0d9551d7760978d7e8b97cc391d2bb2a1f9",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[5]/Paragraph[5]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html",
+          "source_path": "fra/lois/C-46.xml",
+          "source_sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+          "title": "Code criminel"
+        },
+        {
+          "node_id": 897797,
+          "doc_id": "fra:act:C-46",
+          "parent_id": 897791,
+          "kind": "Paragraph",
+          "label": "e)",
+          "citation": "84(1){Definition:arme à feu prohibée}(e)",
+          "text_sha256": "83a5609797e978ee75c7027372319efb972a9cdddbb8eaca02087f746ae0f58c",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[5]/Paragraph[6]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html",
+          "source_path": "fra/lois/C-46.xml",
+          "source_sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+          "title": "Code criminel"
+        }
+      ],
+      "theorem": "CanadaLaw.Corpus.Reviewed.duplicate_CA_5955a82d9fd68884"
+    },
+    {
+      "module": "reviewed.CA_5a724e2839dc49c1",
+      "source": "reviewed/CA_5a724e2839dc49c1.lean",
+      "source_sha256": "b8e8ce5cec919fcb6ec89e492c414b8165c43c7205b19be23c18e7207443bfc1",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.151,
+      "olean_sha256": "81bf84bd6b0bddfb522e1620889bf1aba369211b79b9802b36e7a6c25539a50a",
+      "finding_id": "CA-5a724e2839dc49c1",
+      "source_review_id": "CA-REVIEW-005",
+      "node_ids": [
+        560274,
+        560275
+      ],
+      "nodes": [
+        {
+          "node_id": 560274,
+          "doc_id": "eng:regulation:SOR-2010-151",
+          "parent_id": 560271,
+          "kind": "Paragraph",
+          "label": "(c)",
+          "citation": "26{Definition:motor vehicle}(c)",
+          "text_sha256": "a2894b42fba24e0f71e6b70311d2518735a3b08c22356a0bee894249beb0d907",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[38]/Definition[6]/Paragraph[3]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-151/FullText.html",
+          "source_path": "eng/regulations/SOR-2010-151.xml",
+          "source_sha256": "5f6698963b79aadb7bf32fa9c1909dead00db8be1a150ed2f85fa64f4cd6e893",
+          "title": "New Harmonized Value-added Tax System Regulations, No. 2"
+        },
+        {
+          "node_id": 560275,
+          "doc_id": "eng:regulation:SOR-2010-151",
+          "parent_id": 560271,
+          "kind": "Paragraph",
+          "label": "(c)",
+          "citation": "26{Definition:motor vehicle}(c)",
+          "text_sha256": "9bfa52d5fb7804112ec0b3ad1588e95e0f41c68f89af9f859b60b71f6ed99576",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[38]/Definition[6]/Paragraph[4]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-151/FullText.html",
+          "source_path": "eng/regulations/SOR-2010-151.xml",
+          "source_sha256": "5f6698963b79aadb7bf32fa9c1909dead00db8be1a150ed2f85fa64f4cd6e893",
+          "title": "New Harmonized Value-added Tax System Regulations, No. 2"
+        }
+      ],
+      "theorem": "CanadaLaw.Corpus.Reviewed.duplicate_CA_5a724e2839dc49c1"
+    },
+    {
+      "module": "reviewed.CA_9ba0507b3fdc2be6",
+      "source": "reviewed/CA_9ba0507b3fdc2be6.lean",
+      "source_sha256": "7c414c595449524a05fc33a927ff5cf54fb5592e8ab047ecf9e37c206199bbdc",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.127,
+      "olean_sha256": "7f595c412b45e2c4724bbf87d66073e9132711c6ba4f152cb688f26ec9e83e22",
+      "finding_id": "CA-9ba0507b3fdc2be6",
+      "source_review_id": "CA-REVIEW-002",
+      "node_ids": [
+        802112,
+        802113
+      ],
+      "nodes": [
+        {
+          "node_id": 802112,
+          "doc_id": "eng:regulation:SOR-98-129",
+          "parent_id": 802108,
+          "kind": "Subparagraph",
+          "label": "(iv)",
+          "citation": "3(b)(iv)",
+          "text_sha256": "987fcb203b21bed333e53539cb4616508777de79e25553ae4308fd78e1991492",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[3]/Paragraph[2]/Subparagraph[4]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-129/FullText.html",
+          "source_path": "eng/regulations/SOR-98-129.xml",
+          "source_sha256": "b26dccc1eed56be5a022a27c0a4fb0ea0319983514fca740642580bc45b2827d",
+          "title": "Electronic Payments Regulations"
+        },
+        {
+          "node_id": 802113,
+          "doc_id": "eng:regulation:SOR-98-129",
+          "parent_id": 802108,
+          "kind": "Subparagraph",
+          "label": "(iv)",
+          "citation": "3(b)(iv)",
+          "text_sha256": "3bd16d81f5950ec17b03afd3f1114c1907c1bed7eee05c2f33a0d96564fbcd95",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[3]/Paragraph[2]/Subparagraph[5]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-129/FullText.html",
+          "source_path": "eng/regulations/SOR-98-129.xml",
+          "source_sha256": "b26dccc1eed56be5a022a27c0a4fb0ea0319983514fca740642580bc45b2827d",
+          "title": "Electronic Payments Regulations"
+        }
+      ],
+      "theorem": "CanadaLaw.Corpus.Reviewed.duplicate_CA_9ba0507b3fdc2be6"
+    },
+    {
+      "module": "reviewed.CA_a8bdddcadad99d50",
+      "source": "reviewed/CA_a8bdddcadad99d50.lean",
+      "source_sha256": "f7f5bdc4493371eaa08d843aeb0c7e773e037514b72bcbd27c58ba134dde5893",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "olean_sha256": "648e4b7a7af448377a094fd1e8c72d07b018fa2a2065ad54f01fcb9795cbc868",
+      "finding_id": "CA-a8bdddcadad99d50",
+      "source_review_id": "CA-REVIEW-001",
+      "node_ids": [
+        85656,
+        85657
+      ],
+      "nodes": [
+        {
+          "node_id": 85656,
+          "doc_id": "eng:act:C-46",
+          "parent_id": 85647,
+          "kind": "Paragraph",
+          "label": "(e)",
+          "citation": "84(1){Definition:prohibited firearm}(e)",
+          "text_sha256": "511acbbaebbc68b8de344fdbcce7a99328704b9d53d48b00d10aab53706a8c59",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[20]/Paragraph[5]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+          "source_path": "eng/acts/C-46.xml",
+          "source_sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+          "title": "Criminal Code"
+        },
+        {
+          "node_id": 85657,
+          "doc_id": "eng:act:C-46",
+          "parent_id": 85647,
+          "kind": "Paragraph",
+          "label": "(e)",
+          "citation": "84(1){Definition:prohibited firearm}(e)",
+          "text_sha256": "2ea5aa84a1a910aeaae522a061ce772a6d7fa9f76f492a5a34215c1f5ec5b716",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[20]/Paragraph[6]",
+          "source_line": 1,
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+          "source_path": "eng/acts/C-46.xml",
+          "source_sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+          "title": "Criminal Code"
+        }
+      ],
+      "theorem": "CanadaLaw.Corpus.Reviewed.duplicate_CA_a8bdddcadad99d50"
+    }
+  ],
+  "dependency_compilations": [
+    {
+      "module": "CanadaLaw.CorpusSchema",
+      "source": "CanadaLaw/CorpusSchema.lean",
+      "source_sha256": "41ff6cc68affc5e9b957af4f4aa5803b121c65bb14bd2d1613b6bd10289360dd",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.844,
+      "olean_sha256": "39e30d249b3e3e41cd5f092ca175a59e354ea9b65447258f70be88d3dc80be33"
+    },
+    {
+      "module": "CanadaLaw.Generated.Nodes00161",
+      "source": "CanadaLaw/Generated/Nodes00161.lean",
+      "source_sha256": "301ba165be25e966704fd0e0f4309eaff81c7315cd85a0c3faa4308de421570a",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.952,
+      "olean_sha256": "d1a4d6b3c6fcb9d127d433fbb6d0b158d83cb2b61a8cf6eedf8a2aec0d20899c"
+    },
+    {
+      "module": "CanadaLaw.Generated.Nodes00897",
+      "source": "CanadaLaw/Generated/Nodes00897.lean",
+      "source_sha256": "335a9dadad3fd44abb0db2e2f1175f2467e708566ea256b4d91ef085faf1bd38",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.212,
+      "olean_sha256": "458cf0896407b5b72762dc497eacff2beb9e2812fd6e085f3c211025c84342b1"
+    },
+    {
+      "module": "CanadaLaw.Generated.Nodes00560",
+      "source": "CanadaLaw/Generated/Nodes00560.lean",
+      "source_sha256": "8720a753b6ff6002590b1642c2fed3bf001faf8dbd0dcd6f0d143f6561445394",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.997,
+      "olean_sha256": "0f0d1326d55cc518361fb4c8e54b5b4e753fc5c1dd6f97443a813f8eb28d63d9"
+    },
+    {
+      "module": "CanadaLaw.Generated.Nodes00802",
+      "source": "CanadaLaw/Generated/Nodes00802.lean",
+      "source_sha256": "d3e14852e1b6f86781063adc720e2d081db7fcd9fcf75349dd8a56bf3e7498f3",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.957,
+      "olean_sha256": "2f5a8f0b2f2cfa6acb9c19e6fcfdefe64794d31d1a2b61d3dd819cdfd05683fa"
+    },
+    {
+      "module": "CanadaLaw.Generated.Nodes00085",
+      "source": "CanadaLaw/Generated/Nodes00085.lean",
+      "source_sha256": "dc466a8850bd7c461a9f4fdbe005c57831071b78860ec087d37b01ad2f2a1f3f",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.008,
+      "olean_sha256": "83d6affd3329bb2819341c76db9fef8d49e90c5178d8f4e7878a7451d2286f1f"
+    }
+  ],
+  "axioms_found": [],
+  "completed_at_utc": "2026-12-08T17:11:17.470800+00:00"
+}

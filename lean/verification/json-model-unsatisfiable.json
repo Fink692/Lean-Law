@@ -1,0 +1,12 @@
+{"worlds_enumerated": 4,
+ "witnesses": [],
+ "status": "inconsistent_assumptions",
+ "semantic_scope":
+ "Explicit finite model only; source interpretation was not proved",
+ "schema": "canada-law-model-result/v1",
+ "rules_checked": 2,
+ "has_conflict": false,
+ "atoms": ["triggering_condition", "explicit_exception"],
+ "assumptions_satisfiable": false,
+ "admitted_world_count": 0,
+ "actions": ["synthetic_action"]}

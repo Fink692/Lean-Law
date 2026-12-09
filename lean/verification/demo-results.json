@@ -1,0 +1,29 @@
+{"synthetic":
+ {"witnesses":
+  [{"world": [true, false],
+    "required_source": "synthetic://fixture/obligation",
+    "required_rule_id": "SYNTHETIC-required",
+    "prohibited_source": "synthetic://fixture/prohibition",
+    "prohibited_rule_id": "SYNTHETIC-prohibited",
+    "action": 0}],
+  "priority_respected": true,
+  "label": "INVENTED REGRESSION FIXTURES — NOT CANADIAN LAW FINDINGS",
+  "exception_respected": true,
+  "disjoint_contexts_consistent": true,
+  "conflict_found": true},
+ "selected_constitution_model":
+ {"units": "Integer complete years; not days",
+  "translation_status":
+  "Manually selected simplified model of section 4; no independent legal validation",
+  "time_origin": "Date fixed for return of general-election writs",
+  "source": "https://laws.justice.gc.ca/eng/Const/page-12.html#s-4",
+  "ordinary_seven_year_term_flagged": true,
+  "no_parliamentary_enactment_blocks_exception": true,
+  "more_than_one_third_opposition_blocks_exception": true,
+  "exact_one_third_opposition_exception_preserved": true,
+  "bill_status":
+  "SYNTHETIC plain statute proposing a seven-year term; not an actual bill or constitutional amendment"},
+ "proof_scope":
+ "Finite explicitly modeled rules and integer bounds; no automatic proof that natural-language law has been translated correctly.",
+ "project": "Canada Law — bounded verified kernel",
+ "lean_version": "4.19.0"}

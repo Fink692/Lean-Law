@@ -1,0 +1,18 @@
+{"worlds_enumerated": 4,
+ "witnesses":
+ [{"world": [true, false],
+   "required_source": "synthetic://existing-law/section-1",
+   "required_rule_id": "SYNTHETIC-existing-obligation",
+   "prohibited_source": "synthetic://proposed-bill/clause-1",
+   "prohibited_rule_id": "SYNTHETIC-proposed-bill-prohibition",
+   "action_index": 0}],
+ "status": "modeled_conflict",
+ "semantic_scope":
+ "Explicit finite model only; source interpretation was not proved",
+ "schema": "canada-law-model-result/v1",
+ "rules_checked": 2,
+ "has_conflict": true,
+ "atoms": ["triggering_condition", "explicit_exception"],
+ "assumptions_satisfiable": true,
+ "admitted_world_count": 4,
+ "actions": ["synthetic_action"]}

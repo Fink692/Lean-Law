@@ -1,0 +1,2 @@
+# Optional: only needed for the PDF, not corpus ingestion, linting or Lean.
+reportlab==4.4.9

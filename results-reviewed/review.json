@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-12-08",
+  "corpus_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+  "evidence_database": "data/canada-final.sqlite",
+  "candidate_database": "data/canada.sqlite (preliminary audit)",
+  "method": "Independent source review of selected candidates; exact XML nodes checked against official publications. Selection is purposive and does not estimate precision. Preliminary reference IDs are not stable across reruns; source document, XPath and context identify the examples.",
+  "legal_error_confirmed_count": 0,
+  "published_anomaly_case_count": 5,
+  "origin_verified_case_count": 3,
+  "full_historical_replays": 0,
+  "cases": [
+    {
+      "review_id": "CA-REVIEW-001",
+      "title": "Two paragraph (e) insertions in the prohibited firearm definition",
+      "classification": "published_duplicate_designation",
+      "review_status": "SOURCE_CONFIRMED",
+      "legal_error_confirmed": false,
+      "logical_contradiction_confirmed": false,
+      "preliminary_finding_ids": [
+        "CA-a8bdddcadad99d50",
+        "CA-5955a82d9fd68884"
+      ],
+      "citation": "Criminal Code, s. 84(1), definition prohibited firearm / arme à feu prohibée",
+      "official_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-84.html",
+        "https://laws-lois.justice.gc.ca/fra/lois/C-46/section-84.html",
+        "https://www.parl.ca/documentviewer/en/44-1/bill/C-21/royal-assent"
+      ],
+      "observation": "Two distinct sibling paragraphs carry designation (e) in the same definition in both language versions. Annual statute S. C. 2023, c. 32 subsections 1(1) and 1(2) each expressly direct insertion of a paragraph (e) after paragraph (d).",
+      "evidence_nodes": [
+        {
+          "node_id": 85656,
+          "doc_id": "eng:act:C-46",
+          "kind": "Paragraph",
+          "label": "(e)",
+          "citation": "84(1){Definition:prohibited firearm}(e)",
+          "parent_id": 85647,
+          "section_label": "84",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[20]/Paragraph[5]",
+          "own_text": "any unlawfully manufactured firearm regardless of the means or method of manufacture;",
+          "text_sha256": "511acbbaebbc68b8de344fdbcce7a99328704b9d53d48b00d10aab53706a8c59",
+          "inforce_start": "2024-01-14",
+          "enacted_date": "2023-12-15",
+          "document_title": "Criminal Code",
+          "source_path": "data/source/justice/eng/acts/C-46.xml",
+          "source_sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+          "source_current_date": "2026-07-21"
+        },
+        {
+          "node_id": 85657,
+          "doc_id": "eng:act:C-46",
+          "kind": "Paragraph",
+          "label": "(e)",
+          "citation": "84(1){Definition:prohibited firearm}(e)",
+          "parent_id": 85647,
+          "section_label": "84",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[20]/Paragraph[6]",
+          "own_text": "a firearm that is not a handgun and that",
+          "text_sha256": "2ea5aa84a1a910aeaae522a061ce772a6d7fa9f76f492a5a34215c1f5ec5b716",
+          "inforce_start": "2023-12-15",
+          "enacted_date": "2023-12-15",
+          "document_title": "Criminal Code",
+          "source_path": "data/source/justice/eng/acts/C-46.xml",
+          "source_sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+          "source_current_date": "2026-07-21"
+        },
+        {
+          "node_id": 897796,
+          "doc_id": "fra:act:C-46",
+          "kind": "Paragraph",
+          "label": "e)",
+          "citation": "84(1){Definition:arme à feu prohibée}(e)",
+          "parent_id": 897791,
+          "section_label": "84",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[5]/Paragraph[5]",
+          "own_text": "arme à feu fabriquée illégalement, peu importe le moyen ou la méthode de fabrication;",
+          "text_sha256": "5d0d630a5eff938c5f45c4daf1ceb0d9551d7760978d7e8b97cc391d2bb2a1f9",
+          "inforce_start": "2024-01-14",
+          "enacted_date": "2023-12-15",
+          "document_title": "Code criminel",
+          "source_path": "data/source/justice/fra/lois/C-46.xml",
+          "source_sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+          "document_source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html",
+          "source_current_date": "2026-07-21"
+        },
+        {
+          "node_id": 897797,
+          "doc_id": "fra:act:C-46",
+          "kind": "Paragraph",
+          "label": "e)",
+          "citation": "84(1){Definition:arme à feu prohibée}(e)",
+          "parent_id": 897791,
+          "section_label": "84",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[163]/Subsection[1]/Definition[5]/Paragraph[6]",
+          "own_text": "arme à feu qui n’est pas une arme de poing et qui, à la fois :",
+          "text_sha256": "83a5609797e978ee75c7027372319efb972a9cdddbb8eaca02087f746ae0f58c",
+          "inforce_start": "2023-12-15",
+          "enacted_date": "2023-12-15",
+          "document_title": "Code criminel",
+          "source_path": "data/source/justice/fra/lois/C-46.xml",
+          "source_sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+          "document_source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html",
+          "source_current_date": "2026-07-21"
+        }
+      ],
+      "interpretation_limit": "The categories can coexist. This establishes a designation collision and its two insertion instructions, not inconsistent prohibitions or invalidity. Sections 14. 1 and 14. 2 of the amending statute explicitly disambiguate the two paragraphs by their enacting subsection. No court construction or full amendment replay is supplied.",
+      "origin": {
+        "status": "INTRODUCING_TEXT_VERIFIED",
+        "instrument": "S.C. 2023, c. 32",
+        "provisions": [
+          "1(1)",
+          "1(2)"
+        ],
+        "royal_assent": "2023-12-15",
+        "source_path": "data/source/justice/annual-statutes-lois-annuelles/en/2023/2023-c32_E.xml",
+        "source_sha256": "23d4515e400aec7373bbf5d9c39ca4998d4b2165c35de7b25b07a59b702871b3",
+        "source_xpaths": [
+          "/Bill/Body/Section[3]/Subsection[1]",
+          "/Bill/Body/Section[3]/Subsection[2]"
+        ],
+        "commencement_context": "Section 1(7) gives subsection 1(1) a 30-day delay after royal assent. Current source node dates are 2024-01-14 and 2023-12-15, respectively; these dates are recorded separately from publication and provenance."
+      },
+      "bilingual_comparison": "The duplicated (e) designation occurs in both English and French.",
+      "historical_replay_completed": false
+    },
+    {
+      "review_id": "CA-REVIEW-002",
+      "title": "Electronic payment instruction requirements repeat subparagraph (iv)",
+      "classification": "published_duplicate_designation",
+      "review_status": "SOURCE_CONFIRMED",
+      "legal_error_confirmed": false,
+      "logical_contradiction_confirmed": false,
+      "preliminary_finding_ids": [
+        "CA-9ba0507b3fdc2be6"
+      ],
+      "citation": "Electronic Payments Regulations, SOR/98-129, s. 3(b)",
+      "official_urls": [
+        "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-129/section-3.html",
+        "https://laws-lois.justice.gc.ca/fra/reglements/DORS-98-129/section-3.html",
+        "https://gazette.gc.ca/rp-pr/p2/1998/1998-03-04/pdf/g2-13205.pdf"
+      ],
+      "observation": "The English list labels both bank/account identification and payment date as (iv). The original published Gazette page also visibly labels both (iv), so this is not created by our XML importer.",
+      "evidence_nodes": [
+        {
+          "node_id": 802112,
+          "doc_id": "eng:regulation:SOR-98-129",
+          "kind": "Subparagraph",
+          "label": "(iv)",
+          "citation": "3(b)(iv)",
+          "parent_id": 802108,
+          "section_label": "3",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[3]/Paragraph[2]/Subparagraph[4]",
+          "own_text": "the payee’s financial institution number, branch number and account number, and",
+          "text_sha256": "987fcb203b21bed333e53539cb4616508777de79e25553ae4308fd78e1991492",
+          "inforce_start": "2006-03-22",
+          "enacted_date": "",
+          "document_title": "Electronic Payments Regulations",
+          "source_path": "data/source/justice/eng/regulations/SOR-98-129.xml",
+          "source_sha256": "b26dccc1eed56be5a022a27c0a4fb0ea0319983514fca740642580bc45b2827d",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-129/FullText.html",
+          "source_current_date": "2025-07-24"
+        },
+        {
+          "node_id": 802113,
+          "doc_id": "eng:regulation:SOR-98-129",
+          "kind": "Subparagraph",
+          "label": "(iv)",
+          "citation": "3(b)(iv)",
+          "parent_id": 802108,
+          "section_label": "3",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[3]/Paragraph[2]/Subparagraph[5]",
+          "own_text": "the payment date; and",
+          "text_sha256": "3bd16d81f5950ec17b03afd3f1114c1907c1bed7eee05c2f33a0d96564fbcd95",
+          "inforce_start": "2006-03-22",
+          "enacted_date": "",
+          "document_title": "Electronic Payments Regulations",
+          "source_path": "data/source/justice/eng/regulations/SOR-98-129.xml",
+          "source_sha256": "b26dccc1eed56be5a022a27c0a4fb0ea0319983514fca740642580bc45b2827d",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-129/FullText.html",
+          "source_current_date": "2025-07-24"
+        }
+      ],
+      "interpretation_limit": "Both data requirements can be met at once. The confirmed issue is duplicate citation designation. French uses (iv) then (v). No invalidity, rejected payment or enforcement consequence is inferred.",
+      "origin": {
+        "status": "ORIGINAL_PUBLICATION_VERIFIED",
+        "instrument": "SOR/98-129",
+        "provision": "3(b)",
+        "registration_date": "1998-02-23",
+        "gazette_publication_date": "1998-03-04",
+        "gazette_volume": 132,
+        "gazette_number": 5,
+        "source_url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-03-04/pdf/g2-13205.pdf",
+        "retrieved_date": "2026-12-08",
+        "local_path": "data/source/review-evidence/gazette-1998-03-04-g2-13205.pdf",
+        "sha256": "a57da0edd834f15a40306bb8bfb6e8eebfecb75eaf43af21af8576828ec43495",
+        "pdf_zero_based_page": 59,
+        "printed_page": "758",
+        "text_path": "data/source/review-evidence/gazette-1998-03-04-g2-13205-page-758.txt",
+        "rendered_page_path": "data/source/review-evidence/gazette-1998-03-04-g2-13205-page-758.png"
+      },
+      "bilingual_comparison": "French has a normal (i),(ii),(iii),(iv),(v) sequence. Original bilingual Gazette and downloaded French XML agree.",
+      "historical_replay_completed": false
+    },
+    {
+      "review_id": "CA-REVIEW-003",
+      "title": "Photograph minimum is expressed by unequal metric and imperial quantities",
+      "classification": "paired_unit_threshold_mismatch",
+      "review_status": "SOURCE_CONFIRMED",
+      "legal_error_confirmed": false,
+      "logical_contradiction_confirmed": false,
+      "preliminary_finding_ids": [],
+      "citation": "Firearms Licences Regulations, SOR/98-199, s. 14(1)(b)",
+      "official_urls": [
+        "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-199/section-14.html",
+        "https://laws-lois.justice.gc.ca/fra/reglements/DORS-98-199/section-14.html",
+        "https://gazette.gc.ca/rp-pr/p2/1998/1998-04-15/pdf/g2-13208.pdf",
+        "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
+      ],
+      "observation": "Both languages pair a 30 mm minimum with a parenthetical 1. 375-inch quantity. The exact conversion gives 34. 925 mm. The same pair is visible in the original 1998 Gazette publication.",
+      "evidence_nodes": [
+        {
+          "node_id": 802618,
+          "doc_id": "eng:regulation:SOR-98-199",
+          "kind": "Paragraph",
+          "label": "(b)",
+          "citation": "14(1)(b)",
+          "parent_id": 802616,
+          "section_label": "14",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[18]/Subsection[1]/Paragraph[2]",
+          "own_text": "have a view of the applicant’s head that is at least 30 mm (1.375 inches) in length;",
+          "text_sha256": "6d04e7f52483259d365e92ac427b7cfc768b1ee36d37a57677e9313f77927a67",
+          "inforce_start": "2006-03-22",
+          "enacted_date": "",
+          "document_title": "Firearms Licences Regulations",
+          "source_path": "data/source/justice/eng/regulations/SOR-98-199.xml",
+          "source_sha256": "638ea5f2ec6fc0770fbf3a80efec76c6d73470ea922ddde0c25f819a59b2be0b",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-199/FullText.html",
+          "source_current_date": "2025-07-24"
+        },
+        {
+          "node_id": 1562928,
+          "doc_id": "fra:regulation:SOR-98-199",
+          "kind": "Paragraph",
+          "label": "b)",
+          "citation": "14(1)(b)",
+          "parent_id": 1562926,
+          "section_label": "14",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[18]/Subsection[1]/Paragraph[2]",
+          "own_text": "la tête du demandeur a au moins 30 mm (1,375 pouce) de long;",
+          "text_sha256": "1c16ae2625912adec8fb7a5547a9b61c90712d9f688970fd0b1a49d64765c406",
+          "inforce_start": "2006-03-22",
+          "enacted_date": "",
+          "document_title": "Règlement sur les permis d’armes à feu",
+          "source_path": "data/source/justice/fra/reglements/DORS-98-199.xml",
+          "source_sha256": "d469f8f72943f12c83393a5c5eb7e3f9c3af1df45cb62b5821ee337d0e6ce0cf",
+          "document_source_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-98-199/FullText.html",
+          "source_current_date": "2025-07-24"
+        }
+      ],
+      "interpretation_limit": "The arithmetic establishes unequal thresholds if each quantity is read literally. It does not decide the legal effect of the parenthesis, the applicable interpretation or administrative practice. Requiring both lower bounds is satisfiable; this is not an unsatisfiable pair of duties.",
+      "origin": {
+        "status": "ORIGINAL_PUBLICATION_VERIFIED",
+        "instrument": "SOR/98-199",
+        "provision": "14(1)(b)",
+        "registration_date": "1998-03-24",
+        "gazette_publication_date": "1998-04-15",
+        "gazette_volume": 132,
+        "gazette_number": 8,
+        "source_url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-04-15/pdf/g2-13208.pdf",
+        "retrieved_date": "2026-12-08",
+        "local_path": "data/source/review-evidence/gazette-1998-04-15-g2-13208.pdf",
+        "sha256": "25aecf221981ee42b8d4d93e681fbce8673d4062f460bac114edb431346c6aec",
+        "pdf_zero_based_page": 11,
+        "printed_page": "1188",
+        "text_path": "data/source/review-evidence/gazette-1998-04-15-g2-13208-page-1188.txt",
+        "rendered_page_path": "data/source/review-evidence/gazette-1998-04-15-g2-13208-page-1188.png"
+      },
+      "bilingual_comparison": "Both English 1. 375 in and French 1, 375 pouce accompany 30 mm, so this is not a translation-only difference.",
+      "historical_replay_completed": false,
+      "mechanical_witness": {
+        "unit_basis": "Weights and Measures Act, ScheduleII:yard=9144/10000 metre, inch=1/36 yard",
+        "inch_to_mm_numerator": 254,
+        "inch_to_mm_denominator": 10,
+        "inch_quantity_numerator": 1375,
+        "inch_quantity_denominator": 1000,
+        "converted_mm_numerator": 34925,
+        "converted_mm_denominator": 1000,
+        "printed_mm": 30,
+        "witness_mm": 32,
+        "metric_predicate_holds": true,
+        "imperial_predicate_holds": false,
+        "joint_lower_bounds_satisfiable": true
+      },
+      "unit_source_node": {
+        "node_id": 340270,
+        "doc_id": "eng:act:W-6",
+        "kind": "Schedule",
+        "label": "SCHEDULE II",
+        "citation": "schedule:SCHEDULE II",
+        "parent_id": 339926,
+        "section_label": "",
+        "region": "schedule",
+        "status": "present",
+        "source_xpath": "/Statute[1]/Schedule[2]",
+        "own_text": "Measurement of Length Unit of Measurement Definition (a) mile 1 760 yards (b) furlong 220 yards (c) rod, pole or perch 5½ yards (d) yard 9 144/10 000 metre (e) foot 1/3 yard (f) inch 1/36 yard (g) chain 22 yards (h) link 1/100 chain Measurement of Area Unit of Measurement Definition (a) square mile 640 acres (b) acre 4 840 square yards (c) square rod 30¼ square yards (d) square yard a superficial area equal to that of a square each side of which measures one yard (e) square foot 1/9 square yard (f) square inch 1/144 square foot Measurement of Volume or Capacity Unit of Measurement Definition (a) bushel 8 gallons (b) peck 2 gallons (c) gallon 454 609/100 000 000 cubic metre (d) quart 1/4 gallon (e) pint 1/8 gallon (f) gill 1/32 gallon (g) fluid ounce 1/160 gallon (h) fluid dram 1/8 fluid ounce (i) cubic yard a volume equal to that of a cube each side of which measures one yard (j) cubic foot 1/27 cubic yard (k) cubic inch 1/1 728 cubic foot (l) [Deleted, SOR/86-854, s. 2] Measurement of Mass or Weight Unit of Measurement Definition (a) ton 2 000 pounds (b) cental or hundredweight 100 pounds (c) pound 45 359 237/100 000 000 kilogram (d) ounce 1/16 pound or 437½ grains (e) dram 1/16 ounce (f) grain 1/7 000 pound Measurement of the Mass or Weight of Precious Metals Unit of Measurement Definition (a) troy ounce 480 grains Measurement of the Mass or Weight of Precious Stones and Gem Stones Unit of Measurement Definition (a) carat 200 milligrams",
+        "text_sha256": "fda821914de46713e9fb4939904f4ca05ccb309e5ac4bc2fb3f05700de05b154",
+        "inforce_start": "2003-01-01",
+        "enacted_date": "",
+        "document_title": "Weights and Measures Act",
+        "source_path": "data/source/justice/eng/acts/W-6.xml",
+        "source_sha256": "6023f852558555957bc05db7b4b8580570f030b208c08dd871a0b85b308bea8f",
+        "document_source_url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html",
+        "source_current_date": "2025-10-14"
+      }
+    },
+    {
+      "review_id": "CA-REVIEW-004",
+      "title": "Depositor compensation court-application list repeats subparagraph (ii)",
+      "classification": "published_duplicate_designation",
+      "review_status": "SOURCE_CONFIRMED",
+      "legal_error_confirmed": false,
+      "logical_contradiction_confirmed": false,
+      "preliminary_finding_ids": [
+        "CA-55b443a03a64855f"
+      ],
+      "citation": "Financial Institutions Depositors Compensation Act, S. C. 1985, c. 51, s. 5(2)(b)",
+      "official_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/F-11.4/section-5.html",
+        "https://laws-lois.justice.gc.ca/fra/lois/F-11.4/section-5.html"
+      ],
+      "observation": "The English version gives both amount descriptions designation (ii). The French counterpart labels the corresponding two descriptions (i) and (ii). Live Justice HTML and downloaded XML agree on the English duplicate.",
+      "evidence_nodes": [
+        {
+          "node_id": 161454,
+          "doc_id": "eng:act:F-11.4",
+          "kind": "Subparagraph",
+          "label": "(ii)",
+          "citation": "5(2)(b)(ii)",
+          "parent_id": 161453,
+          "section_label": "5",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[5]/Subsection[2]/Paragraph[2]/Subparagraph[1]",
+          "own_text": "the amount of the deposit or part thereof that is subject to a security interest, or",
+          "text_sha256": "c870488b129f724cacdaf574ed23392fb3f65f5173f7c8d742b8eb243596eeb0",
+          "inforce_start": "2002-12-31",
+          "enacted_date": "",
+          "document_title": "Financial Institutions Depositors Compensation Act",
+          "source_path": "data/source/justice/eng/acts/F-11.4.xml",
+          "source_sha256": "b81ab5eb071dd8e21cb0d481b50dac6a0368b754a03707528bd0a29a73fe2a8a",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-11.4/FullText.html",
+          "source_current_date": "2025-07-24"
+        },
+        {
+          "node_id": 161455,
+          "doc_id": "eng:act:F-11.4",
+          "kind": "Subparagraph",
+          "label": "(ii)",
+          "citation": "5(2)(b)(ii)",
+          "parent_id": 161453,
+          "section_label": "5",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Statute[1]/Body[1]/Section[5]/Subsection[2]/Paragraph[2]/Subparagraph[2]",
+          "own_text": "the amount of a set-off that could be asserted in respect of the deposit or part thereof,",
+          "text_sha256": "4e0671d79e563ed075b80d454b5d1a4991a72564dcda744af19f036ee21f3cf4",
+          "inforce_start": "2002-12-31",
+          "enacted_date": "",
+          "document_title": "Financial Institutions Depositors Compensation Act",
+          "source_path": "data/source/justice/eng/acts/F-11.4.xml",
+          "source_sha256": "b81ab5eb071dd8e21cb0d481b50dac6a0368b754a03707528bd0a29a73fe2a8a",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-11.4/FullText.html",
+          "source_current_date": "2025-07-24"
+        }
+      ],
+      "interpretation_limit": "This is a numbering anomaly, not contradictory amounts. The Act concerns specified 1985 bank deposits, and s. 8 requires applications before 1986-04-01; current presence in a consolidation does not establish a new contemporary entitlement. An original 1985 print or original bill was not recovered, so the point of introduction is not established.",
+      "origin": {
+        "status": "NOT_ESTABLISHED",
+        "known_original_instrument": "S.C. 1985, c. 51",
+        "known_original_royal_assent": "1985-12-20",
+        "reason": "The current consolidation identifies the original Act, but its original enacted s. 5 was not inspected. The XML 2002-12-31 start date is not treated as the introducing-law date."
+      },
+      "bilingual_comparison": "French corresponding sibling labels are (i) and (ii).",
+      "historical_replay_completed": false
+    },
+    {
+      "review_id": "CA-REVIEW-005",
+      "title": "Motor-vehicle exclusions repeat paragraph (c)",
+      "classification": "published_duplicate_designation",
+      "review_status": "SOURCE_CONFIRMED",
+      "legal_error_confirmed": false,
+      "logical_contradiction_confirmed": false,
+      "preliminary_finding_ids": [
+        "CA-5a724e2839dc49c1"
+      ],
+      "citation": "New Harmonized Value-added Tax System Regulations, No. 2, SOR/2010-151, s. 26, definition motor vehicle",
+      "official_urls": [
+        "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-151/section-26.html"
+      ],
+      "observation": "The same exclusion list designates both the all-terrain-vehicle exclusion and the electrically propelled wheelchair exclusion (c). Downloaded XML and live Justice HTML agree.",
+      "evidence_nodes": [
+        {
+          "node_id": 560274,
+          "doc_id": "eng:regulation:SOR-2010-151",
+          "kind": "Paragraph",
+          "label": "(c)",
+          "citation": "26{Definition:motor vehicle}(c)",
+          "parent_id": 560271,
+          "section_label": "26",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[38]/Definition[6]/Paragraph[3]",
+          "own_text": "an all-terrain vehicle;",
+          "text_sha256": "a2894b42fba24e0f71e6b70311d2518735a3b08c22356a0bee894249beb0d907",
+          "inforce_start": "2013-03-08",
+          "enacted_date": "",
+          "document_title": "New Harmonized Value-added Tax System Regulations, No. 2",
+          "source_path": "data/source/justice/eng/regulations/SOR-2010-151.xml",
+          "source_sha256": "5f6698963b79aadb7bf32fa9c1909dead00db8be1a150ed2f85fa64f4cd6e893",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-151/FullText.html",
+          "source_current_date": "2026-06-14"
+        },
+        {
+          "node_id": 560275,
+          "doc_id": "eng:regulation:SOR-2010-151",
+          "kind": "Paragraph",
+          "label": "(c)",
+          "citation": "26{Definition:motor vehicle}(c)",
+          "parent_id": 560271,
+          "section_label": "26",
+          "region": "body",
+          "status": "present",
+          "source_xpath": "/Regulation[1]/Body[1]/Section[38]/Definition[6]/Paragraph[4]",
+          "own_text": "an electrically propelled wheelchair;",
+          "text_sha256": "9bfa52d5fb7804112ec0b3ad1588e95e0f41c68f89af9f859b60b71f6ed99576",
+          "inforce_start": "2013-03-08",
+          "enacted_date": "",
+          "document_title": "New Harmonized Value-added Tax System Regulations, No. 2",
+          "source_path": "data/source/justice/eng/regulations/SOR-2010-151.xml",
+          "source_sha256": "5f6698963b79aadb7bf32fa9c1909dead00db8be1a150ed2f85fa64f4cd6e893",
+          "document_source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-151/FullText.html",
+          "source_current_date": "2026-06-14"
+        }
+      ],
+      "interpretation_limit": "Both exclusions can apply without a logical contradiction. This is an ambiguous designation within a Part-specific definition, not a general conflict in the treatment of vehicles. No present taxpayer consequence is inferred.",
+      "origin": {
+        "status": "NOT_ESTABLISHED",
+        "known_original_instrument": "SOR/2010-151",
+        "section_history": [
+          "SOR/2012-191,s.27",
+          "SOR/2013-44,s.28"
+        ],
+        "reason": "History entries affect s. 26 but do not by themselves identify introduction of this duplicated label. The 2013-03-08 XML date is not causal proof."
+      },
+      "bilingual_comparison": null,
+      "historical_replay_completed": false
+    }
+  ],
+  "discarded_candidates": [
+    {
+      "review_id": "CA-REVIEW-D01",
+      "classification": "wrong_document_scope",
+      "review_status": "REJECTED_AS_LEGAL_DEFECT",
+      "source_document": "eng:act:C-22",
+      "preliminary_ref_id": 16556,
+      "source_node": 55465,
+      "source_xpath": "/Statute[1]/Body[1]/Section[14]/Subsection[2]/Text[1]/XRefInternal[1]",
+      "source_context": "The report must include the contents of the annual auditor’s report prepared under section 86 of the Online News Act.",
+      "incorrect_preliminary_target": "eng:act:C-22",
+      "reference_text": "86",
+      "reason": "The source sentence explicitly names the Online News Act. XML uses XRefInternal for 86, but interpreting that tag as a reference to C-22 creates a false missing provision. Correct target is Online News Act (O-9. 3), s. 86.",
+      "legal_error_confirmed": false,
+      "correct_target": {
+        "document": "eng:act:O-9.3",
+        "section": "86",
+        "matching_nodes": [
+          {
+            "node_id": 284212,
+            "source_xpath": "/Statute[1]/Body[1]/Section[87]",
+            "label": "86"
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "CA-REVIEW-D02",
+      "classification": "wrong_document_scope",
+      "review_status": "REJECTED_AS_LEGAL_DEFECT",
+      "source_document": "eng:act:T-2",
+      "preliminary_ref_id": 107884,
+      "source_node": 332643,
+      "source_xpath": "/Statute[1]/Body[1]/Section[53]/Subsection[3]/Paragraph[1]/Subparagraph[10]/Text[1]/XRefInternal[1]",
+      "source_context": "section 56 or 58 of the Softwood Lumber Products Export Charge Act, 2006,",
+      "incorrect_preliminary_target": "eng:act:T-2",
+      "reference_text": "56",
+      "reason": "The sentence explicitly names the Softwood Lumber Products Export Charge Act, 2006. The preliminary resolver incorrectly sought s. 56 in the Tax Court of Canada Act. Correct target is S-12. 55, s. 56. The same problem affects 58.",
+      "legal_error_confirmed": false,
+      "correct_target": {
+        "document": "eng:act:S-12.55",
+        "section": "56",
+        "matching_nodes": [
+          {
+            "node_id": 313812,
+            "source_xpath": "/Statute[1]/Body[1]/Section[58]",
+            "label": "56"
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "CA-REVIEW-D03",
+      "classification": "wrong_document_scope",
+      "review_status": "REJECTED_AS_LEGAL_DEFECT",
+      "source_document": "eng:regulation:SOR-2001-286",
+      "preliminary_ref_id": 140237,
+      "source_node": 492159,
+      "source_xpath": "/Regulation[1]/Body[1]/Section[8]/Definition[73]/Text[1]/XRefInternal[1]",
+      "source_context": "sheltered waters voyage has the same meaning as in section 1 of the Vessel Safety Certificates Regulations. (voyage en eaux abritées)",
+      "incorrect_preliminary_target": "eng:regulation:SOR-2001-286",
+      "reference_text": "1",
+      "reason": "The definition expressly adopts the meaning in s. 1 of the Vessel Safety Certificates Regulations. Missing s. 1 in the local Transportation of Dangerous Goods Regulations is irrelevant. Correct target is SOR/2021-135, s. 1.",
+      "legal_error_confirmed": false,
+      "correct_target": {
+        "document": "eng:regulation:SOR-2021-135",
+        "section": "1",
+        "matching_nodes": [
+          {
+            "node_id": 647765,
+            "source_xpath": "/Regulation[1]/Body[1]/Section[1]",
+            "label": "1"
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "CA-REVIEW-D04",
+      "classification": "footnote_label_normalization",
+      "review_status": "REJECTED_AS_LEGAL_DEFECT",
+      "source_document": "eng:act:S-12.55",
+      "preliminary_ref_id": 101890,
+      "source_node": 313523,
+      "source_xpath": "/Statute[1]/Body[1]/Section[15]/Subsection[3]/Text[1]/XRefInternal[1]",
+      "source_context": "For the purposes of subsection (2), the rate of exchange in order to determine the export price in Canadian dollars of a softwood lumber product is the rate of exchange as quoted by the Bank of Canada at noon on the day before the day on which the charge referred to in section 10 becomes payable.",
+      "incorrect_preliminary_target": "eng:act:S-12.55",
+      "reference_text": "10",
+      "reason": "The source labels the actual provision*10, with an asterisk marking a commencement note. A lookup for 10 must normalize the note marker; absence of an unstarred literal label is not a missing law. Commencement still requires separate review.",
+      "legal_error_confirmed": false,
+      "correct_target": {
+        "document": "eng:act:S-12.55",
+        "section": "*10",
+        "matching_nodes": [
+          {
+            "node_id": 313479,
+            "source_xpath": "/Statute[1]/Body[1]/Section[10]",
+            "label": "*10"
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "CA-REVIEW-D05",
+      "classification": "reserved_range_not_operative_citation",
+      "review_status": "REJECTED_AS_LEGAL_DEFECT",
+      "source_document": "eng:regulation:SOR-2020-216",
+      "preliminary_ref_id": 183802,
+      "source_node": 644483,
+      "source_xpath": "/Regulation[1]/Body[1]/Reserved[4]/Emphasis[1]/XRefInternal[1]",
+      "source_context": "322",
+      "incorrect_preliminary_target": "eng:regulation:SOR-2020-216",
+      "reference_text": "322",
+      "reason": "The XML path is Body/Reserved/Emphasis/XRefInternal. It labels a reserved numbering range; the endpoint is not an operative demand that section 322 exist. Exclude this origin region from citation-defect candidates.",
+      "legal_error_confirmed": false
+    }
+  ],
+  "additional_review_cautions": [
+    {
+      "document": "eng:act:N-5",
+      "citation": "202. 25(1. 1)",
+      "observation": "Three identical subsection designations appear with different text and coordinating-amendment annotations.",
+      "disposition": "Do not infer three contradictory current duties. Original coordinating legislation and commencement require review."
+    },
+    {
+      "document": "eng:act:N-16.62",
+      "citation": "15. 1",
+      "observation": "Two different sections carry 15. 1 in XML, but the official single-section endpoint shows only the first.",
+      "disposition": "Not included in the five confirmed cases; full original-amendment and rendering review remains incomplete."
+    }
+  ],
+  "evidence_manifest": "data/source/review-evidence/manifest.json"
+}
