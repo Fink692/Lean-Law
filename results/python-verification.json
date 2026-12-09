@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "python": "3.12.16",
+  "tests_run": 114,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "source_sha256": {
+    "canadalaw/__init__.py": "d540f1dedfd4d0293fb8946d04eae84815b79879b489c41241783aadd855ee6d",
+    "canadalaw/__main__.py": "ac70891dc3cd0c23482b094295af222da9473d016684f3f0762819a9bede8b16",
+    "canadalaw/audit.py": "b1e5f269406546c4f3ece18512bb96c65a1a312eac52421d680eb8464f545079",
+    "canadalaw/bills.py": "c0b58e4eb49604847b520563a22e1079ac65e6c8e9e944ff5ee6403afdc60353",
+    "canadalaw/constitution.py": "c30566f6df3d391da4a203eb3a31346527be7387e80ed68393ff848b53706167",
+    "canadalaw/corpus.py": "c9c14492fc25b80a30d28db5446c3aa650e6a0e844458e8b66ea9d114482c846",
+    "canadalaw/fetch.py": "a97925175bf3eafa3903ae8074d2dcd62fd857f22529ce1a2760598039f88459",
+    "canadalaw/lean_export.py": "baf05baba13e0bb63e722327c77d6746a34c799bcc1028e0d478da1b9eef334b",
+    "canadalaw/numeric.py": "18a048994d4a979c829fc9748e7c72af458395edc2a8cb67b532bff9934849ff",
+    "canadalaw/registry.py": "9bdc7efb58f7dad00df87a881ef6bb1753d7412a0350c74fefe9a5a64dbc9d23",
+    "canadalaw/report.py": "6752502298f3097fada17f5bc89ac8ff82a5a361d5b0a1017532c5166eabb132",
+    "canadalaw/reviewed.py": "c0ce3afb95014ca6f823a28fb48a959944bc9ed05e34c6d0ac4a628f6c0fb2db",
+    "canadalaw/scopes.py": "692adb505a8fe4182507efeeae4fb64535e222d523fc92bc81a4df5ca08815d7",
+    "canadalaw/snapshot.py": "57b8f3d7114fa0c986bdfbfaca44999f38c6331c64ed7ef38a03e14c698d9a3c",
+    "tests/test_audit.py": "94bdbfe5c7ac087895374258be1a0bd68ca42ade3452dbed64f08fecf8cabd26",
+    "tests/test_bills.py": "fe0db0ac0a6a41bc27e2741127a94a538428235f2aaac907c628260d2b4cdc43",
+    "tests/test_citation_labels.py": "f052a69f4252aeebac80063394fe8c493cba3682bfba2af0ded0e3d6f3e3c674",
+    "tests/test_constitution.py": "07b9bffe90a5116108c45a3a0c96a8a2924b76b27acab89a728b43fcbf6d3b17",
+    "tests/test_corpus.py": "2317d9f9ba972ec155aee201159895d14abc9fc106c9cff7133884b383c4761d",
+    "tests/test_numeric.py": "cbfdef16dfd9e161bd3a4164e0fb8a00bc5bf03aa15b3b753dbea717eb38b096",
+    "tests/test_scopes.py": "a5bf0b16ea51e664d7be073b4a6e3e987ebc7271f70a33c48b9fd22d42f7293c",
+    "tests/test_snapshot.py": "a1be84b555dbaf2e19b989954a1e0eec5bedbbd2aff1e628fbeb0339f4e83ac9"
+  },
+  "verified_at_utc": "2026-12-08T17:11:37.484836+00:00"
+}

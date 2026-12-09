@@ -1,0 +1,737 @@
+{
+  "metadata": {
+    "schema_version": "1",
+    "corpus_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "source_repository": "https://github.com/justicecanada/laws-lois-xml",
+    "retrieved_date": "2026-12-08",
+    "ingested_at_utc": "2026-12-08T16:36:00.649853+00:00",
+    "claim_boundary": "Structural data and rule candidates; not a complete semantic formalization.",
+    "parse_errors": "[]",
+    "ingest_seconds": "121.697"
+  },
+  "documents": 11754,
+  "unique_instruments": 5877,
+  "documents_by_language": {
+    "eng": 5877,
+    "fra": 5877
+  },
+  "documents_by_kind": {
+    "act": 1946,
+    "constitution": 6,
+    "regulation": 9802
+  },
+  "document_status": {
+    "constitutional_consolidation": 6,
+    "present": 9622,
+    "repealed": 2126
+  },
+  "document_language_kind": [
+    {
+      "language": "eng",
+      "kind": "act",
+      "count": 973
+    },
+    {
+      "language": "eng",
+      "kind": "constitution",
+      "count": 3
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "count": 4901
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "count": 973
+    },
+    {
+      "language": "fra",
+      "kind": "constitution",
+      "count": 3
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "count": 4901
+    }
+  ],
+  "nodes": 1622594,
+  "node_kinds": {
+    "Clause": 18132,
+    "Continuation": 23,
+    "Definition": 71603,
+    "Document": 11754,
+    "FormulaDefinition": 17074,
+    "Heading": 132,
+    "Item": 68712,
+    "ListItem": 410,
+    "Paragraph": 446841,
+    "Preamble": 6,
+    "Provision": 275796,
+    "Schedule": 10212,
+    "Section": 266780,
+    "Subclause": 2847,
+    "Subparagraph": 117360,
+    "Subsection": 314448,
+    "Subsubclause": 402,
+    "Table": 2,
+    "TableRow": 60
+  },
+  "node_regions": {
+    "body": 1189244,
+    "document": 16110,
+    "editorial": 488,
+    "enacting_order": 21811,
+    "not_in_force_material": 14861,
+    "quoted_amendment": 6568,
+    "related_provision": 16040,
+    "schedule": 357472
+  },
+  "node_status": {
+    "constitutional_consolidation": 6,
+    "not_in_force": 25357,
+    "present": 1540753,
+    "present_in_consolidation": 1365,
+    "repealed": 55113
+  },
+  "sections_raw": {},
+  "section_inventory": [
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "body",
+      "status": "not_in_force",
+      "count": 948
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "body",
+      "status": "present",
+      "count": 52375
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "body",
+      "status": "repealed",
+      "count": 5550
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "not_in_force_material",
+      "status": "not_in_force",
+      "count": 1338
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "quoted_amendment",
+      "status": "present",
+      "count": 18
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "related_provision",
+      "status": "present",
+      "count": 2117
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "related_provision",
+      "status": "repealed",
+      "count": 1
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "schedule",
+      "status": "present",
+      "count": 256
+    },
+    {
+      "language": "eng",
+      "kind": "act",
+      "region": "schedule",
+      "status": "repealed",
+      "count": 38
+    },
+    {
+      "language": "eng",
+      "kind": "constitution",
+      "region": "body",
+      "status": "present_in_consolidation",
+      "count": 211
+    },
+    {
+      "language": "eng",
+      "kind": "constitution",
+      "region": "body",
+      "status": "repealed",
+      "count": 13
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "body",
+      "status": "not_in_force",
+      "count": 116
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "body",
+      "status": "present",
+      "count": 50977
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "body",
+      "status": "repealed",
+      "count": 12157
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "enacting_order",
+      "status": "present",
+      "count": 6
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "not_in_force_material",
+      "status": "not_in_force",
+      "count": 523
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "quoted_amendment",
+      "status": "present",
+      "count": 310
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "related_provision",
+      "status": "present",
+      "count": 806
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "not_in_force",
+      "count": 22
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "present",
+      "count": 5462
+    },
+    {
+      "language": "eng",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "repealed",
+      "count": 149
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "body",
+      "status": "not_in_force",
+      "count": 949
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "body",
+      "status": "present",
+      "count": 52350
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "body",
+      "status": "repealed",
+      "count": 5568
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "not_in_force_material",
+      "status": "not_in_force",
+      "count": 1339
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "quoted_amendment",
+      "status": "present",
+      "count": 18
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "related_provision",
+      "status": "present",
+      "count": 2117
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "related_provision",
+      "status": "repealed",
+      "count": 1
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "schedule",
+      "status": "present",
+      "count": 256
+    },
+    {
+      "language": "fra",
+      "kind": "act",
+      "region": "schedule",
+      "status": "repealed",
+      "count": 38
+    },
+    {
+      "language": "fra",
+      "kind": "constitution",
+      "region": "body",
+      "status": "present_in_consolidation",
+      "count": 211
+    },
+    {
+      "language": "fra",
+      "kind": "constitution",
+      "region": "body",
+      "status": "repealed",
+      "count": 13
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "body",
+      "status": "not_in_force",
+      "count": 116
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "body",
+      "status": "present",
+      "count": 50976
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "body",
+      "status": "repealed",
+      "count": 12158
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "enacting_order",
+      "status": "present",
+      "count": 6
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "not_in_force_material",
+      "status": "not_in_force",
+      "count": 520
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "quoted_amendment",
+      "status": "present",
+      "count": 312
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "related_provision",
+      "status": "present",
+      "count": 806
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "not_in_force",
+      "count": 22
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "present",
+      "count": 5462
+    },
+    {
+      "language": "fra",
+      "kind": "regulation",
+      "region": "schedule",
+      "status": "repealed",
+      "count": 149
+    }
+  ],
+  "references_total": 451066,
+  "references_by_extraction": {
+    "lexical_candidate": 256746,
+    "xml_markup": 194320
+  },
+  "references_by_scope": {
+    "lexical_explicit_external": 21849,
+    "lexical_explicit_local": 978,
+    "lexical_unqualified": 158855,
+    "lexical_unresolved_scope": 41464,
+    "markup_external": 112682,
+    "markup_internal": 42911,
+    "markup_internal_explicit_external": 440,
+    "nonbody_internal:enacting_order": 66,
+    "nonbody_internal:schedule": 7535,
+    "nonbody_lexical:schedule": 33600,
+    "nonoperative_context:document": 250,
+    "nonoperative_context:editorial": 5162,
+    "nonoperative_context:metadata": 10365,
+    "nonoperative_context:not_in_force_material": 1992,
+    "nonoperative_context:quoted_amendment": 622,
+    "nonoperative_context:related_provision": 11876,
+    "unsupported_external_context": 415,
+    "unsupported_section_markup": 4
+  },
+  "reference_resolution": {
+    "constitutional_collection_reference": 349,
+    "inferred_missing_provision_in_snapshot": 14376,
+    "inferred_repealed_range_target": 24,
+    "inferred_resolved": 138914,
+    "inferred_source_inactive": 313,
+    "inferred_target_not_in_force": 15,
+    "inferred_target_repealed": 506,
+    "inferred_unsupported_label_syntax": 4707,
+    "missing_provision_in_snapshot": 1771,
+    "not_resolved_context": 71468,
+    "outside_document_types": 13111,
+    "repealed_range_target": 23,
+    "reserved_editorial_context": 30,
+    "resolved": 144527,
+    "source_inactive": 2725,
+    "target_not_in_force": 448,
+    "target_repealed": 2582,
+    "unlinked_markup": 13282,
+    "unsupported_label_syntax": 12,
+    "unsupported_scope": 41883
+  },
+  "rule_candidate_nodes": 434440,
+  "formally_translated_corpus_semantic_rules": 0,
+  "history_items": 136223,
+  "source_files": 15690,
+  "source_files_by_category": {
+    "annual_statute": 1380,
+    "consolidated": 11748,
+    "constitution": 2,
+    "supporting_metadata": 2560
+  },
+  "source_parse_status": {
+    "not_xml": 23,
+    "ok": 15667
+  },
+  "annual_provisions": 131175,
+  "findings": 4921,
+  "findings_by_kind": {
+    "bilingual_section_inventory_difference": 63,
+    "duplicate_sibling_designation": 24,
+    "missing_provision_in_snapshot": 1771,
+    "numeric_pair_discrepancy": 10,
+    "repealed_range_target": 23,
+    "target_not_in_force": 448,
+    "target_repealed": 2582
+  },
+  "confirmed_legal_errors": 0,
+  "exact_error_introducing_amendments": 0,
+  "lookup_current_dates": {
+    "": 30,
+    "20261030": 11724
+  },
+  "xml_current_dates": {
+    "": 6,
+    "2019-06-21": 8,
+    "2019-12-22": 2,
+    "2020-05-17": 2,
+    "2023-07-25": 2,
+    "2024-12-15": 2,
+    "2025-07-24": 10594,
+    "2025-08-11": 8,
+    "2025-08-21": 2,
+    "2025-09-01": 14,
+    "2025-09-15": 8,
+    "2025-09-29": 16,
+    "2025-10-14": 28,
+    "2025-10-28": 6,
+    "2025-11-20": 20,
+    "2025-11-27": 22,
+    "2025-12-02": 10,
+    "2025-12-10": 44,
+    "2025-12-29": 42,
+    "2026-01-19": 74,
+    "2026-02-04": 22,
+    "2026-02-18": 14,
+    "2026-03-02": 20,
+    "2026-03-17": 10,
+    "2026-03-31": 166,
+    "2026-04-28": 44,
+    "2026-05-26": 36,
+    "2026-06-14": 100,
+    "2026-06-17": 28,
+    "2026-06-21": 40,
+    "2026-07-21": 89,
+    "2026-09-03": 89,
+    "2026-09-21": 24,
+    "2026-09-30": 42,
+    "2026-10-19": 64,
+    "2026-10-29": 56
+  },
+  "rule_candidate_categories": {
+    "permission_or_power": 143314,
+    "definition": 82101,
+    "duty": 161280,
+    "exception_or_scope": 83674,
+    "numeric_text": 25259,
+    "penalty": 12780,
+    "prohibition": 38672
+  },
+  "explicit_scope_preprocessing": {
+    "examined": 43766,
+    "corrected_external": 440,
+    "unsupported_explicit_context": 415,
+    "unchanged": 42911,
+    "source_context_failures": 0,
+    "documents_parsed": 1093,
+    "examples": [
+      {
+        "ref_id": 690,
+        "document": "eng:act:A-1",
+        "source_xpath": "/Statute[1]/Body[1]/Section[17]/Subsection[3]/Paragraph[9]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "M-0.55",
+        "target_label": "2(2)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 692,
+        "document": "eng:act:A-1",
+        "source_xpath": "/Statute[1]/Body[1]/Section[17]/Subsection[3]/Paragraph[10]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "S-10.2",
+        "target_label": "2(2)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 5131,
+        "document": "eng:act:B-3",
+        "source_xpath": "/Statute[1]/Body[1]/Section[91]/Subsection[6]/Paragraph[1]/Subparagraph[2]/Clause[5]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "P-15.3",
+        "target_label": "2(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 5409,
+        "document": "eng:act:B-3",
+        "source_xpath": "/Statute[1]/Body[1]/Section[170]/Subsection[1]/Paragraph[2]/Subparagraph[5]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "P-15.3",
+        "target_label": "2(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 5429,
+        "document": "eng:act:B-3",
+        "source_xpath": "/Statute[1]/Body[1]/Section[171]/Subsection[1]/Paragraph[2]/Subparagraph[5]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "P-15.3",
+        "target_label": "2(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 6220,
+        "document": "eng:act:B-8.05",
+        "source_xpath": "/Statute[1]/Body[1]/Section[18]/Subsection[1]/Text[1]/XRefInternal[1]",
+        "action": "unsupported",
+        "reason": "Explicit external scope lacks a supported instrument type and link."
+      },
+      {
+        "ref_id": 6332,
+        "document": "eng:act:B-9.01",
+        "source_xpath": "/Statute[1]/Body[1]/Section[19]/Subsection[2]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "42",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 6333,
+        "document": "eng:act:B-9.01",
+        "source_xpath": "/Statute[1]/Body[1]/Section[19]/Subsection[2]/Text[1]/XRefInternal[2]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "44",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 6335,
+        "document": "eng:act:B-9.01",
+        "source_xpath": "/Statute[1]/Body[1]/Section[19]/Subsection[2]/Text[1]/XRefInternal[3]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "42",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 6336,
+        "document": "eng:act:B-9.01",
+        "source_xpath": "/Statute[1]/Body[1]/Section[19]/Subsection[2]/Text[1]/XRefInternal[4]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "44",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 9480,
+        "document": "eng:act:C-1.68",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Text[1]/XRefInternal[1]",
+        "action": "unsupported",
+        "reason": "An explicit qualification follows the citation but does not identify one linked external target or the current instrument."
+      },
+      {
+        "ref_id": 9481,
+        "document": "eng:act:C-1.68",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Text[1]/XRefInternal[2]",
+        "action": "unsupported",
+        "reason": "An explicit qualification follows the citation but does not identify one linked external target or the current instrument."
+      },
+      {
+        "ref_id": 10934,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Paragraph[2]/Subparagraph[1]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "60",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 10935,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Paragraph[2]/Subparagraph[1]/Text[1]/XRefInternal[2]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "62",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 10940,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Paragraph[2]/Subparagraph[3]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "60",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 10941,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[55]/Subsection[2]/Paragraph[2]/Subparagraph[3]/Text[1]/XRefInternal[2]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "62",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 11485,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[372]/Subsection[8]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "60(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 11486,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[372]/Subsection[8]/Text[1]/XRefInternal[2]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "61(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 11487,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[372]/Subsection[8]/Text[1]/XRefInternal[3]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "62(1)",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      },
+      {
+        "ref_id": 11493,
+        "document": "eng:act:C-10.4",
+        "source_xpath": "/Statute[1]/Body[1]/Section[373]/Subsection[4]/Text[1]/XRefInternal[1]",
+        "action": "external",
+        "target_kind": "act",
+        "target_code": "A-0.6",
+        "target_label": "60",
+        "reason": "A numeric citation/list is immediately qualified by a linked external instrument."
+      }
+    ]
+  },
+  "numeric_screen": {
+    "exact_equality": 52,
+    "rounding_intervals_overlap": 382,
+    "small_discrepancy_requires_precision_review": 48,
+    "large_unequal_unit_pair_candidate": 10,
+    "explicitly_nominal_or_approximate": 14
+  },
+  "source_review": {
+    "published_anomaly_cases": 5,
+    "verified_original_source_traces": 3,
+    "matched_finding_records": 7,
+    "confirmed_operative_legal_contradictions": 0,
+    "review_sample_is_representative": false,
+    "evidence_integrity": "all selected node-text and source-file hashes matched"
+  }
+}
