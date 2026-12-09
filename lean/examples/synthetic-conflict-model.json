@@ -1,0 +1,50 @@
+{
+  "schema": "canada-law-model/v1",
+  "atoms": [
+    "triggering_condition",
+    "explicit_exception"
+  ],
+  "actions": [
+    "synthetic_action"
+  ],
+  "assumptions": {
+    "op": "true"
+  },
+  "rules": [
+    {
+      "id": "SYNTHETIC-existing-obligation",
+      "source_uri": "synthetic://existing-law/section-1",
+      "action_index": 0,
+      "effect": "obligatory",
+      "scope": {
+        "op": "true"
+      },
+      "condition": {
+        "op": "atom",
+        "index": 0
+      },
+      "exception": {
+        "op": "atom",
+        "index": 1
+      },
+      "priority": 0
+    },
+    {
+      "id": "SYNTHETIC-proposed-bill-prohibition",
+      "source_uri": "synthetic://proposed-bill/clause-1",
+      "action_index": 0,
+      "effect": "forbidden",
+      "scope": {
+        "op": "true"
+      },
+      "condition": {
+        "op": "atom",
+        "index": 0
+      },
+      "exception": {
+        "op": "false"
+      },
+      "priority": 0
+    }
+  ]
+}

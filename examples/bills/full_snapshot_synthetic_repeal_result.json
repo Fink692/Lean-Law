@@ -1,0 +1,922 @@
+{
+  "schema_version": "1.0",
+  "status": "ok",
+  "applied": true,
+  "proposal": {
+    "id": "SYNTHETIC-REPEAL-A1-3",
+    "title": "Hypothetical repeal of the Access to Information Act definitions section",
+    "synthetic": true
+  },
+  "scope": "Structural lint of the supplied registry and explicitly normalized amendment operations only. Missing targets can reflect corpus or extraction limits. No conclusion about statutory meaning, commencement, constitutionality, bilingual equivalence, or legal validity follows from these findings. Renumbering does not implicitly amend incoming citations.",
+  "validation_errors": [],
+  "existing_findings": [],
+  "introduced_findings": [
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-6273",
+      "source": {
+        "document": "eng:act:B-8.5",
+        "section": "14",
+        "quote": "The Commission is deemed to be a government institution as that term is defined in section 3 of the Access to Information Act and section 3 of the Privacy Act for the purposes of those Acts.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/B-8.5/section-14.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-9218",
+      "source": {
+        "document": "eng:act:C-1.4",
+        "section": "19",
+        "quote": "any order of the Governor in Council made under paragraph (b) of the definition head in section 3 of the Access to Information Act;",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.4/section-19.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-19670",
+      "source": {
+        "document": "eng:act:C-33.6",
+        "section": "73.5",
+        "quote": "The College may enter into an agreement or arrangement with any entity, including a government institution, as defined in section 3 of the Access to Information Act, or an institution of a government of a province or foreign state, for the sharing of information for the purpose of assisting in the administration and enforcement of this Act, or any other Act of Parliament or of a province or any other law, as it relates to immigration and citizenship consultants.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-33.6/section-73.5.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-50950",
+      "source": {
+        "document": "eng:act:F-10.6",
+        "section": "2",
+        "quote": "government institution has the same meaning as in section 3 of the Access to Information Act. (institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-50952",
+      "source": {
+        "document": "eng:act:F-10.6",
+        "section": "2",
+        "quote": "head has the same meaning as in section 3 of the Access to Information Act. (responsable d’institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-54499",
+      "source": {
+        "document": "eng:act:F-5.5",
+        "section": "228",
+        "quote": "Despite subsection (1), the definition government institution in section 3 of the Access to Information Act, as enacted by subsection 141(2) of this Act, and the definition government institution in section 3 of the Privacy Act, as enacted by subsection 181(2) of this Act, do not apply in respect of the Canada Pension Plan Investment Board unless the lieutenant governor in council of each of at least two thirds of the included provinces, within the meaning of subsection 114(1) of the Canada Pension Plan, having in the aggregate not less than two thirds of the population of all of the included provinces, has signified the consent of that province to the application of those definitions to the Board.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-5.5/section-228.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-81290",
+      "source": {
+        "document": "eng:act:L-7.7",
+        "section": "2",
+        "quote": "government institution has the same meaning as in section 3 of the Access to Information Act or in section 3 of the Privacy Act or means an institution designated by the Governor in Council. (institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/L-7.7/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-86777",
+      "source": {
+        "document": "eng:act:N-28.3",
+        "section": "2",
+        "quote": "record has the meaning assigned to that word by section 3 of the Access to Information Act. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/N-28.3/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-91554",
+      "source": {
+        "document": "eng:act:P-1",
+        "section": "79.3",
+        "quote": "head has the same meaning as in section 3 of the Access to Information Act. (responsable d’institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/P-1/section-79.3.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-159796",
+      "source": {
+        "document": "eng:regulation:SOR-2010-277",
+        "section": "1",
+        "quote": "document has the meaning assigned by the definition record in section 3 of the Access to Information Act. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-277/section-1.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "eng:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-235389",
+      "source": {
+        "document": "fra:act:C-1.4",
+        "section": "19",
+        "quote": "tout décret pris en vertu de l’alinéa b) de la définition de responsable d’institution fédérale à l’article 3 de la Loi sur l’accès à l’information;",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-1.4/section-19.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-245747",
+      "source": {
+        "document": "fra:act:C-33.6",
+        "section": "73.5",
+        "quote": "Le Collège peut conclure un accord ou une entente avec toute entité, y compris une institution fédérale, au sens de l’article 3 de la Loi sur l’accès à l’information, ou d’une institution d’un gouvernement d’une province ou d’un État étranger, pour l’échange de renseignements en vue de l’administration et du contrôle d’application de la présente loi, de toute autre loi fédérale ou provinciale ou de toute autre loi concernant les consultants en immigration et en citoyenneté.",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-33.6/section-73.5.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-276620",
+      "source": {
+        "document": "fra:act:F-10.6",
+        "section": "2",
+        "quote": "institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (government institution)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-276622",
+      "source": {
+        "document": "fra:act:F-10.6",
+        "section": "2",
+        "quote": "responsable d’institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (head)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-280103",
+      "source": {
+        "document": "fra:act:F-5.5",
+        "section": "228",
+        "quote": "Malgré le paragraphe (1), la définition de institution fédérale à l’article 3 de la Loi sur l’accès à l’information, édictée par le paragraphe 141(2) de la présente loi, ainsi que la définition de ce terme à l’article 3 de la Loi sur la protection des renseignements personnels, édictée par le paragraphe 181(2) de la présente loi, ne s’appliquent pas à l’égard de l’Office d’investissement du régime de pensions du Canada tant que les lieutenants-gouverneurs en conseil d’au moins les deux tiers des provinces incluses, au sens du paragraphe 114(1) du Régime de pensions du Canada, comptant au total les deux tiers au moins de la population de toutes les provinces incluses, n’ont pas signifié le consentement de leur province respective à l’application de ces définitions à l’égard de l’Office.",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-5.5/section-228.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-303967",
+      "source": {
+        "document": "fra:act:L-7.7",
+        "section": "2",
+        "quote": "institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information ou de l’article 3 de la Loi sur la protection des renseignements personnels et vise en outre toute institution désignée par le gouverneur en conseil. (government institution)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/L-7.7/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-309339",
+      "source": {
+        "document": "fra:act:N-28.3",
+        "section": "2",
+        "quote": "document S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (record)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/N-28.3/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-313995",
+      "source": {
+        "document": "fra:act:P-1",
+        "section": "79.3",
+        "quote": "responsable d’institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (head)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/P-1/section-79.3.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-371451",
+      "source": {
+        "document": "fra:regulation:SOR-2010-277",
+        "section": "1",
+        "quote": "document S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-2010-277/section-1.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+          "operation_index": 1,
+          "operation_number": 2,
+          "operation_id": "operation:2",
+          "operation": "remove",
+          "clause": "1 (English and French)",
+          "document": "fra:act:A-1",
+          "section": "3"
+        }
+      ]
+    }
+  ],
+  "resolved_findings": [],
+  "remaining_findings": [
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-6273",
+      "source": {
+        "document": "eng:act:B-8.5",
+        "section": "14",
+        "quote": "The Commission is deemed to be a government institution as that term is defined in section 3 of the Access to Information Act and section 3 of the Privacy Act for the purposes of those Acts.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/B-8.5/section-14.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-9218",
+      "source": {
+        "document": "eng:act:C-1.4",
+        "section": "19",
+        "quote": "any order of the Governor in Council made under paragraph (b) of the definition head in section 3 of the Access to Information Act;",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.4/section-19.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-19670",
+      "source": {
+        "document": "eng:act:C-33.6",
+        "section": "73.5",
+        "quote": "The College may enter into an agreement or arrangement with any entity, including a government institution, as defined in section 3 of the Access to Information Act, or an institution of a government of a province or foreign state, for the sharing of information for the purpose of assisting in the administration and enforcement of this Act, or any other Act of Parliament or of a province or any other law, as it relates to immigration and citizenship consultants.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-33.6/section-73.5.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-50950",
+      "source": {
+        "document": "eng:act:F-10.6",
+        "section": "2",
+        "quote": "government institution has the same meaning as in section 3 of the Access to Information Act. (institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-50952",
+      "source": {
+        "document": "eng:act:F-10.6",
+        "section": "2",
+        "quote": "head has the same meaning as in section 3 of the Access to Information Act. (responsable d’institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-54499",
+      "source": {
+        "document": "eng:act:F-5.5",
+        "section": "228",
+        "quote": "Despite subsection (1), the definition government institution in section 3 of the Access to Information Act, as enacted by subsection 141(2) of this Act, and the definition government institution in section 3 of the Privacy Act, as enacted by subsection 181(2) of this Act, do not apply in respect of the Canada Pension Plan Investment Board unless the lieutenant governor in council of each of at least two thirds of the included provinces, within the meaning of subsection 114(1) of the Canada Pension Plan, having in the aggregate not less than two thirds of the population of all of the included provinces, has signified the consent of that province to the application of those definitions to the Board.",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/F-5.5/section-228.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-81290",
+      "source": {
+        "document": "eng:act:L-7.7",
+        "section": "2",
+        "quote": "government institution has the same meaning as in section 3 of the Access to Information Act or in section 3 of the Privacy Act or means an institution designated by the Governor in Council. (institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/L-7.7/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-86777",
+      "source": {
+        "document": "eng:act:N-28.3",
+        "section": "2",
+        "quote": "record has the meaning assigned to that word by section 3 of the Access to Information Act. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/N-28.3/section-2.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-91554",
+      "source": {
+        "document": "eng:act:P-1",
+        "section": "79.3",
+        "quote": "head has the same meaning as in section 3 of the Access to Information Act. (responsable d’institution fédérale)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/acts/P-1/section-79.3.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-159796",
+      "source": {
+        "document": "eng:regulation:SOR-2010-277",
+        "section": "1",
+        "quote": "document has the meaning assigned by the definition record in section 3 of the Access to Information Act. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-277/section-1.html"
+      },
+      "target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-235389",
+      "source": {
+        "document": "fra:act:C-1.4",
+        "section": "19",
+        "quote": "tout décret pris en vertu de l’alinéa b) de la définition de responsable d’institution fédérale à l’article 3 de la Loi sur l’accès à l’information;",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-1.4/section-19.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-245747",
+      "source": {
+        "document": "fra:act:C-33.6",
+        "section": "73.5",
+        "quote": "Le Collège peut conclure un accord ou une entente avec toute entité, y compris une institution fédérale, au sens de l’article 3 de la Loi sur l’accès à l’information, ou d’une institution d’un gouvernement d’une province ou d’un État étranger, pour l’échange de renseignements en vue de l’administration et du contrôle d’application de la présente loi, de toute autre loi fédérale ou provinciale ou de toute autre loi concernant les consultants en immigration et en citoyenneté.",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/C-33.6/section-73.5.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-276620",
+      "source": {
+        "document": "fra:act:F-10.6",
+        "section": "2",
+        "quote": "institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (government institution)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-276622",
+      "source": {
+        "document": "fra:act:F-10.6",
+        "section": "2",
+        "quote": "responsable d’institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (head)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-10.6/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-280103",
+      "source": {
+        "document": "fra:act:F-5.5",
+        "section": "228",
+        "quote": "Malgré le paragraphe (1), la définition de institution fédérale à l’article 3 de la Loi sur l’accès à l’information, édictée par le paragraphe 141(2) de la présente loi, ainsi que la définition de ce terme à l’article 3 de la Loi sur la protection des renseignements personnels, édictée par le paragraphe 181(2) de la présente loi, ne s’appliquent pas à l’égard de l’Office d’investissement du régime de pensions du Canada tant que les lieutenants-gouverneurs en conseil d’au moins les deux tiers des provinces incluses, au sens du paragraphe 114(1) du Régime de pensions du Canada, comptant au total les deux tiers au moins de la population de toutes les provinces incluses, n’ont pas signifié le consentement de leur province respective à l’application de ces définitions à l’égard de l’Office.",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/F-5.5/section-228.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-303967",
+      "source": {
+        "document": "fra:act:L-7.7",
+        "section": "2",
+        "quote": "institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information ou de l’article 3 de la Loi sur la protection des renseignements personnels et vise en outre toute institution désignée par le gouverneur en conseil. (government institution)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/L-7.7/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-309339",
+      "source": {
+        "document": "fra:act:N-28.3",
+        "section": "2",
+        "quote": "document S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (record)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/N-28.3/section-2.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-313995",
+      "source": {
+        "document": "fra:act:P-1",
+        "section": "79.3",
+        "quote": "responsable d’institution fédérale S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (head)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/lois/P-1/section-79.3.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "corpus-ref-371451",
+      "source": {
+        "document": "fra:regulation:SOR-2010-277",
+        "section": "1",
+        "quote": "document S’entend au sens de l’article 3 de la Loi sur l’accès à l’information. (document)",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-2010-277/section-1.html"
+      },
+      "target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+      "operation_index": 0,
+      "operation_number": 1,
+      "operation_id": "operation:1",
+      "operation": "remove",
+      "clause": "1 (English and French)",
+      "document": "eng:act:A-1",
+      "section": "3"
+    },
+    {
+      "proposal_id": "SYNTHETIC-REPEAL-A1-3",
+      "operation_index": 1,
+      "operation_number": 2,
+      "operation_id": "operation:2",
+      "operation": "remove",
+      "clause": "1 (English and French)",
+      "document": "fra:act:A-1",
+      "section": "3"
+    }
+  ],
+  "analysis_gaps": [],
+  "counts": {
+    "before": {
+      "documents": 11754,
+      "sections": 256436,
+      "references": 133360
+    },
+    "after": {
+      "documents": 11754,
+      "sections": 256434,
+      "references": 133349
+    },
+    "existing": 0,
+    "introduced": 19,
+    "resolved": 0,
+    "remaining": 19
+  },
+  "corpus_projection": {
+    "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "documents": 11754,
+    "section_identifiers": 244682,
+    "document_sentinels": 11754,
+    "included_reference_records": 133360,
+    "omitted_reference_records": {
+      "reference_not_uniquely_resolved_to_present_target": 306539,
+      "source_outside_main_body_or_enacting_order": 11155,
+      "unsupported_containing_section": 12
+    },
+    "duplicate_section_identifiers": [
+      {
+        "document": "eng:act:N-16.62",
+        "section": "15.1"
+      },
+      {
+        "document": "fra:act:N-16.62",
+        "section": "15.1"
+      }
+    ],
+    "granularity": "containing section, with explicit $document sentinels for instrument-level links",
+    "limitations": [
+      "Does not lint paragraph/subsection removals inside a surviving section.",
+      "Only uniquely resolved present-target references from supported contexts are projected.",
+      "An incoming citation can retain a valid section number while its legal meaning changes.",
+      "No arbitrary bill-prose parsing, historical baseline replay or legal validity conclusion."
+    ]
+  }
+}

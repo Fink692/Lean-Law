@@ -1,0 +1,154 @@
+{
+  "id": "SYNTHETIC-RENUMBER-A1-3",
+  "title": "Hypothetical renumbering with explicit corresponding citation changes",
+  "synthetic": true,
+  "operations": [
+    {
+      "op": "rename",
+      "document": "eng:act:A-1",
+      "section": "3",
+      "new_section": "3.999",
+      "clause": "1 (English and French)"
+    },
+    {
+      "op": "rename",
+      "document": "fra:act:A-1",
+      "section": "3",
+      "new_section": "3.999",
+      "clause": "1 (English and French)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-6273",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-9218",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-19670",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-50950",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-50952",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-54499",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-81290",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-86777",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-91554",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-159796",
+      "target_document": "eng:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-235389",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-245747",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-276620",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-276622",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-280103",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-303967",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-309339",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-313995",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    },
+    {
+      "op": "retarget",
+      "reference": "corpus-ref-371451",
+      "target_document": "fra:act:A-1",
+      "target_section": "3.999",
+      "clause": "2 (explicit corresponding citation change)"
+    }
+  ]
+}

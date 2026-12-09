@@ -1,0 +1,560 @@
+{
+  "retained_addendum_files": [
+    "semantic_review/.verification/logs/bilingual/AccessibleReference.log",
+    "semantic_review/.verification/logs/bilingual/TobaccoRates.log",
+    "semantic_review/.verification/logs/numeric/lean/ReviewModels.log",
+    "semantic_review/.verification/logs/numeric/lean/SelectedSources.log",
+    "semantic_review/.verification/logs/numeric/tax112/lean/Tax112Model.log",
+    "semantic_review/.verification/logs/numeric/tax112/lean/Tax112Sources.log",
+    "semantic_review/.verification/logs/root/crown_leases/CrownLeaseRoutes.log",
+    "semantic_review/.verification/logs/root/pension_elections/PensionElection.log",
+    "semantic_review/CANADA_LAW_POST.md",
+    "semantic_review/CANADA_SUBSTANTIVE_FINDINGS.md",
+    "semantic_review/CREDITS.md",
+    "semantic_review/README.md",
+    "semantic_review/VERIFICATION.json",
+    "semantic_review/bilingual/ACCESSIBLE_CANADA_REFERENCE.md",
+    "semantic_review/bilingual/AccessibleReference.lean",
+    "semantic_review/bilingual/REVIEW_LOG.md",
+    "semantic_review/bilingual/TOBACCO_RATE.md",
+    "semantic_review/bilingual/TobaccoRates.lean",
+    "semantic_review/bilingual/accessible-evidence.json",
+    "semantic_review/bilingual/accessible-lean-receipt.json",
+    "semantic_review/bilingual/accessible-lean.log",
+    "semantic_review/bilingual/accessible-original-provenance.json",
+    "semantic_review/bilingual/accessible-reference-replay.json",
+    "semantic_review/bilingual/accessible-sources.json",
+    "semantic_review/bilingual/accessible-trace-sources.json",
+    "semantic_review/bilingual/fetch_evidence.py",
+    "semantic_review/bilingual/fetched_evidence.json",
+    "semantic_review/bilingual/initial_leads_evidence.json",
+    "semantic_review/bilingual/numeric_scan_statistics.json",
+    "semantic_review/bilingual/review-log.json",
+    "semantic_review/bilingual/scan_numeric.py",
+    "semantic_review/bilingual/tobacco-evidence.json",
+    "semantic_review/bilingual/tobacco-lean-receipt.json",
+    "semantic_review/bilingual/tobacco-lean.log",
+    "semantic_review/bilingual/tobacco-original-gazette-provenance.json",
+    "semantic_review/bilingual/tobacco-trace-sources.json",
+    "semantic_review/bilingual/verify_accessible.py",
+    "semantic_review/bilingual/verify_tobacco.py",
+    "semantic_review/conflicts/PEER_REVIEW.md",
+    "semantic_review/conflicts/SOURCE_NOTES.md",
+    "semantic_review/conflicts/collect_evidence.py",
+    "semantic_review/conflicts/frozen-excerpts.json",
+    "semantic_review/conflicts/review-artifacts.json",
+    "semantic_review/conflicts/sources/independent-manifest.json",
+    "semantic_review/conflicts/sources/manifest.json",
+    "semantic_review/numeric/REVIEW.md",
+    "semantic_review/numeric/compiler.log",
+    "semantic_review/numeric/evidence/downloads.json",
+    "semantic_review/numeric/interval_candidates.json",
+    "semantic_review/numeric/interval_candidates_strict.json",
+    "semantic_review/numeric/lean/ReviewModels.lean",
+    "semantic_review/numeric/lean/SelectedSources.lean",
+    "semantic_review/numeric/scan_intervals.py",
+    "semantic_review/numeric/source_binding.json",
+    "semantic_review/numeric/tax112/REVIEW.md",
+    "semantic_review/numeric/tax112/case.json",
+    "semantic_review/numeric/tax112/compiler.log",
+    "semantic_review/numeric/tax112/evidence/downloads.json",
+    "semantic_review/numeric/tax112/lean/Tax112Model.lean",
+    "semantic_review/numeric/tax112/lean/Tax112Sources.lean",
+    "semantic_review/numeric/tax112/source_binding.json",
+    "semantic_review/numeric/tax112/verification_receipt.json",
+    "semantic_review/numeric/tax112/verify_models.py",
+    "semantic_review/numeric/tax112-selected.json",
+    "semantic_review/numeric/verification_receipt.json",
+    "semantic_review/numeric/verify_models.py",
+    "semantic_review/numeric/year_interval_candidates.json",
+    "semantic_review/root/crown_leases/CrownLeaseRoutes.lean",
+    "semantic_review/root/crown_leases/REVIEW.md",
+    "semantic_review/root/crown_leases/collect_evidence.py",
+    "semantic_review/root/crown_leases/evidence/2009-c2-section-370.xml",
+    "semantic_review/root/crown_leases/evidence/F-11.xml",
+    "semantic_review/root/crown_leases/evidence/SOR-95-226.xml",
+    "semantic_review/root/crown_leases/evidence/frozen-source-bindings.json",
+    "semantic_review/root/crown_leases/evidence/web-sources.json",
+    "semantic_review/root/crown_leases/lean-verification.json",
+    "semantic_review/root/crown_leases/lean-verification.log",
+    "semantic_review/root/pension_elections/PensionElection.lean",
+    "semantic_review/root/pension_elections/REVIEW.md",
+    "semantic_review/root/pension_elections/collect_evidence.py",
+    "semantic_review/root/pension_elections/evidence/eng-C.R.C.,_c._1358.xml",
+    "semantic_review/root/pension_elections/evidence/eng-P-36.xml",
+    "semantic_review/root/pension_elections/evidence/fra-C.R.C.,_ch._1358.xml",
+    "semantic_review/root/pension_elections/evidence/fra-P-36.xml",
+    "semantic_review/root/pension_elections/evidence/frozen-source-bindings.json",
+    "semantic_review/root/pension_elections/evidence/web-sources.json",
+    "semantic_review/root/pension_elections/lean-verification.json",
+    "semantic_review/root/pension_elections/lean-verification.log",
+    "semantic_review/verify_review.py",
+    "semantic_review/BUNDLE_MANIFEST.json"
+  ],
+  "omitted_local_only_evidence_or_bulk_scan_output": [
+    {
+      "path": "semantic_review/bilingual/accessible-c81-assented-page-39.png",
+      "bytes": 211286
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-c81-assented.html",
+      "bytes": 833385
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-c81-assented.pdf",
+      "bytes": 1226564
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-c81-first-reading-page-37.png",
+      "bytes": 307658
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-c81-first-reading.html",
+      "bytes": 885761
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-c81-first-reading.pdf",
+      "bytes": 1368521
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-crtc-current.pdf",
+      "bytes": 356766
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-crtc-original-2021.html",
+      "bytes": 55347
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-crtc-policy-2021.html",
+      "bytes": 79783
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-current-page-37.png",
+      "bytes": 211598
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-current.pdf",
+      "bytes": 817466
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-huma-124-evidence.html",
+      "bytes": 1698197
+    },
+    {
+      "path": "semantic_review/bilingual/accessible-huma-124-minutes.html",
+      "bytes": 1031218
+    },
+    {
+      "path": "semantic_review/bilingual/numeric_leads.jsonl",
+      "bytes": 51077421
+    },
+    {
+      "path": "semantic_review/bilingual/numeric_scan_top100.txt",
+      "bytes": 61574
+    },
+    {
+      "path": "semantic_review/bilingual/sor-2018-69-original-eng.html",
+      "bytes": 95199
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-1986-publication-catalogue.redirect.html",
+      "bytes": 18527
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-2026-gazette-index.html",
+      "bytes": 768169
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-consolidation-page-6.png",
+      "bytes": 93239
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-consolidation.pdf",
+      "bytes": 278463
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-consolidation.txt",
+      "bytes": 9438
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-eng.html",
+      "bytes": 17134
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-fra.html",
+      "bytes": 21694
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-extract.pdf",
+      "bytes": 232891
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-gazette.pdf",
+      "bytes": 23547224
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-gazette.txt",
+      "bytes": 1047047
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-1.png",
+      "bytes": 367293
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-2.png",
+      "bytes": 435922
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-289.png",
+      "bytes": 311217
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-292.png",
+      "bytes": 285528
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-299.png",
+      "bytes": 306301
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-3.png",
+      "bytes": 521933
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-4.png",
+      "bytes": 355704
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-5.png",
+      "bytes": 367976
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-page-6.png",
+      "bytes": 205222
+    },
+    {
+      "path": "semantic_review/bilingual/tobacco-original-rates-detail.png",
+      "bytes": 179088
+    },
+    {
+      "path": "semantic_review/conflicts/sources/daoust_2004_scc6.html",
+      "bytes": 35219
+    },
+    {
+      "path": "semantic_review/conflicts/sources/daoust_2004_scc6.txt",
+      "bytes": 2045
+    },
+    {
+      "path": "semantic_review/conflicts/sources/daoust_amendment_2005_44.html",
+      "bytes": 48268
+    },
+    {
+      "path": "semantic_review/conflicts/sources/daoust_amendment_2005_44.txt",
+      "bytes": 22876
+    },
+    {
+      "path": "semantic_review/conflicts/sources/pension-current-survivor-guidance.html",
+      "bytes": 43204
+    },
+    {
+      "path": "semantic_review/conflicts/sources/pension-current-survivor-guidance.txt",
+      "bytes": 17937
+    },
+    {
+      "path": "semantic_review/conflicts/sources/pension-dnd-2023-gap-admission.html",
+      "bytes": 58862
+    },
+    {
+      "path": "semantic_review/conflicts/sources/pension-dnd-2023-gap-admission.txt",
+      "bytes": 31090
+    },
+    {
+      "path": "semantic_review/conflicts/sources/rcmp-information-commissioner-guidance.html",
+      "bytes": 92148
+    },
+    {
+      "path": "semantic_review/conflicts/sources/rcmp-information-commissioner-guidance.txt",
+      "bytes": 26959
+    },
+    {
+      "path": "semantic_review/conflicts/sources/rcmp_2003_scc8_docket.html",
+      "bytes": 78962
+    },
+    {
+      "path": "semantic_review/conflicts/sources/rcmp_2003_scc8_docket.txt",
+      "bytes": 14683
+    },
+    {
+      "path": "semantic_review/conflicts/sources/thibodeau_2014_scc67.html",
+      "bytes": 35245
+    },
+    {
+      "path": "semantic_review/conflicts/sources/thibodeau_2014_scc67.txt",
+      "bytes": 2056
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-board-forms.html",
+      "bytes": 563995
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-board-forms.txt",
+      "bytes": 367
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-board-licences.html",
+      "bytes": 556754
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-board-licences.txt",
+      "bytes": 403
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-exchange-history.html",
+      "bytes": 5718
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-exchange-history.txt",
+      "bytes": 3757
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-oag-2011.html",
+      "bytes": 18527
+    },
+    {
+      "path": "semantic_review/conflicts/sources/tobacco-oag-2011.txt",
+      "bytes": 807
+    },
+    {
+      "path": "semantic_review/conflicts/sources/whaling_2014_scc20.html",
+      "bytes": 35271
+    },
+    {
+      "path": "semantic_review/conflicts/sources/whaling_2014_scc20.txt",
+      "bytes": 2069
+    },
+    {
+      "path": "semantic_review/conflicts/sources/whaling_aepa_2011_11.html",
+      "bytes": 35556
+    },
+    {
+      "path": "semantic_review/conflicts/sources/whaling_aepa_2011_11.txt",
+      "bytes": 14011
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2014-original-amendment.html",
+      "bytes": 283180
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2014-original-gazette.pdf",
+      "bytes": 2502260
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2020-approval-admission.html",
+      "bytes": 130541
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2020-interim-order.html",
+      "bytes": 150855
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2021-evaluation-admission.html",
+      "bytes": 162080
+    },
+    {
+      "path": "semantic_review/numeric/evidence/ev-2023-permanent-correction.html",
+      "bytes": 268511
+    },
+    {
+      "path": "semantic_review/numeric/evidence/obps-2023-amendment.html",
+      "bytes": 417904
+    },
+    {
+      "path": "semantic_review/numeric/evidence/obps-verification-guidance.html",
+      "bytes": 43697
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2018-amendment-eng.html",
+      "bytes": 544592
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2018-amendment-eng.txt",
+      "bytes": 347214
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2018-amendment-fra.html",
+      "bytes": 704270
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2018-amendment-fra.txt",
+      "bytes": 413675
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2026-approval.html",
+      "bytes": 41526
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2026-approval.txt",
+      "bytes": 26614
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2026-interim-order.html",
+      "bytes": 111973
+    },
+    {
+      "path": "semantic_review/numeric/evidence/trailers-2026-interim-order.txt",
+      "bytes": 64887
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/1991-c49-s84-p2348.png",
+      "bytes": 182466
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/1994-c7-schII-s84-p205.png",
+      "bytes": 191517
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/consolidated-112-eng.html",
+      "bytes": 133412
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/consolidated-112-fra.html",
+      "bytes": 140647
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/consolidated-251-eng.html",
+      "bytes": 70041
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/cra-related-persons-folio.html",
+      "bytes": 82615
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/draft-1991-fra.pdf",
+      "bytes": 4024692
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/statutes-1991-vol3.pdf",
+      "bytes": 14760734
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/statutes-1991-vol3.txt",
+      "bytes": 4077196
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/statutes-1994-vol1.pdf",
+      "bytes": 18578567
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/statutes-1994-vol1.txt",
+      "bytes": 5451289
+    },
+    {
+      "path": "semantic_review/numeric/tax112/evidence/technical-notes-1987-fra.pdf",
+      "bytes": 2445150
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/crown-corporation-regulations-current.html",
+      "bytes": 35055
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/crown-corporation-regulations-current.txt",
+      "bytes": 12072
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/financial-administration-act-99-current.html",
+      "bytes": 33936
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/financial-administration-act-99-current.txt",
+      "bytes": 7358
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/introducing-amendment-2009.html",
+      "bytes": 64404
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/introducing-amendment-2009.txt",
+      "bytes": 24002
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/treasury-board-2026-plan.html",
+      "bytes": 119649
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/treasury-board-2026-plan.txt",
+      "bytes": 58122
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/treasury-board-red-tape-review.html",
+      "bytes": 91357
+    },
+    {
+      "path": "semantic_review/root/crown_leases/evidence/treasury-board-red-tape-review.txt",
+      "bytes": 55348
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/commencement-gazette-2012-01-04.pdf",
+      "bytes": 7515092
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/commencement-order-SI-2011-118.html",
+      "bytes": 19165
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/commencement-order-SI-2011-118.txt",
+      "bytes": 4478
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/enacting-law-2000-c12.pdf",
+      "bytes": 896817
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/official-retirement-examples.html",
+      "bytes": 81863
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/official-retirement-examples.txt",
+      "bytes": 37873
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssa-section13-1-before-expansion.html",
+      "bytes": 17108
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssa-section13-1-before-expansion.txt",
+      "bytes": 3755
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssa-section13-1-current.html",
+      "bytes": 27660
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssa-section13-1-current.txt",
+      "bytes": 5767
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssr-current.html",
+      "bytes": 421821
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/pssr-current.txt",
+      "bytes": 230244
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/treasury-board-2026-plan.html",
+      "bytes": 119649
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/treasury-board-2026-plan.txt",
+      "bytes": 58122
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/treasury-board-red-tape-review.html",
+      "bytes": 91357
+    },
+    {
+      "path": "semantic_review/root/pension_elections/evidence/treasury-board-red-tape-review.txt",
+      "bytes": 55348
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "DEMO-BILL-REPEAL",
+  "title": "Synthetic demonstration: repeal a section that two provisions cite",
+  "synthetic": true,
+  "operations": [
+    {"op": "remove", "document": "DEMO-A", "section": "1", "clause": "1", "quote": "Section 1 of the Synthetic Reporting Act is repealed."}
+  ]
+}

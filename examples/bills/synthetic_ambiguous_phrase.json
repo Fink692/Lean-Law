@@ -1,0 +1,8 @@
+{
+  "id": "DEMO-BILL-AMBIGUOUS",
+  "title": "Synthetic demonstration: reject an ambiguous phrase amendment",
+  "synthetic": true,
+  "operations": [
+    {"op": "replace_text", "document": "DEMO-A", "section": "3", "old_text": "copy", "new_text": "certified copy", "references_unchanged": true, "clause": "1"}
+  ]
+}

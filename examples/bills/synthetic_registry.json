@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "description": "Entirely invented demonstration registry; not Canadian law.",
+  "documents": [
+    {
+      "id": "DEMO-A",
+      "title": "Synthetic Reporting Act",
+      "sections": ["1", "2", "3"],
+      "texts": {
+        "1": "A report must be filed within 30 days.",
+        "2": "The report required by section 1 must be signed.",
+        "3": "A copy means a copy of the report."
+      }
+    },
+    {
+      "id": "DEMO-R",
+      "title": "Synthetic Reporting Regulations",
+      "sections": ["4"],
+      "texts": {"4": "A report under section 1 of the Synthetic Reporting Act must use form A."}
+    }
+  ],
+  "references": [
+    {
+      "id": "demo-ref-1",
+      "source_document": "DEMO-A",
+      "source_section": "2",
+      "target_document": "DEMO-A",
+      "target_section": "1",
+      "quote": "The report required by section 1 must be signed.",
+      "source_url": "https://example.invalid/synthetic-reporting-act#s-2"
+    },
+    {
+      "id": "demo-ref-2",
+      "source_document": "DEMO-R",
+      "source_section": "4",
+      "target_document": "DEMO-A",
+      "target_section": "1",
+      "quote": "A report under section 1 of the Synthetic Reporting Act must use form A.",
+      "source_url": "https://example.invalid/synthetic-reporting-regulations#s-4"
+    }
+  ]
+}

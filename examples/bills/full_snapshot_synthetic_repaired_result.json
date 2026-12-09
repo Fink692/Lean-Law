@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0",
+  "status": "ok",
+  "applied": true,
+  "proposal": {
+    "id": "SYNTHETIC-RENUMBER-A1-3",
+    "title": "Hypothetical renumbering with explicit corresponding citation changes",
+    "synthetic": true
+  },
+  "scope": "Structural lint of the supplied registry and explicitly normalized amendment operations only. Missing targets can reflect corpus or extraction limits. No conclusion about statutory meaning, commencement, constitutionality, bilingual equivalence, or legal validity follows from these findings. Renumbering does not implicitly amend incoming citations.",
+  "validation_errors": [],
+  "existing_findings": [],
+  "introduced_findings": [],
+  "resolved_findings": [],
+  "remaining_findings": [],
+  "changes": [
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 0,
+      "operation_number": 1,
+      "operation_id": "operation:1",
+      "operation": "rename",
+      "clause": "1 (English and French)",
+      "document": "eng:act:A-1",
+      "section": "3",
+      "new_section": "3.999"
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 1,
+      "operation_number": 2,
+      "operation_id": "operation:2",
+      "operation": "rename",
+      "clause": "1 (English and French)",
+      "document": "fra:act:A-1",
+      "section": "3",
+      "new_section": "3.999"
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 2,
+      "operation_number": 3,
+      "operation_id": "operation:3",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-6273",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 3,
+      "operation_number": 4,
+      "operation_id": "operation:4",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-9218",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 4,
+      "operation_number": 5,
+      "operation_id": "operation:5",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-19670",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 5,
+      "operation_number": 6,
+      "operation_id": "operation:6",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-50950",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 6,
+      "operation_number": 7,
+      "operation_id": "operation:7",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-50952",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 7,
+      "operation_number": 8,
+      "operation_id": "operation:8",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-54499",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 8,
+      "operation_number": 9,
+      "operation_id": "operation:9",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-81290",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 9,
+      "operation_number": 10,
+      "operation_id": "operation:10",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-86777",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 10,
+      "operation_number": 11,
+      "operation_id": "operation:11",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-91554",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 11,
+      "operation_number": 12,
+      "operation_id": "operation:12",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-159796",
+      "old_target": {
+        "document": "eng:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "eng:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 12,
+      "operation_number": 13,
+      "operation_id": "operation:13",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-235389",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 13,
+      "operation_number": 14,
+      "operation_id": "operation:14",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-245747",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 14,
+      "operation_number": 15,
+      "operation_id": "operation:15",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-276620",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 15,
+      "operation_number": 16,
+      "operation_id": "operation:16",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-276622",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 16,
+      "operation_number": 17,
+      "operation_id": "operation:17",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-280103",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 17,
+      "operation_number": 18,
+      "operation_id": "operation:18",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-303967",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 18,
+      "operation_number": 19,
+      "operation_id": "operation:19",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-309339",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 19,
+      "operation_number": 20,
+      "operation_id": "operation:20",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-313995",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    },
+    {
+      "proposal_id": "SYNTHETIC-RENUMBER-A1-3",
+      "operation_index": 20,
+      "operation_number": 21,
+      "operation_id": "operation:21",
+      "operation": "retarget",
+      "clause": "2 (explicit corresponding citation change)",
+      "reference": "corpus-ref-371451",
+      "old_target": {
+        "document": "fra:act:A-1",
+        "section": "3"
+      },
+      "new_target": {
+        "document": "fra:act:A-1",
+        "section": "3.999"
+      }
+    }
+  ],
+  "analysis_gaps": [],
+  "counts": {
+    "before": {
+      "documents": 11754,
+      "sections": 256436,
+      "references": 133360
+    },
+    "after": {
+      "documents": 11754,
+      "sections": 256436,
+      "references": 133360
+    },
+    "existing": 0,
+    "introduced": 0,
+    "resolved": 0,
+    "remaining": 0
+  },
+  "corpus_projection": {
+    "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "documents": 11754,
+    "section_identifiers": 244682,
+    "document_sentinels": 11754,
+    "included_reference_records": 133360,
+    "omitted_reference_records": {
+      "reference_not_uniquely_resolved_to_present_target": 306539,
+      "source_outside_main_body_or_enacting_order": 11155,
+      "unsupported_containing_section": 12
+    },
+    "duplicate_section_identifiers": [
+      {
+        "document": "eng:act:N-16.62",
+        "section": "15.1"
+      },
+      {
+        "document": "fra:act:N-16.62",
+        "section": "15.1"
+      }
+    ],
+    "granularity": "containing section, with explicit $document sentinels for instrument-level links",
+    "limitations": [
+      "Does not lint paragraph/subsection removals inside a surviving section.",
+      "Only uniquely resolved present-target references from supported contexts are projected.",
+      "An incoming citation can retain a valid section number while its legal meaning changes.",
+      "No arbitrary bill-prose parsing, historical baseline replay or legal validity conclusion."
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "status": "rejected",
+  "applied": false,
+  "proposal": {
+    "id": "DEMO-BILL-AMBIGUOUS",
+    "title": "Synthetic demonstration: reject an ambiguous phrase amendment",
+    "synthetic": true
+  },
+  "scope": "Structural lint of the supplied registry and explicitly normalized amendment operations only. Missing targets can reflect corpus or extraction limits. No conclusion about statutory meaning, commencement, constitutionality, bilingual equivalence, or legal validity follows from these findings. Renumbering does not implicitly amend incoming citations.",
+  "validation_errors": [
+    {
+      "path": "proposal.operations[0]",
+      "code": "ambiguous_old_text",
+      "message": "The old_text occurs more than once, including possible overlapping occurrences. Supply a larger unique passage."
+    }
+  ],
+  "existing_findings": [],
+  "introduced_findings": [],
+  "resolved_findings": [],
+  "remaining_findings": [],
+  "changes": [],
+  "analysis_gaps": [],
+  "counts": {
+    "before": {
+      "documents": 2,
+      "sections": 4,
+      "references": 2
+    },
+    "after": {
+      "documents": 2,
+      "sections": 4,
+      "references": 2
+    },
+    "existing": 0,
+    "introduced": 0,
+    "resolved": 0,
+    "remaining": 0
+  }
+}

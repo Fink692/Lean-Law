@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "status": "ok",
+  "applied": true,
+  "proposal": {
+    "id": "C-213-42-1-first-reading-full-snapshot-replay",
+    "title": "C-213 historic first-reading proposal replayed against project snapshot",
+    "synthetic": false,
+    "source_url": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-213/first-reading",
+    "review_status": "Historical first-reading proposal, manually normalized, against the containing-section projection of the full pinned later corpus; not the 2016 baseline or a complete legal bill review."
+  },
+  "scope": "Structural lint of the supplied registry and explicitly normalized amendment operations only. Missing targets can reflect corpus or extraction limits. No conclusion about statutory meaning, commencement, constitutionality, bilingual equivalence, or legal validity follows from these findings. Renumbering does not implicitly amend incoming citations.",
+  "validation_errors": [],
+  "existing_findings": [],
+  "introduced_findings": [],
+  "resolved_findings": [],
+  "remaining_findings": [],
+  "changes": [
+    {
+      "proposal_id": "C-213-42-1-first-reading-full-snapshot-replay",
+      "operation_index": 0,
+      "operation_number": 1,
+      "operation_id": "clause-1-eng",
+      "operation": "replace",
+      "clause": "1",
+      "source_url": "https://www.parl.ca/Content/Bills/421/Private/C-213/C-213_1/C-213_E.xml",
+      "quote": "Section 3 of the Canada Elections Act is replaced by the following:",
+      "document": "eng:act:E-2.01",
+      "section": "3"
+    },
+    {
+      "proposal_id": "C-213-42-1-first-reading-full-snapshot-replay",
+      "operation_index": 1,
+      "operation_number": 2,
+      "operation_id": "clause-1-fra",
+      "operation": "replace",
+      "clause": "1",
+      "source_url": "https://www.parl.ca/Content/Bills/421/Private/C-213/C-213_1/C-213_F.xml",
+      "quote": "L’article 3 de la Loi électorale du Canada est remplacé par ce qui suit :",
+      "document": "fra:act:E-2.01",
+      "section": "3"
+    }
+  ],
+  "analysis_gaps": [],
+  "counts": {
+    "before": {
+      "documents": 11754,
+      "sections": 256436,
+      "references": 133360
+    },
+    "after": {
+      "documents": 11754,
+      "sections": 256436,
+      "references": 133360
+    },
+    "existing": 0,
+    "introduced": 0,
+    "resolved": 0,
+    "remaining": 0
+  },
+  "corpus_projection": {
+    "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "documents": 11754,
+    "section_identifiers": 244682,
+    "document_sentinels": 11754,
+    "included_reference_records": 133360,
+    "omitted_reference_records": {
+      "reference_not_uniquely_resolved_to_present_target": 306539,
+      "source_outside_main_body_or_enacting_order": 11155,
+      "unsupported_containing_section": 12
+    },
+    "duplicate_section_identifiers": [
+      {
+        "document": "eng:act:N-16.62",
+        "section": "15.1"
+      },
+      {
+        "document": "fra:act:N-16.62",
+        "section": "15.1"
+      }
+    ],
+    "granularity": "containing section, with explicit $document sentinels for instrument-level links",
+    "limitations": [
+      "Does not lint paragraph/subsection removals inside a surviving section.",
+      "Only uniquely resolved present-target references from supported contexts are projected.",
+      "An incoming citation can retain a valid section number while its legal meaning changes.",
+      "No arbitrary bill-prose parsing, historical baseline replay or legal validity conclusion."
+    ]
+  }
+}

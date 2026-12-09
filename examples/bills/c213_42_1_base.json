@@ -1,0 +1,25 @@
+{
+  "documents": [
+    {
+      "id": "eng:act:E-2.01",
+      "title": "Canada Elections Act",
+      "sections": [
+        "3"
+      ],
+      "texts": {
+        "3": "Every person who is a Canadian citizen and who on polling day is 18 years of age or older is qualified as an elector."
+      }
+    },
+    {
+      "id": "fra:act:E-2.01",
+      "title": "Loi électorale du Canada",
+      "sections": [
+        "3"
+      ],
+      "texts": {
+        "3": "A qualité d’électeur toute personne qui est citoyen canadien et qui, le jour du scrutin, a atteint l’âge de dix-huit ans."
+      }
+    }
+  ],
+  "references": []
+}

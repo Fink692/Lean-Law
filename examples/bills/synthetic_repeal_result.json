@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "status": "ok",
+  "applied": true,
+  "proposal": {
+    "id": "DEMO-BILL-REPEAL",
+    "title": "Synthetic demonstration: repeal a section that two provisions cite",
+    "synthetic": true
+  },
+  "scope": "Structural lint of the supplied registry and explicitly normalized amendment operations only. Missing targets can reflect corpus or extraction limits. No conclusion about statutory meaning, commencement, constitutionality, bilingual equivalence, or legal validity follows from these findings. Renumbering does not implicitly amend incoming citations.",
+  "validation_errors": [],
+  "existing_findings": [],
+  "introduced_findings": [
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "demo-ref-1",
+      "source": {
+        "document": "DEMO-A",
+        "section": "2",
+        "quote": "The report required by section 1 must be signed.",
+        "source_url": "https://example.invalid/synthetic-reporting-act#s-2"
+      },
+      "target": {
+        "document": "DEMO-A",
+        "section": "1"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "DEMO-BILL-REPEAL",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1",
+          "quote": "Section 1 of the Synthetic Reporting Act is repealed.",
+          "document": "DEMO-A",
+          "section": "1"
+        }
+      ]
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "demo-ref-2",
+      "source": {
+        "document": "DEMO-R",
+        "section": "4",
+        "quote": "A report under section 1 of the Synthetic Reporting Act must use form A.",
+        "source_url": "https://example.invalid/synthetic-reporting-regulations#s-4"
+      },
+      "target": {
+        "document": "DEMO-A",
+        "section": "1"
+      },
+      "introduced_by": [
+        {
+          "proposal_id": "DEMO-BILL-REPEAL",
+          "operation_index": 0,
+          "operation_number": 1,
+          "operation_id": "operation:1",
+          "operation": "remove",
+          "clause": "1",
+          "quote": "Section 1 of the Synthetic Reporting Act is repealed.",
+          "document": "DEMO-A",
+          "section": "1"
+        }
+      ]
+    }
+  ],
+  "resolved_findings": [],
+  "remaining_findings": [
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "demo-ref-1",
+      "source": {
+        "document": "DEMO-A",
+        "section": "2",
+        "quote": "The report required by section 1 must be signed.",
+        "source_url": "https://example.invalid/synthetic-reporting-act#s-2"
+      },
+      "target": {
+        "document": "DEMO-A",
+        "section": "1"
+      }
+    },
+    {
+      "category": "unresolved_reference_target",
+      "severity": "review",
+      "reason": "section_absent",
+      "reference_id": "demo-ref-2",
+      "source": {
+        "document": "DEMO-R",
+        "section": "4",
+        "quote": "A report under section 1 of the Synthetic Reporting Act must use form A.",
+        "source_url": "https://example.invalid/synthetic-reporting-regulations#s-4"
+      },
+      "target": {
+        "document": "DEMO-A",
+        "section": "1"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "proposal_id": "DEMO-BILL-REPEAL",
+      "operation_index": 0,
+      "operation_number": 1,
+      "operation_id": "operation:1",
+      "operation": "remove",
+      "clause": "1",
+      "quote": "Section 1 of the Synthetic Reporting Act is repealed.",
+      "document": "DEMO-A",
+      "section": "1"
+    }
+  ],
+  "analysis_gaps": [],
+  "counts": {
+    "before": {
+      "documents": 2,
+      "sections": 4,
+      "references": 2
+    },
+    "after": {
+      "documents": 2,
+      "sections": 3,
+      "references": 2
+    },
+    "existing": 0,
+    "introduced": 2,
+    "resolved": 0,
+    "remaining": 2
+  }
+}

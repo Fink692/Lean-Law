@@ -1,0 +1,14 @@
+{
+  "id": "DEMO-BILL-RENUMBER",
+  "title": "Synthetic demonstration: renumber and explicitly repair both citations",
+  "synthetic": true,
+  "operations": [
+    {"op": "rename", "document": "DEMO-A", "section": "1", "new_section": "10", "clause": "1"},
+    {"op": "replace_text", "document": "DEMO-A", "section": "2", "old_text": "section 1", "new_text": "section 10", "clause": "2", "references": [
+      {"id": "demo-ref-1", "target_document": "DEMO-A", "target_section": "10", "quote": "The report required by section 10 must be signed.", "source_url": "https://example.invalid/synthetic-reporting-act#s-2"}
+    ]},
+    {"op": "replace_text", "document": "DEMO-R", "section": "4", "old_text": "section 1", "new_text": "section 10", "clause": "3", "references": [
+      {"id": "demo-ref-2", "target_document": "DEMO-A", "target_section": "10", "quote": "A report under section 10 of the Synthetic Reporting Act must use form A.", "source_url": "https://example.invalid/synthetic-reporting-regulations#s-4"}
+    ]}
+  ]
+}

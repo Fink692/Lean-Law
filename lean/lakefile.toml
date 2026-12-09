@@ -1,0 +1,10 @@
+name = "canada-law"
+version = "0.1.0"
+defaultTargets = ["CanadaLaw", "canada-law-check"]
+
+[[lean_lib]]
+name = "CanadaLaw"
+
+[[lean_exe]]
+name = "canada-law-check"
+root = "Main"

@@ -1,0 +1,30 @@
+import CanadaLaw
+
+#print axioms CanadaLaw.mem_allWorlds
+#print axioms CanadaLaw.pairConflict_spec
+#print axioms CanadaLaw.conflict_no_compliant
+#print axioms CanadaLaw.hasConflict_iff
+#print axioms CanadaLaw.hasConflict_sound
+#print axioms CanadaLaw.no_conflict_compliant
+#print axioms CanadaLaw.hasConflict_false_iff_compliant
+#print axioms CanadaLaw.witnesses_sound
+#print axioms CanadaLaw.interval_empty_iff
+#print axioms CanadaLaw.interval_intersect_iff
+#print axioms CanadaLaw.interval_conflict_sound
+#print axioms CanadaLaw.interval_nonempty_witness
+#print axioms CanadaLaw.reference_endpoints_bounded
+#print axioms CanadaLaw.duplicateLabel_sound
+#print axioms CanadaLaw.missingLabel_sound
+#print axioms CanadaLaw.Synthetic.overlapping_demands_conflict
+#print axioms CanadaLaw.Synthetic.exception_prevents_conflict
+#print axioms CanadaLaw.Synthetic.explicit_priority_resolves_conflict
+#print axioms CanadaLaw.Synthetic.disjoint_contexts_are_consistent
+#print axioms CanadaLaw.Synthetic.inactive_context_is_consistent
+#print axioms CanadaLaw.Synthetic.fixture_witness_count
+#print axioms CanadaLaw.Synthetic.synthetic_numeric_conflict
+#print axioms CanadaLaw.Constitution.hypothetical_bill_conflict_sound
+#print axioms CanadaLaw.Constitution.hypothetical_seven_year_ordinary_bill_flagged
+#print axioms CanadaLaw.Constitution.ordinary_five_year_term_meets_selected_constraint
+#print axioms CanadaLaw.Constitution.exception_at_exactly_one_third_is_preserved
+#print axioms CanadaLaw.Constitution.opposition_above_one_third_blocks_selected_exception
+#print axioms CanadaLaw.Constitution.qualifying_emergency_alone_is_insufficient

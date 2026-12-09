@@ -1,0 +1,29 @@
+{
+  "source_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+  "documents": 11754,
+  "section_identifiers": 244682,
+  "document_sentinels": 11754,
+  "included_reference_records": 133360,
+  "omitted_reference_records": {
+    "reference_not_uniquely_resolved_to_present_target": 306539,
+    "source_outside_main_body_or_enacting_order": 11155,
+    "unsupported_containing_section": 12
+  },
+  "duplicate_section_identifiers": [
+    {
+      "document": "eng:act:N-16.62",
+      "section": "15.1"
+    },
+    {
+      "document": "fra:act:N-16.62",
+      "section": "15.1"
+    }
+  ],
+  "granularity": "containing section, with explicit $document sentinels for instrument-level links",
+  "limitations": [
+    "Does not lint paragraph/subsection removals inside a surviving section.",
+    "Only uniquely resolved present-target references from supported contexts are projected.",
+    "An incoming citation can retain a valid section number while its legal meaning changes.",
+    "No arbitrary bill-prose parsing, historical baseline replay or legal validity conclusion."
+  ]
+}

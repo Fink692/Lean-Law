@@ -1,0 +1,33 @@
+{
+  "id": "C-213-42-1-first-reading-full-snapshot-replay",
+  "title": "C-213 historic first-reading proposal replayed against project snapshot",
+  "synthetic": false,
+  "source_url": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-213/first-reading",
+  "review_status": "Historical first-reading proposal, manually normalized, against the containing-section projection of the full pinned later corpus; not the 2016 baseline or a complete legal bill review.",
+  "operations": [
+    {
+      "op": "replace",
+      "id": "clause-1-eng",
+      "document": "eng:act:E-2.01",
+      "section": "3",
+      "text": "Every person who is a Canadian citizen and is 16 years of age or older on polling day is qualified as an elector.",
+      "references": [],
+      "clause": "1",
+      "source_url": "https://www.parl.ca/Content/Bills/421/Private/C-213/C-213_1/C-213_E.xml",
+      "quote": "Section 3 of the Canada Elections Act is replaced by the following:",
+      "notes": "Complete replacement text from adjacent Body/Section label3. No citation occurs within the replacement sentence."
+    },
+    {
+      "op": "replace",
+      "id": "clause-1-fra",
+      "document": "fra:act:E-2.01",
+      "section": "3",
+      "text": "A qualité d’électeur toute personne qui, le jour du scrutin, est citoyen canadien et a atteint l’âge de seize ans.",
+      "references": [],
+      "clause": "1",
+      "source_url": "https://www.parl.ca/Content/Bills/421/Private/C-213/C-213_1/C-213_F.xml",
+      "quote": "L’article 3 de la Loi électorale du Canada est remplacé par ce qui suit :",
+      "notes": "Complete replacement text from adjacent Body/Section label3. No citation occurs within the replacement sentence."
+    }
+  ]
+}

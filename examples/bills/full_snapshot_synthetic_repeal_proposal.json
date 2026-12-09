@@ -1,0 +1,19 @@
+{
+  "id": "SYNTHETIC-REPEAL-A1-3",
+  "title": "Hypothetical repeal of the Access to Information Act definitions section",
+  "synthetic": true,
+  "operations": [
+    {
+      "op": "remove",
+      "document": "eng:act:A-1",
+      "section": "3",
+      "clause": "1 (English and French)"
+    },
+    {
+      "op": "remove",
+      "document": "fra:act:A-1",
+      "section": "3",
+      "clause": "1 (English and French)"
+    }
+  ]
+}

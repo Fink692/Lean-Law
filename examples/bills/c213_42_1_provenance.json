@@ -1,0 +1,43 @@
+{
+  "bill_manifest": "data/source/bills/C-213_42-1_manifest.json",
+  "baseline_scope": "Only Canada Elections Act section3, English and French. No incoming or outgoing cross-reference analysis beyond this reduced registry.",
+  "baseline_sources": [
+    {
+      "language": "eng",
+      "path": "data/source/justice/eng/acts/E-2.01.xml",
+      "sha256": "4dfc0f1cbe0a06a0f4cbbe5c86da733e73a4c4c054dca309635fc59601c73846",
+      "current_date": "2026-09-21",
+      "section_xpath": "/Statute/Body/Section[3]",
+      "text_sha256": "3637a28452afd2522ba2707d515a1b0d39ea21284ad51a2829171b29c79f67a0"
+    },
+    {
+      "language": "fra",
+      "path": "data/source/justice/fra/lois/E-2.01.xml",
+      "sha256": "70d2723984ca00edce745a9954417cfddb13b26b1ab16594c4c75797991d8322",
+      "current_date": "2026-09-21",
+      "section_xpath": "/Statute/Body/Section[3]",
+      "text_sha256": "a1636bc74b20ee1afd2920bca95000fe3ee24aad58861ca071221d412161d8e5"
+    }
+  ],
+  "amendment_text_sources": [
+    {
+      "language": "eng",
+      "path": "data/source/bills/C-213_42-1_first-reading_eng.xml",
+      "sha256": "aee7a1d0d2971f0653dfd602ed140efb76d7b2bd833fe56b0de711d49e97bc9a",
+      "amending_xpath": "/Bill/Body/Section[1]",
+      "replacement_xpath": "/Bill/Body/Section[2]"
+    },
+    {
+      "language": "fra",
+      "path": "data/source/bills/C-213_42-1_first-reading_fra.xml",
+      "sha256": "e3d351c94203debadf78d8b06f243159cb89a04448a82b0f9382d091f4fbddb8",
+      "amending_xpath": "/Bill/Body/Section[1]",
+      "replacement_xpath": "/Bill/Body/Section[2]"
+    }
+  ],
+  "notices": [
+    "First reading January 28, 2016. The XML root 2010 date-time is a template timestamp, not the publication date.",
+    "The bill uses whole-section replacement, so word-order differences from current text are preserved.",
+    "Operation applicability is demonstrated against the downloaded snapshot; this is not a reconstruction of the 2016 baseline or a claim that the bill is pending."
+  ]
+}
