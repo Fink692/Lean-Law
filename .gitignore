@@ -21,3 +21,6 @@ __pycache__/
 /data/source/justice-snapshot.json
 *.zip
 /release-assets/
+/data/source/justice-pinned/
+/lean/CanadaLaw/Generated/
+/repaired.json
