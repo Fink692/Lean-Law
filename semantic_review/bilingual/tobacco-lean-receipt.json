@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-08T20:21:30.377006+00:00",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "command": [
+    "/tmp/canada-law-lean-toolchain/lean-4.19.0-linux/bin/lean",
+    "-o",
+    "/workspace/scratch/5634de0eb24e/canada-law/semantic_review/bilingual/TobaccoRates.olean",
+    "/workspace/scratch/5634de0eb24e/canada-law/semantic_review/bilingual/TobaccoRates.lean"
+  ],
+  "exit_code": 0,
+  "source_sha256": "d8e137419858d322f45a26cb4bf27399faf0174bd949da8e0c16134789034f6f",
+  "verifier_sha256": "9504641defc61485404f8263a67f1b4bf6b2a42e3c9fa82ce5d01968938e8e8c",
+  "evidence_manifest_sha256": "dc74d5a6db1e6c066ca98e31525e412ad98ac86062058c4eb776adf18a6be2a3",
+  "evidence_files_checked": 7,
+  "validated_frozen_nodes": [
+    {
+      "node_id": 712320,
+      "doc_id": "eng:regulation:SOR-86-239",
+      "source_sha256": "13d48eb76905768d3211af7aaef8328bda2281bde17cb8032341f5ab4e8fb673",
+      "text_sha256": "47b2f894d1cc76eb739157d067be98bf458d880b897827fbce30fe5c99b356bf"
+    },
+    {
+      "node_id": 1472598,
+      "doc_id": "fra:regulation:SOR-86-239",
+      "source_sha256": "eb4f0fe5101316ccb65f347f6178d166d431ec8ef2506264374b4db7de919ba6",
+      "text_sha256": "28ec1c29b63d425cd35e0b751d89e5155d26bf8b9204b357c3c03d84531347fa"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.dollar_cent_conversion",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.english_rate_conversion",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.french_rate_conversion",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.tenfold_rate",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.tenfold_total",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.every_positive_quantity_differs",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.thousand_pounds_english_is_25_dollars",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.thousand_pounds_french_is_250_cents",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.zero_quantity_equal_negative_control",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.original_rates_equal_negative_control",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.TobaccoRates.original_totals_equal_negative_control",
+      "axioms": []
+    }
+  ],
+  "log_sha256": "6b841219a3d88cbc43613b25eaf5c69e785fae57eedc59e2cab2f03a99630b30",
+  "object_sha256": "ff365751840d3a91e2487eefb3970d7f99dd20575f890bd6554ea018d1bb4f93",
+  "trust_boundary": "Numeric normalization and original-scan visual interpretation are manual; kernel checks arithmetic only. No current payable-rate or actual-loss conclusion."
+}

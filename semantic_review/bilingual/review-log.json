@@ -1,0 +1,64 @@
+{
+  "review_date": "2026-12-08",
+  "screening_statistics": {
+    "aligned_node_pairs": 451403,
+    "numeric_token_difference": 26831,
+    "not_unique_aligned_node": 78108,
+    "paired_documents": 5877
+  },
+  "statistics_are_error_counts": false,
+  "novelty": "NOT_ESTABLISHED",
+  "cases": [
+    {
+      "id": "ACA-54-1-a-committee-regression",
+      "status": "confirmed_introduced_drafting_reference_defect",
+      "evidence": "accessible-evidence.json",
+      "note": "ACCESSIBLE_CANADA_REFERENCE.md",
+      "operative_contradiction_established": false,
+      "proof_count": 10
+    },
+    {
+      "id": "SOR-86-239-4-1-tenfold-consolidation",
+      "status": "confirmed_consolidation_discrepancy",
+      "evidence": "tobacco-evidence.json",
+      "note": "TOBACCO_RATE.md",
+      "operative_contradiction_established": false,
+      "proof_count": 11
+    },
+    {
+      "id": "SOR-2013-24-trailer-year-boundary",
+      "status": "not_established_operative_due_to_suspensions",
+      "owner": "../numeric",
+      "use_owner_final_dossier": true
+    },
+    {
+      "id": "ITA-112-2-4-b-i",
+      "status": "delegated_original_and_semantic_review",
+      "owner": "../numeric",
+      "use_owner_final_dossier": true
+    },
+    {
+      "id": "FPSLRA-184-1",
+      "status": "known_judicial_positive_control_not_new",
+      "outcome_change_established_here": false,
+      "official_context_url": "https://www.fpslreb-crtespf.gc.ca/en/about-us/annual-reports/2023-2024/fpslreb-ar-202324.html"
+    }
+  ],
+  "unpromoted_leads": [
+    "H-6 15(5)",
+    "C-7.5 183.04(2)",
+    "C-7.8 188.04(2)",
+    "SOR-67-346 22(3)",
+    "SOR-82-381 7(3)",
+    "I-3.3 108(1.1)(b)(ii)",
+    "SOR-2018-69"
+  ],
+  "unpromoted_leads_are_findings": false,
+  "important_negative_controls": [
+    "Original tobacco French rate0,025 dollars agrees with English2.5cents.",
+    "Zero tobacco quantity gives equal zero totals.",
+    "C-81 first-reading51(1) resolves before the actual committee replacement.",
+    "Hypothetical ACA repair51(1) restores reference validity and French agreement.",
+    "Trailer standards were subject to interim suspensions; model-year mismatch does not alone prove operative divergence."
+  ]
+}

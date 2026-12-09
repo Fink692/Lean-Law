@@ -1,0 +1,229 @@
+{
+  "case_id": "BILINGUAL-TOBACCO-4-1",
+  "status": "confirmed_consolidation_discrepancy",
+  "title": "Tenfold rate discrepancy introduced between original Gazette and current French consolidation",
+  "reviewed_at_utc": "2026-12-08",
+  "instrument": "SOR/86-239",
+  "section": "4(1)",
+  "corpus_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+  "scope": "Exact printed amounts; neither current payable-rate determination nor actual loss established.",
+  "frozen_evidence": [
+    {
+      "document": {
+        "doc_id": "eng:regulation:SOR-86-239",
+        "instrument_id": "regulation:SOR-86-239",
+        "language": "eng",
+        "kind": "regulation",
+        "title": "Ontario Flue-Cured Tobacco Licence Charges (Interprovincial and Export) Order",
+        "source_path": "eng/regulations/SOR-86-239.xml",
+        "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-239/FullText.html",
+        "source_sha256": "13d48eb76905768d3211af7aaef8328bda2281bde17cb8032341f5ab4e8fb673",
+        "root_node": 712308,
+        "status": "present",
+        "current_date": "2025-07-24",
+        "pit_date": "2006-03-22",
+        "last_amended": "2006-03-22",
+        "lookup_current_date": "20261030",
+        "attributes_json": "{\"{http://justice.gc.ca/lims}pit-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}lastAmendedDate\": \"2006-03-22\", \"{http://justice.gc.ca/lims}current-date\": \"2025-07-24\", \"{http://justice.gc.ca/lims}inforce-start-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}fid\": \"892933\", \"{http://justice.gc.ca/lims}id\": \"892933\", \"gazette-part\": \"II\", \"regulation-type\": \"SOR\", \"{http://www.w3.org/XML/1998/namespace}lang\": \"en\", \"lookup\": {\"AlphaNumber\": \"SOR/86-239\", \"Language\": \"en\", \"ShortTitle\": \"Ontario Flue-Cured Tobacco Licence Charges (Interprovincial and Export) Order\", \"ReversedShortTitle\": \"Ontario Flue-Cured Tobacco Licence Charges (Interprovincial and Export) Order\", \"LastConsolidationDate\": \"20261030\", \"ConsolidateFlag\": \"True\", \"lookup_id\": \"892933e\", \"other_language_id\": \"881261f\"}}",
+        "enabling_json": "[\"A-6\"]"
+      },
+      "node": {
+        "node_id": 712320,
+        "doc_id": "eng:regulation:SOR-86-239",
+        "parent_id": 712319,
+        "kind": "Subsection",
+        "label": "(1)",
+        "citation": "4(1)",
+        "section_label": "4",
+        "region": "body",
+        "status": "present",
+        "lims_id": "892956",
+        "lims_fid": "892956",
+        "inforce_start": "2006-03-22",
+        "enacted_date": "",
+        "last_amended": "",
+        "source_xpath": "/Regulation[1]/Body[1]/Section[4]/Subsection[1]",
+        "source_line": 1,
+        "own_text": "Every licensed producer shall pay licence charges to the Commodity Board at the rate of 2.5¢ for each pound or fraction thereof of tobacco marketed by the producer.",
+        "text_sha256": "47b2f894d1cc76eb739157d067be98bf458d880b897827fbce30fe5c99b356bf",
+        "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}fid\": \"892956\", \"{http://justice.gc.ca/lims}id\": \"892956\"}"
+      },
+      "history": [],
+      "source_file": "data/source/justice/eng/regulations/SOR-86-239.xml"
+    },
+    {
+      "document": {
+        "doc_id": "fra:regulation:SOR-86-239",
+        "instrument_id": "regulation:SOR-86-239",
+        "language": "fra",
+        "kind": "regulation",
+        "title": "Ordonnance sur les droits de permis à payer sur le tabac jaune de l’Ontario (marché interprovincial et commerce d’exportation)",
+        "source_path": "fra/reglements/DORS-86-239.xml",
+        "source_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-239/FullText.html",
+        "source_sha256": "eb4f0fe5101316ccb65f347f6178d166d431ec8ef2506264374b4db7de919ba6",
+        "root_node": 1472586,
+        "status": "present",
+        "current_date": "2025-07-24",
+        "pit_date": "2006-03-22",
+        "last_amended": "2006-03-22",
+        "lookup_current_date": "20261030",
+        "attributes_json": "{\"{http://justice.gc.ca/lims}pit-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}lastAmendedDate\": \"2006-03-22\", \"{http://justice.gc.ca/lims}current-date\": \"2025-07-24\", \"{http://justice.gc.ca/lims}inforce-start-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}fid\": \"881261\", \"{http://justice.gc.ca/lims}id\": \"881261\", \"gazette-part\": \"II\", \"regulation-type\": \"SOR\", \"{http://www.w3.org/XML/1998/namespace}lang\": \"fr\", \"lookup\": {\"AlphaNumber\": \"DORS/86-239\", \"Language\": \"fr\", \"ShortTitle\": \"Ordonnance sur les droits de permis à payer sur le tabac jaune de l’Ontario (marché interprovincial et commerce d’exportation)\", \"ReversedShortTitle\": \"Droits de permis à payer sur le tabac jaune de l’Ontario (marché interprovincial et commerce d’exportation), Ordonnance sur les\", \"LastConsolidationDate\": \"20261030\", \"ConsolidateFlag\": \"True\", \"lookup_id\": \"881261f\", \"other_language_id\": \"892933e\"}}",
+        "enabling_json": "[\"A-6\"]"
+      },
+      "node": {
+        "node_id": 1472598,
+        "doc_id": "fra:regulation:SOR-86-239",
+        "parent_id": 1472597,
+        "kind": "Subsection",
+        "label": "(1)",
+        "citation": "4(1)",
+        "section_label": "4",
+        "region": "body",
+        "status": "present",
+        "lims_id": "881284",
+        "lims_fid": "881284",
+        "inforce_start": "2006-03-22",
+        "enacted_date": "",
+        "last_amended": "",
+        "source_xpath": "/Regulation[1]/Body[1]/Section[4]/Subsection[1]",
+        "source_line": 1,
+        "own_text": "Tout producteur agréé paie à l’Office de commercialisation des droits de permis aux taux de 0,0025 $ la livre ou fraction de livre de tabac vendu par ce producteur.",
+        "text_sha256": "28ec1c29b63d425cd35e0b751d89e5155d26bf8b9204b357c3c03d84531347fa",
+        "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2006-03-22\", \"{http://justice.gc.ca/lims}fid\": \"881284\", \"{http://justice.gc.ca/lims}id\": \"881284\"}"
+      },
+      "history": [],
+      "source_file": "data/source/justice/fra/reglements/DORS-86-239.xml"
+    }
+  ],
+  "live_evidence": [
+    {
+      "name": "tobacco-consolidation.pdf",
+      "url": "https://laws-lois.justice.gc.ca/PDF/SOR-86-239.pdf",
+      "final_url": "https://laws-lois.justice.gc.ca/PDF/SOR-86-239.pdf",
+      "bytes": 278463,
+      "sha256": "9f61169bbe3879adc55e396284ee61a73cab33099eca9b6b41577efc2318b7fc",
+      "status": "saved",
+      "fetched_at_utc": "2026-12-08T20:01:25.393444+00:00"
+    },
+    {
+      "name": "tobacco-eng.html",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-239/section-4.html?wbdisable=true",
+      "final_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-239/section-4.html?wbdisable=true",
+      "bytes": 17134,
+      "sha256": "97765b3d1e6c0010f42e0785dccf7d4a777c8ba6e046c7b9b7a8ca37bf22d649",
+      "status": "saved",
+      "fetched_at_utc": "2026-12-08T20:01:24.773959+00:00"
+    },
+    {
+      "name": "tobacco-fra.html",
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-239/page-1.html",
+      "final_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-239/page-1.html",
+      "bytes": 21694,
+      "sha256": "c320b9a5e235ef1fc4ad16717f86e76af93b848bdf8c5bdcce40aa8251b2b97f",
+      "status": "saved",
+      "fetched_at_utc": "2026-12-08T20:01:24.756780+00:00"
+    }
+  ],
+  "original_evidence": {
+    "url": "https://data2.archives.ca/obj/001060x/f2/cgc_p2-0_v120_n006_t000_000_19860319_p00000.pdf",
+    "file": "semantic_review/bilingual/tobacco-original-gazette.pdf",
+    "sha256": "562db2d8e56430293974910cabe990153a7181785f408166ea2d838ece568f44",
+    "bytes": 23547224,
+    "fetched_at": "2026-12-08T20:07:00.264086+00:00"
+  },
+  "original_publication": {
+    "part": "II",
+    "volume": 120,
+    "issue": 6,
+    "date": "1986-03-19",
+    "printed_pages": [
+      929,
+      930
+    ],
+    "pdf_pages_one_based": [
+      5,
+      6
+    ],
+    "rates_pdf_page_one_based": 6,
+    "english_printed_rate": "2.5¢",
+    "french_printed_rate": "0,025 $",
+    "visual_review": true,
+    "ocr_warning": "Embedded OCR misreads the French rate as 0,075 S. The printed scan visibly reads 0,025 $. Numerical finding relies on the page image, not OCR."
+  },
+  "current_publication": {
+    "current_to": "2026-11-12",
+    "rates_pdf_page_one_based": 6,
+    "printed_page": 2,
+    "english_printed_rate": "2.5¢",
+    "french_printed_rate": "0,0025 $",
+    "visual_review": true
+  },
+  "normalized_rates": {
+    "unit": "1/10000 CAD per chargeable whole-pound unit",
+    "english": 250,
+    "current_french": 25,
+    "original_french": 250,
+    "ratio_english_to_current_french": 10
+  },
+  "conditional_witness": {
+    "whole_pounds": 1000,
+    "english_cad": "25.00",
+    "current_french_cad": "2.50",
+    "original_french_cad": "25.00",
+    "assumptions": [
+      "Transaction satisfies all scope and licensing conditions.",
+      "Each whole pound is one chargeable unit.",
+      "No later overriding instrument changes the applicable rate."
+    ],
+    "actual_transaction_or_loss_established": false
+  },
+  "source_precedence": {
+    "authority": "Legislation Revision and Consolidation Act, R.S.C.1985,c.S-20,s31(3)",
+    "evidence": "Current consolidation PDF p2 reproduces rule: original regulation or subsequent amendment as registered prevails over inconsistent consolidated regulation.",
+    "effect": "The scan supports an apparent French consolidation/transcription defect; it does not show a difference between the original enacted English and French rates."
+  },
+  "origin": {
+    "original_instrument_rate_discrepancy": false,
+    "first_bad_consolidation_date": "NOT_ESTABLISHED",
+    "specific_amending_instrument_introducing_mismatch": "NOT_ESTABLISHED",
+    "current_index_check": "June30,2026 Gazette consolidated index lists SOR86-239 without amendments or errata; absence is supporting evidence, not a complete causal audit."
+  },
+  "limitations": [
+    "Original Gazette publication inspected, not independently certified Privy Council registered copy.",
+    "Later Board fee/supersession and modern application reviewed separately by bill_linter.",
+    "No claim of novelty, actual overcharge, entitlement to lower rate, or operative legal contradiction.",
+    "Frozen XML LIMS2006-03-22 is the point-in-time system baseline; it is not proof the error was introduced on that date."
+  ],
+  "proof_file": "TobaccoRates.lean",
+  "receipt_file": "tobacco-lean-receipt.json",
+  "files": {
+    "tobacco-consolidation.pdf": {
+      "sha256": "9f61169bbe3879adc55e396284ee61a73cab33099eca9b6b41577efc2318b7fc",
+      "bytes": 278463
+    },
+    "tobacco-consolidation-page-6.png": {
+      "sha256": "19138e5cb2eeb30fec2c4794bbcb3902b2e5776f953f5129dd63c15e6d695311",
+      "bytes": 93239
+    },
+    "tobacco-original-gazette.pdf": {
+      "sha256": "562db2d8e56430293974910cabe990153a7181785f408166ea2d838ece568f44",
+      "bytes": 23547224
+    },
+    "tobacco-original-page-6.png": {
+      "sha256": "c57a21500b27dbe7ebd1ecf3d31048a9203d4adb5660270b310e64ea9699bf09",
+      "bytes": 205222
+    },
+    "tobacco-original-rates-detail.png": {
+      "sha256": "66987088f4fa62adea74a48097c1d6f09db6097327f1072a38ce2eaa036ecadd",
+      "bytes": 179088
+    },
+    "tobacco-original-extract.pdf": {
+      "sha256": "0773cc6caf3ced935157c408e093b46825e1b23bc279d729ba772299625b9434",
+      "bytes": 232891
+    },
+    "tobacco-2026-gazette-index.html": {
+      "sha256": "7c445710cf1012bb1798517da7acb52a5c73780822a87eea2baacd98811dba08",
+      "bytes": 768169
+    }
+  }
+}

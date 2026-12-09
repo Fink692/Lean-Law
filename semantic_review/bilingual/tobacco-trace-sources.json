@@ -1,0 +1,20 @@
+[
+  {
+    "file": "tobacco-2026-gazette-index.html",
+    "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-06-30-c2/a-eng.html",
+    "final_url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-06-30-c2/a-eng.html",
+    "sha256": "7c445710cf1012bb1798517da7acb52a5c73780822a87eea2baacd98811dba08",
+    "bytes": 768169,
+    "fetched_at_utc": "2026-12-08T20:07:16.217955+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "tobacco-1986-publication-catalogue.redirect.html",
+    "url": "https://publications.gc.ca/collections/collection_2016/spac-pspc/P107-1-1986-12.pdf",
+    "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2016%2Fspac-pspc%2FP107-1-1986-12.pdf",
+    "sha256": "72c5a0d6e5c92c91a3863270bb7d784eb9ef0f3dbcf0ea05aff909dfd4cd46d9",
+    "bytes": 18527,
+    "fetched_at_utc": "2026-12-08T20:07:20.374410+00:00",
+    "status": "redirect_html_not_pdf"
+  }
+]
