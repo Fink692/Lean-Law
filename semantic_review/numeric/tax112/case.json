@@ -1,0 +1,75 @@
+{
+  "case_id": "ITA-112-2.4-b-i-bilingual-target",
+  "review_date": "2026-12-08",
+  "classification": "source_confirmed_enacted_bilingual_cross_reference_discrepancy",
+  "instrument": "Income Tax Act, R.S.C.1985,c.1(5th Supp.)",
+  "provision": "112(2.4)(b)(i)",
+  "english_omitted_paragraph": "251(5)(b)",
+  "french_omitted_paragraph": "251(1)(b)",
+  "english_node_id": 216680,
+  "french_node_id": 1025641,
+  "confirmed_enactments": [
+    {
+      "act": "S.C.1991,c.49",
+      "section": "84(1)",
+      "pdf": "evidence/statutes-1991-vol3.pdf",
+      "pdf_page_index": 213,
+      "printed_page": 2348,
+      "assent_date": "1991-12-17",
+      "application_rule": "84(5): after17:00EST27Nov1986"
+    },
+    {
+      "act": "S.C.1994,c.7",
+      "section": "ScheduleII84(1)",
+      "pdf": "evidence/statutes-1994-vol1.pdf",
+      "pdf_page_index": 304,
+      "printed_page": 205,
+      "assent_date": "1994-05-12",
+      "application_rule": "ScheduleII84(5): after17:00EST27Nov1986; s6(2) schedule commencement rule"
+    }
+  ],
+  "earliest_enacted_occurrence_verified": "1991-12-17",
+  "first_introduction_established": false,
+  "source_pages_visually_inspected": [
+    "evidence/1991-c49-s84-p2348.png",
+    "evidence/1994-c7-schII-s84-p205.png"
+  ],
+  "witness_is_constructed": true,
+  "share_assumptions": {
+    "issued_existing_ordinary_voting_shares": 100,
+    "owned_before_issue": 0,
+    "option_over_existing_shares": 100,
+    "votes_elect_board": true,
+    "special_control_restrictions": false,
+    "statutory_contingency_exception": false,
+    "other_relatedness_route": false,
+    "personal_trust": false
+  },
+  "statutory_scope_assumptions": {
+    "qualifying_corporate_dividend": true,
+    "non_exempt_share": true,
+    "full_112_2_5_investment_income_tax_comparison_condition": true,
+    "full_112_2_9_avoidance_purpose_test_satisfied": false,
+    "112_2_9_false_is_independently_stipulated_not_inferred_from_commercial_label": true,
+    "property_received_includes_investor_income_payment_obligation": true,
+    "acquired_in_relevant_series": true,
+    "independent_secured_loss_undertaking_112_2_4_a": false,
+    "independent_reverting_income_right_112_2_4_b_ii": false
+  },
+  "conditional_results": {
+    "related_exception_english": false,
+    "related_exception_french": true,
+    "selected_denial_english": true,
+    "selected_denial_french": false
+  },
+  "legal_tax_liability_determined": false,
+  "tax_savings_claimed": false,
+  "limitations": [
+    "Both language versions are legally authoritative and must be interpreted together.",
+    "Manual selected semantic interpretation, not complete tax law formalization.",
+    "No actual taxpayer, tax saving, novelty, or usable loophole is asserted.",
+    "Mixed commercial and avoidance purposes are possible; the model explicitly assumes the full112(2.9)test is not met.",
+    "Other rules, general anti-avoidance and bilingual interpretation may independently determine the legal result.",
+    "The1987original enactment has not been inspected; earliest verified enacted occurrence is1991."
+  ]
+}
