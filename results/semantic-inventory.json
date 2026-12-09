@@ -1,0 +1,86 @@
+{
+  "schema": "lean-law.semantic-inventory.v2",
+  "snapshot_revision": "855cdfc65207a6906c414e09a77d7f93267c5356",
+  "records": 1622594,
+  "disposition": {
+    "excluded_context": 75878,
+    "candidate": 844085,
+    "unclassified_text": 545150,
+    "structural_container": 95046,
+    "excluded_status": 62435
+  },
+  "by_language": {
+    "eng": {
+      "excluded_context": 37917,
+      "candidate": 460885,
+      "unclassified_text": 238060,
+      "structural_container": 47528,
+      "excluded_status": 31170
+    },
+    "fra": {
+      "excluded_context": 37961,
+      "unclassified_text": 307090,
+      "candidate": 383200,
+      "structural_container": 47518,
+      "excluded_status": 31265
+    }
+  },
+  "section_disposition": {
+    "eng": {
+      "candidate": 47755,
+      "unclassified_text": 18938,
+      "structural_container": 42588,
+      "excluded_status": 18993,
+      "excluded_context": 5119
+    },
+    "fra": {
+      "unclassified_text": 26330,
+      "candidate": 40328,
+      "structural_container": 42597,
+      "excluded_status": 19013,
+      "excluded_context": 5119
+    }
+  },
+  "roles_nonexclusive": {
+    "permission_or_power": 149441,
+    "definition_or_status": 126888,
+    "reference": 189506,
+    "time": 308731,
+    "quantifier": 285715,
+    "obligation": 159430,
+    "condition": 208451,
+    "exception_or_priority": 83772,
+    "entitlement": 11534,
+    "quantity": 27050,
+    "calculation": 77461,
+    "sanction": 28106,
+    "prohibition": 38390
+  },
+  "bilingual_citation_alignment": {
+    "key_groups": 790733,
+    "unique_en_fr_pairs": 484906,
+    "ambiguous_key_groups": 15466,
+    "one_language_absent_key_groups": 305244,
+    "note": "Ambiguous and absent counts can overlap. Exact structural alignment only, not equivalent meaning."
+  },
+  "inventory_schema": [
+    "node_id",
+    "doc_id",
+    "language",
+    "kind",
+    "region",
+    "status",
+    "citation",
+    "parent_id",
+    "text_sha256",
+    "disposition",
+    "candidate_roles"
+  ],
+  "inventory_uncompressed_sha256": "7c1e393ac2db8d495de29f5de3013807e94e49ff2a32934549b31ab9d037618a",
+  "semantic_verified_by_this_pass": 0,
+  "limitations": [
+    "Lexical roles are not interpretations.",
+    "Present is a snapshot status, not enforceability.",
+    "No bilingual equivalence or historical commencement inferred."
+  ]
+}

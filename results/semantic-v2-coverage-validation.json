@@ -1,0 +1,10 @@
+{
+  "ledger_records": 1622594,
+  "ledger_sha256_verified": true,
+  "bounded_source_nodes_linked": 36,
+  "semantic_scope": "partial clause models; no provision marked fully verified",
+  "full_semantic_formalisation": false,
+  "independent_legal_review": false,
+  "new_lean_compiled": false,
+  "new_lean_status": "Lean toolchain unavailable in this environment; new module uncompiled"
+}

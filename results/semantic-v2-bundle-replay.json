@@ -1,0 +1,116 @@
+{
+  "models": 6,
+  "cases": 18,
+  "passed": 18,
+  "source_units_validated": 24,
+  "results": [
+    {
+      "name": "CEA eligible 18-year-old",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "CEA right to vote under stated conditions",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "CEA right to be listed",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "CEA under-age case, no converse inferred",
+      "expected": "undetermined",
+      "observed": "undetermined",
+      "pass": true
+    },
+    {
+      "name": "hypothetical age-16 amendment",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "baseline same 16-year-old",
+      "expected": "undetermined",
+      "observed": "undetermined",
+      "pass": true
+    },
+    {
+      "name": "CC s13 conviction excluded under twelve",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "name": "CC s13 no conclusion on older person",
+      "expected": "undetermined",
+      "observed": "undetermined",
+      "pass": true
+    },
+    {
+      "name": "CC s16(1) responsibility excluded with incapacity",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "name": "CC s16(1) alternative incapacity limb",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "name": "CC s16(1) no converse",
+      "expected": "undetermined",
+      "observed": "undetermined",
+      "pass": true
+    },
+    {
+      "name": "ITA resident duty under other requirements",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "ITA no amount or positive liability inferred",
+      "expected": "undetermined",
+      "observed": "undetermined",
+      "pass": true
+    },
+    {
+      "name": "PSSA common-law relationship branch",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "PSSR common-law evidence gate blocks modeled election",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "name": "PSSR married certificate control",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "PSSR married substitute control",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    },
+    {
+      "name": "hypothetical evidence repair",
+      "expected": "forced",
+      "observed": "forced",
+      "pass": true
+    }
+  ]
+}

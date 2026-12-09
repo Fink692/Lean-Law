@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "path": "canadalaw/semantic_bundle.py",
+      "bytes": 5304,
+      "sha256": "d780d868694b29e47faadbda5638402baf61065e36aaa7ac31fd27a820ca014f"
+    },
+    {
+      "path": "canadalaw/semantic_cases.py",
+      "bytes": 10669,
+      "sha256": "c08a100889a5cf3cfde088ee85a4b83f11a5896bdd140d0593779bd2d41091e6"
+    },
+    {
+      "path": "canadalaw/semantic_inventory.py",
+      "bytes": 5474,
+      "sha256": "8789db825addfb401a5dd19fbc48ba28f553fed87758dfac0a5e3e14ebbf4867"
+    },
+    {
+      "path": "canadalaw/semantic_v2.py",
+      "bytes": 9685,
+      "sha256": "c1a073d5f127b949603eb26b03582b1f9744093e9de7acedc19e674309a3e386"
+    },
+    {
+      "path": "tests/test_semantic_v2.py",
+      "bytes": 7323,
+      "sha256": "3fa38894976f6e189af0ef6eee31bf81435c0fa6cf79306e46141f1cf4ca8194"
+    },
+    {
+      "path": "lean/CanadaLaw/SemanticV2.lean",
+      "bytes": 2585,
+      "sha256": "a057435ef1c7553b0fb3bdcdd19682dd72048b1bbabdfd873143cbad7ef82fe4"
+    },
+    {
+      "path": "docs/SEMANTIC_V2.md",
+      "bytes": 7925,
+      "sha256": "bba3a99df174721ede32e29b3e55593f7df56b5b8118fc2513478ec30b74c068"
+    },
+    {
+      "path": "results/semantic-inventory.json",
+      "bytes": 2316,
+      "sha256": "a6d6f04e60be95c17dfd9aae9788c1af55be32b62d25bd7e54e81c3b9112b16c"
+    },
+    {
+      "path": "results/semantic-v2-bundle-replay.json",
+      "bytes": 2712,
+      "sha256": "77deaf84a2b71618cec4e4e39ec165e763c89e9cb0fa1f64c41933e747f3617c"
+    },
+    {
+      "path": "results/semantic-v2-cases.json",
+      "bytes": 7052,
+      "sha256": "530885fa36ff8a0371b7ed6ee7cb8c6192653961b950569ddad336e3c22470cb"
+    },
+    {
+      "path": "results/semantic-v2-coverage-validation.json",
+      "bytes": 385,
+      "sha256": "4d80cd1a114193ac4cba1845620abf0b0892c7d31184d36f6aa0a4a364aba5e9"
+    },
+    {
+      "path": "results/semantic-v2-integrated-test-output.txt",
+      "bytes": 20267,
+      "sha256": "d25295f5680acf51ede95674e8e02dbb27a0b38e181934119070a69da40feab5"
+    },
+    {
+      "path": "results/semantic-v2-models.json",
+      "bytes": 66667,
+      "sha256": "75181910116f3ae7507a9c6ac7e73e2eb535bec92a913a508054b586050ee74c"
+    },
+    {
+      "path": "results/semantic-v2-sources.json",
+      "bytes": 11248,
+      "sha256": "2a8ff38b9243f3bda581f5ab616111e24e5c303ba7499fcba2dff8a482087c0a"
+    },
+    {
+      "path": "results/semantic-v2-test-output.txt",
+      "bytes": 3363,
+      "sha256": "d429af5eac47a70fa06d68f8a4b4f6e058ad68f42e9b0508b8665b623095d8c4"
+    }
+  ]
+}

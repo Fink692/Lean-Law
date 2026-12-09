@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "CEA eligible 18-year-old",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Grounded elector; other Act conditions supplied. Rights do not imply actual conduct.",
+      "rule_ids": [
+        "CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "CEA right to vote under stated conditions",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Grounded elector; other Act conditions supplied. Rights do not imply actual conduct.",
+      "rule_ids": [
+        "CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "CEA right to be listed",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Grounded elector; other Act conditions supplied. Rights do not imply actual conduct.",
+      "rule_ids": [
+        "CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "CEA under-age case, no converse inferred",
+      "observed": "undetermined",
+      "expected": "undetermined",
+      "pass": true,
+      "scope": "Grounded elector; other Act conditions supplied. Rights do not imply actual conduct.",
+      "rule_ids": [
+        "CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "hypothetical age-16 amendment",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Synthetic lowering to 16; not an assertion about an enacted bill.",
+      "rule_ids": [
+        "hypothetical.CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "baseline same 16-year-old",
+      "observed": "undetermined",
+      "expected": "undetermined",
+      "pass": true,
+      "scope": "Grounded elector; other Act conditions supplied. Rights do not imply actual conduct.",
+      "rule_ids": [
+        "CEA.3",
+        "CEA.6.vote",
+        "CEA.6.list"
+      ]
+    },
+    {
+      "case": "CC s13 conviction excluded under twelve",
+      "observed": "excluded",
+      "expected": "excluded",
+      "pass": true,
+      "scope": "One act/omission. Causal legal tests preclassified. No converse or ultimate verdict implied.",
+      "rule_ids": [
+        "CC.13",
+        "CC.16.1"
+      ]
+    },
+    {
+      "case": "CC s13 no conclusion on older person",
+      "observed": "undetermined",
+      "expected": "undetermined",
+      "pass": true,
+      "scope": "One act/omission. Causal legal tests preclassified. No converse or ultimate verdict implied.",
+      "rule_ids": [
+        "CC.13",
+        "CC.16.1"
+      ]
+    },
+    {
+      "case": "CC s16(1) responsibility excluded with incapacity",
+      "observed": "excluded",
+      "expected": "excluded",
+      "pass": true,
+      "scope": "One act/omission. Causal legal tests preclassified. No converse or ultimate verdict implied.",
+      "rule_ids": [
+        "CC.13",
+        "CC.16.1"
+      ]
+    },
+    {
+      "case": "CC s16(1) alternative incapacity limb",
+      "observed": "excluded",
+      "expected": "excluded",
+      "pass": true,
+      "scope": "One act/omission. Causal legal tests preclassified. No converse or ultimate verdict implied.",
+      "rule_ids": [
+        "CC.13",
+        "CC.16.1"
+      ]
+    },
+    {
+      "case": "CC s16(1) no converse",
+      "observed": "undetermined",
+      "expected": "undetermined",
+      "pass": true,
+      "scope": "One act/omission. Causal legal tests preclassified. No converse or ultimate verdict implied.",
+      "rule_ids": [
+        "CC.13",
+        "CC.16.1"
+      ]
+    },
+    {
+      "case": "ITA resident duty under other requirements",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Other ITA payment conditions supplied; no amount or residency classification inferred.",
+      "rule_ids": [
+        "ITA.2.1"
+      ]
+    },
+    {
+      "case": "ITA no amount or positive liability inferred",
+      "observed": "undetermined",
+      "expected": "undetermined",
+      "pass": true,
+      "scope": "Other ITA payment conditions supplied; no amount or residency classification inferred.",
+      "rule_ids": [
+        "ITA.2.1"
+      ]
+    },
+    {
+      "case": "PSSA common-law relationship branch",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Treasury Board acknowledged gap; marriage evidence treated as necessary for this bounded procedure. No judicial reading-in modeled.",
+      "rule_ids": [
+        "PSSA.13.1.relationship",
+        "PSSA.13.1.power.gated",
+        "PSSR.truthful_evidence_gate"
+      ]
+    },
+    {
+      "case": "PSSR common-law evidence gate blocks modeled election",
+      "observed": "excluded",
+      "expected": "excluded",
+      "pass": true,
+      "scope": "Treasury Board acknowledged gap; marriage evidence treated as necessary for this bounded procedure. No judicial reading-in modeled.",
+      "rule_ids": [
+        "PSSA.13.1.relationship",
+        "PSSA.13.1.power.gated",
+        "PSSR.truthful_evidence_gate"
+      ]
+    },
+    {
+      "case": "PSSR married certificate control",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Treasury Board acknowledged gap; marriage evidence treated as necessary for this bounded procedure. No judicial reading-in modeled.",
+      "rule_ids": [
+        "PSSA.13.1.relationship",
+        "PSSA.13.1.power.gated",
+        "PSSR.truthful_evidence_gate"
+      ]
+    },
+    {
+      "case": "PSSR married substitute control",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Treasury Board acknowledged gap; marriage evidence treated as necessary for this bounded procedure. No judicial reading-in modeled.",
+      "rule_ids": [
+        "PSSA.13.1.relationship",
+        "PSSA.13.1.power.gated",
+        "PSSR.truthful_evidence_gate"
+      ]
+    },
+    {
+      "case": "hypothetical evidence repair",
+      "observed": "forced",
+      "expected": "forced",
+      "pass": true,
+      "scope": "Synthetic repaired gate, assume all other prerequisites satisfied.",
+      "rule_ids": [
+        "PSSA.13.1.relationship",
+        "hypothetical.PSSA.13.1.power"
+      ]
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "synthetic_threshold_difference": {
+    "status": "sat",
+    "witness": [
+      {
+        "atom": [
+          "fact",
+          "person",
+          "age_at_least_18",
+          "",
+          "polling_day"
+        ],
+        "value": false
+      },
+      {
+        "atom": [
+          "fact",
+          "person",
+          "age_at_least_16",
+          "",
+          "polling_day"
+        ],
+        "value": true
+      },
+      {
+        "atom": [
+          "fact",
+          "person",
+          "canadian_citizen",
+          "",
+          "case"
+        ],
+        "value": true
+      }
+    ]
+  },
+  "source_units": 36,
+  "scope": "Bounded executable clause models; no complete statute or independent bilingual legal validation claimed."
+}

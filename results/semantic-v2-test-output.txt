@@ -1,0 +1,45 @@
+test_budget (test_semantic_v2.SemanticsTests.test_budget) ... ok
+test_candidate_not_verified (test_semantic_v2.SemanticsTests.test_candidate_not_verified) ... ok
+test_clear_days (test_semantic_v2.SemanticsTests.test_clear_days) ... ok
+test_compare_divergent (test_semantic_v2.SemanticsTests.test_compare_divergent) ... ok
+test_compare_equivalent (test_semantic_v2.SemanticsTests.test_compare_equivalent) ... ok
+test_conditional_conflict (test_semantic_v2.SemanticsTests.test_conditional_conflict) ... ok
+test_conflict (test_semantic_v2.SemanticsTests.test_conflict) ... ok
+test_contradictory_facts (test_semantic_v2.SemanticsTests.test_contradictory_facts) ... ok
+test_defeat_chain (test_semantic_v2.SemanticsTests.test_defeat_chain) ... ok
+test_defeat_cycle (test_semantic_v2.SemanticsTests.test_defeat_cycle) ... ok
+test_duplicate_ids (test_semantic_v2.SemanticsTests.test_duplicate_ids) ... ok
+test_duty (test_semantic_v2.SemanticsTests.test_duty) ... ok
+test_empty_conjunction (test_semantic_v2.SemanticsTests.test_empty_conjunction) ... ok
+test_empty_disjunction (test_semantic_v2.SemanticsTests.test_empty_disjunction) ... ok
+test_exception (test_semantic_v2.SemanticsTests.test_exception) ... ok
+test_explicit_defeat (test_semantic_v2.SemanticsTests.test_explicit_defeat) ... ok
+test_explicit_permission_does_not_force_conduct (test_semantic_v2.SemanticsTests.test_explicit_permission_does_not_force_conduct) ... ok
+test_grounded_cases (test_semantic_v2.SemanticsTests.test_grounded_cases) ... ok
+test_holiday (test_semantic_v2.SemanticsTests.test_holiday) ... ok
+test_holiday_bound (test_semantic_v2.SemanticsTests.test_holiday_bound) ... ok
+test_inclusive (test_semantic_v2.SemanticsTests.test_inclusive) ... ok
+test_invalid_defeat (test_semantic_v2.SemanticsTests.test_invalid_defeat) ... ok
+test_invalid_source (test_semantic_v2.SemanticsTests.test_invalid_source) ... ok
+test_no_conflict_if_disjoint (test_semantic_v2.SemanticsTests.test_no_conflict_if_disjoint) ... ok
+test_no_converse (test_semantic_v2.SemanticsTests.test_no_converse) ... ok
+test_no_text (test_semantic_v2.SemanticsTests.test_no_text) ... ok
+test_open_world (test_semantic_v2.SemanticsTests.test_open_world) ... ok
+test_ordinary_days (test_semantic_v2.SemanticsTests.test_ordinary_days) ... ok
+test_quoted_context (test_semantic_v2.SemanticsTests.test_quoted_context) ... ok
+test_repealed (test_semantic_v2.SemanticsTests.test_repealed) ... ok
+test_same_predicate_different_actor (test_semantic_v2.SemanticsTests.test_same_predicate_different_actor) ... ok
+test_satisfiable (test_semantic_v2.SemanticsTests.test_satisfiable) ... ok
+test_scope (test_semantic_v2.SemanticsTests.test_scope) ... ok
+test_solver_against_exhaustive_oracle (test_semantic_v2.SemanticsTests.test_solver_against_exhaustive_oracle) ... ok
+test_tax_identity (test_semantic_v2.SemanticsTests.test_tax_identity) ... ok
+test_temporal_end (test_semantic_v2.SemanticsTests.test_temporal_end) ... ok
+test_temporal_start (test_semantic_v2.SemanticsTests.test_temporal_start) ... ok
+test_type_mismatch (test_semantic_v2.SemanticsTests.test_type_mismatch) ... ok
+test_unknown_text (test_semantic_v2.SemanticsTests.test_unknown_text) ... ok
+test_unsatisfiable (test_semantic_v2.SemanticsTests.test_unsatisfiable) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.172s
+
+OK

@@ -95,3 +95,7 @@ The explicit destination matters: the small `data/source/justice/` directory con
 ## Attribution and reuse
 
 Full credit to [Alan Yahya and Lexifina](https://lexifina.com/blog/logical-errors-in-us-law) for inspiring the approach. The Canadian corpus is attributed to the Department of Justice Canada. See [NOTICE.md](NOTICE.md). No licence for the project's original code has yet been selected by the owner; public visibility alone is not an open-source licence.
+
+## Semantic formalisation v2
+
+The new semantic draft engine, source-linked case models and complete corpus inventory are described in [the v2 technical report](docs/SEMANTIC_V2.md). The census accounts for 1,622,594 structural records, including 844,085 lexical candidates and 484,906 unique bilingual structural matches. All 154 Python regression tests passed locally; 18 bounded case checks passed. This is **not** a complete semantic formalisation or a new Lean compilation. The new Lean module is uncompiled; original verification receipts remain unchanged.

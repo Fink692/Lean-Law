@@ -1,0 +1,326 @@
+{
+  "election_3": [
+    {
+      "document": "eng:act:E-2.01",
+      "citation": "3",
+      "language": "eng",
+      "text_sha256": "3637a28452afd2522ba2707d515a1b0d39ea21284ad51a2829171b29c79f67a0",
+      "node_id": 147595,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html"
+    },
+    {
+      "document": "fra:act:E-2.01",
+      "citation": "3",
+      "language": "fra",
+      "text_sha256": "a1636bc74b20ee1afd2920bca95000fe3ee24aad58861ca071221d412161d8e5",
+      "node_id": 958160,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/E-2.01/FullText.html"
+    }
+  ],
+  "election_6": [
+    {
+      "document": "eng:act:E-2.01",
+      "citation": "6",
+      "language": "eng",
+      "text_sha256": "2384fc8df33db1cf68da01f73be7fa7608ab752162f28ee94dbf694cb862bdd5",
+      "node_id": 147598,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html"
+    },
+    {
+      "document": "fra:act:E-2.01",
+      "citation": "6",
+      "language": "fra",
+      "text_sha256": "dda7c87577a186a5d9401d01047ff1d0822444a896128ea168a664cb067c9e9a",
+      "node_id": 958163,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/E-2.01/FullText.html"
+    }
+  ],
+  "crime_13": [
+    {
+      "document": "eng:act:C-46",
+      "citation": "13",
+      "language": "eng",
+      "text_sha256": "6e707e044eb2cd0cf30a7b0326f1d464661dec912e75aeb6d578e6aae6bca6a8",
+      "node_id": 84659,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html"
+    },
+    {
+      "document": "fra:act:C-46",
+      "citation": "13",
+      "language": "fra",
+      "text_sha256": "0dc1722ce3d7c584475fa642f2ae24b8ef5f6dd8a0efcd1ba8961fd405eed0d8",
+      "node_id": 896837,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html"
+    }
+  ],
+  "crime_16": [
+    {
+      "document": "eng:act:C-46",
+      "citation": "16(1)",
+      "language": "eng",
+      "text_sha256": "82ec4dc3eef6a6001877777720448e194a2d3eb0f78bfedfa2c12f0e4699f81b",
+      "node_id": 84663,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html"
+    },
+    {
+      "document": "fra:act:C-46",
+      "citation": "16(1)",
+      "language": "fra",
+      "text_sha256": "637b4d25f9a800b852cece60039cfde597b899eb9bea3debab72293916adfa0f",
+      "node_id": 896841,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/FullText.html"
+    }
+  ],
+  "interpretation_3": [
+    {
+      "document": "eng:act:I-21",
+      "citation": "3(1)",
+      "language": "eng",
+      "text_sha256": "a3ce7676852aec631df154efffe4146cdfc404050e277eaf1e0e64dddc36159a",
+      "node_id": 202028,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html"
+    },
+    {
+      "document": "fra:act:I-21",
+      "citation": "3(1)",
+      "language": "fra",
+      "text_sha256": "3e179184060e34d670b52ff53d48f4e44fe7ec6abb0f8cc26153caff0e2d911a",
+      "node_id": 1011206,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-21/FullText.html"
+    }
+  ],
+  "interpretation_26": [
+    {
+      "document": "eng:act:I-21",
+      "citation": "26",
+      "language": "eng",
+      "text_sha256": "96f710acd85932c8662c896c170db908bba6e4b473271e802019a826a1a2509d",
+      "node_id": 202122,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html"
+    },
+    {
+      "document": "fra:act:I-21",
+      "citation": "26",
+      "language": "fra",
+      "text_sha256": "396835e8808720a64be3cdfe716fbd4fbe6dfa41a8a11b0f693bc05dc0484042",
+      "node_id": 1011298,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-21/FullText.html"
+    }
+  ],
+  "interpretation_27a": [
+    {
+      "document": "eng:act:I-21",
+      "citation": "27(1)",
+      "language": "eng",
+      "text_sha256": "00953a7446fb70aeea81d9e9c2d6f14c2a4b6622a8ae86300e4920ac1d95c1dc",
+      "node_id": 202124,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html"
+    },
+    {
+      "document": "fra:act:I-21",
+      "citation": "27(1)",
+      "language": "fra",
+      "text_sha256": "7dcf31b2126fbf58b4228ca1a8fa5a557cf098a74237ba1037938b6bd58df939",
+      "node_id": 1011300,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-21/FullText.html"
+    }
+  ],
+  "interpretation_27b": [
+    {
+      "document": "eng:act:I-21",
+      "citation": "27(2)",
+      "language": "eng",
+      "text_sha256": "7fccd511deb01188d91baa8a89b7d858a9c3505a100da98af2dd74d18a2392eb",
+      "node_id": 202125,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html"
+    },
+    {
+      "document": "fra:act:I-21",
+      "citation": "27(2)",
+      "language": "fra",
+      "text_sha256": "144c648f5a9a210264a15afa9a2276973d1f5f6162463bd53b0532e5ee9f3b7f",
+      "node_id": 1011301,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-21/FullText.html"
+    }
+  ],
+  "interpretation_27c": [
+    {
+      "document": "eng:act:I-21",
+      "citation": "27(3)",
+      "language": "eng",
+      "text_sha256": "6e736fad4a4a93363ed41982a1f9b597e3895e2fbdbdaab65b5801edfa0c4cf9",
+      "node_id": 202126,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html"
+    },
+    {
+      "document": "fra:act:I-21",
+      "citation": "27(3)",
+      "language": "fra",
+      "text_sha256": "579841e358eafc5570bf876a48f38fc905c0c79c82f3e5fdbef233b265afafe6",
+      "node_id": 1011302,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-21/FullText.html"
+    }
+  ],
+  "tax_2a": [
+    {
+      "document": "eng:act:I-3.3",
+      "citation": "2(1)",
+      "language": "eng",
+      "text_sha256": "2b2f64b24865101d4bd9c0c279d9281b740e457e08107a6d2c74b7682e3b9504",
+      "node_id": 202359,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/FullText.html"
+    },
+    {
+      "document": "fra:act:I-3.3",
+      "citation": "2(1)",
+      "language": "fra",
+      "text_sha256": "84d0f60608d4ee153654720477c0580354893fe72e364b3c95e752290b3fd38e",
+      "node_id": 1011528,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/FullText.html"
+    }
+  ],
+  "tax_2b": [
+    {
+      "document": "eng:act:I-3.3",
+      "citation": "2(2)",
+      "language": "eng",
+      "text_sha256": "0292ff9f90e3f1cb87fbc98135e65bfff5bf46788c857e9f920399ae843a78fd",
+      "node_id": 202360,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/FullText.html"
+    },
+    {
+      "document": "fra:act:I-3.3",
+      "citation": "2(2)",
+      "language": "fra",
+      "text_sha256": "1a97be2a8ff4b42cfca2b1af48a53d08881a38c0e3813cc8a24a11088e070a62",
+      "node_id": 1011529,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/FullText.html"
+    }
+  ],
+  "pension_13": [
+    {
+      "document": "eng:act:P-36",
+      "citation": "13.1(1)",
+      "language": "eng",
+      "text_sha256": "0909ece5c28833c6c0359e3613fa4aa642f30458bbb94944fec77c10e88f5117",
+      "node_id": 298367,
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/P-36/FullText.html"
+    },
+    {
+      "document": "fra:act:P-36",
+      "citation": "13.1(1)",
+      "language": "fra",
+      "text_sha256": "d62f5205130068f43ab2230910b62e5f3febd9a22240523b7ee1cafabc9d98d0",
+      "node_id": 1105966,
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/P-36/FullText.html"
+    }
+  ],
+  "pension_62": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "62(b)",
+      "language": "eng",
+      "text_sha256": "f0eee0bcc1b32560996d1dcf403e094998b53831ab0a1ec27dc355b8b388a2e6",
+      "node_id": 364979,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "62(b)",
+      "language": "fra",
+      "text_sha256": "2766497cd1f04f0b922fcbb0cbc8ba87bebd249424b31282f211b476d4fbdae8",
+      "node_id": 1171025,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ],
+  "pension_64": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "64(b)",
+      "language": "eng",
+      "text_sha256": "9342d3e14849c475ce8e35b7af8b9137a837336a283728fab742faadff3e9b53",
+      "node_id": 364986,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "64(b)",
+      "language": "fra",
+      "text_sha256": "08278098630bc8d7554a12edeeac2951da2b7b8392cd880b8ca8eae22acfd039",
+      "node_id": 1171032,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ],
+  "pension_66a": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "66(1)",
+      "language": "eng",
+      "text_sha256": "6655526bee0de7c93f00f79664c51517800e498889385caa24eab88f127520f1",
+      "node_id": 364997,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "66(1)",
+      "language": "fra",
+      "text_sha256": "2dec1a4ba732a3aa5cf2cf19e96e26fb3eef1d5e8795b69405f1c0b91588cba2",
+      "node_id": 1171043,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ],
+  "pension_66b": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)",
+      "language": "eng",
+      "text_sha256": "0830d405b76eac8632a2b219fcb15af627f7750e733aafb5817d204271c8fb54",
+      "node_id": 364998,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)",
+      "language": "fra",
+      "text_sha256": "de0e989e61a980582df67abc11ea757b886ea60fdd1c3ef595ec23edfd32b5c6",
+      "node_id": 1171044,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ],
+  "pension_66ba": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)(a)",
+      "language": "eng",
+      "text_sha256": "b11d6e8a385e2093bfceef756539971ecf24918a6c91d03f9f9222a676e3d231",
+      "node_id": 364999,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)(a)",
+      "language": "fra",
+      "text_sha256": "4c28e0695631b646eda63eb5325cd0f937170233396c4e46ed0af3be363534f7",
+      "node_id": 1171045,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ],
+  "pension_66bb": [
+    {
+      "document": "eng:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)(b)",
+      "language": "eng",
+      "text_sha256": "48e7c47ff27b70116ea9718f6f3703e542b72592c6c6cb6a12c43351245a6923",
+      "node_id": 365000,
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1358/FullText.html"
+    },
+    {
+      "document": "fra:regulation:C.R.C.,_c._1358",
+      "citation": "66(2)(b)",
+      "language": "fra",
+      "text_sha256": "6f93f2d7731cedf0531b695e0f39bc3030eb0d96325b0a6f2be7d19cfdd4cca5",
+      "node_id": 1171046,
+      "url": "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._1358/FullText.html"
+    }
+  ]
+}
