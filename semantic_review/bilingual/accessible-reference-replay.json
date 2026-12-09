@@ -1,0 +1,47 @@
+{
+  "case_id": "ACA-54-1-a-committee-regression",
+  "kind": "focused_historical_clause_replay",
+  "source_instruction": {
+    "date": "2018-11-08",
+    "committee": "HUMA",
+    "parliament": 42,
+    "session": 1,
+    "meeting": 124,
+    "amendment": "LIB-26",
+    "mover": "Wayne Long",
+    "minutes_file": "accessible-huma-124-minutes.html",
+    "evidence_file": "accessible-huma-124-evidence.html",
+    "language_affected": "English",
+    "instruction": "replace, in the English version, lines 19 and 20 on page 25",
+    "exact_replacement": "tion 5(1), a day in respect of a regulated entity;",
+    "vote": {
+      "type": "show of hands",
+      "yeas": 5,
+      "nays": 0
+    },
+    "stated_rationale": "We want consistency in language."
+  },
+  "baseline": {
+    "target": "51(1)",
+    "target_exists_in_reviewed_draft": true,
+    "findings": []
+  },
+  "after_actual_LIB_26": {
+    "target": "5(1)",
+    "target_exists_in_reviewed_draft": false,
+    "introduced_findings": [
+      {
+        "kind": "missing_numbered_subsection",
+        "target": "5(1)"
+      }
+    ]
+  },
+  "after_hypothetical_single_digit_repair": {
+    "target": "51(1)",
+    "target_exists_in_current_english": true,
+    "matches_current_french": true,
+    "findings": []
+  },
+  "scope": "Manual normalization of one real amendment, using complete reviewed draft sections5 and51. No automatic bill-wide parsing and no legal invalidity conclusion.",
+  "evidence_manifest_sha256": "46e3f88c567683df9fc91420b1be01423a6ddacde5d5a0c2c8449584df7e5c31"
+}

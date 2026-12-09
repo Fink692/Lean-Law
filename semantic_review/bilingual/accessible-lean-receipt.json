@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-08T20:21:32.164502+00:00",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "command": [
+    "/tmp/canada-law-lean-toolchain/lean-4.19.0-linux/bin/lean",
+    "-o",
+    "/workspace/scratch/5634de0eb24e/canada-law/semantic_review/bilingual/AccessibleReference.olean",
+    "/workspace/scratch/5634de0eb24e/canada-law/semantic_review/bilingual/AccessibleReference.lean"
+  ],
+  "exit_code": 0,
+  "source_sha256": "758ca01e3981533cbbf5c42c7c317a7e4e17ba4d3dc726e524bd5453cc4cba2a",
+  "verifier_sha256": "3e8b49de82cb63e1241baa8106ec23510ccdcb2150382d4227857d52cf056ece",
+  "evidence_manifest_sha256": "46e3f88c567683df9fc91420b1be01423a6ddacde5d5a0c2c8449584df7e5c31",
+  "source_checks": {
+    "evidence_files_checked": 13,
+    "validated_frozen_nodes": [
+      {
+        "node_id": 22,
+        "doc_id": "eng:act:A-0.6",
+        "text_sha256": "4a620abe718979c5e5b385d42a5a433fa72846b7567eb053ce5143948e9cdb6e",
+        "source_sha256": "a8382eac428fb6c675676b3053e06883a4ff3ab96da36b3efe51fd6c08fb3eb1"
+      },
+      {
+        "node_id": 230,
+        "doc_id": "eng:act:A-0.6",
+        "text_sha256": "59bb915a3ca351b122efed207f14eafb64fe40cf2a341b67810953c4e4d0e78c",
+        "source_sha256": "a8382eac428fb6c675676b3053e06883a4ff3ab96da36b3efe51fd6c08fb3eb1"
+      },
+      {
+        "node_id": 258,
+        "doc_id": "eng:act:A-0.6",
+        "text_sha256": "c392fdd1081db6dc317a75f87ceb857dab0d105f0f8abc29cd08d43444be30be",
+        "source_sha256": "a8382eac428fb6c675676b3053e06883a4ff3ab96da36b3efe51fd6c08fb3eb1"
+      },
+      {
+        "node_id": 814882,
+        "doc_id": "fra:act:A-0.6",
+        "text_sha256": "db94446588d2853bab91cc8c1d9315c5e47ec86e94aa596d0e3be8c4b93a8271",
+        "source_sha256": "6f54b8136e6f2d0bc2f7d4e4955354cad6e6c383304eb1afc461defe6d912309"
+      },
+      {
+        "node_id": 815090,
+        "doc_id": "fra:act:A-0.6",
+        "text_sha256": "da8192c4a25f6b61ed3aabd69e7665aac30aa8b48ccd15f62545f27ff5b05b80",
+        "source_sha256": "6f54b8136e6f2d0bc2f7d4e4955354cad6e6c383304eb1afc461defe6d912309"
+      },
+      {
+        "node_id": 815118,
+        "doc_id": "fra:act:A-0.6",
+        "text_sha256": "6795872e3502b427b95654cce04943e5575289a60223d0a70fb923c9092c0a8c",
+        "source_sha256": "6f54b8136e6f2d0bc2f7d4e4955354cad6e6c383304eb1afc461defe6d912309"
+      },
+      {
+        "node_id": 648710,
+        "doc_id": "eng:regulation:SOR-2021-160",
+        "text_sha256": "ae5a18d4fdd6b8729be311500a89de572e13daafc18c31ec05fdc38dd35dfb51",
+        "source_sha256": "b731b653fc9288c445836315614a24eeeb1433996a3fe25f535b4634ba1ca160"
+      },
+      {
+        "node_id": 648711,
+        "doc_id": "eng:regulation:SOR-2021-160",
+        "text_sha256": "3ade1ae24b5fbb1d31e389823cc89d5c22f3510d233175aaef196545204e1215",
+        "source_sha256": "b731b653fc9288c445836315614a24eeeb1433996a3fe25f535b4634ba1ca160"
+      },
+      {
+        "node_id": 648712,
+        "doc_id": "eng:regulation:SOR-2021-160",
+        "text_sha256": "c43d92e98f93fefd1d2bb8e72adc87d4cae3f1fe115b71db1cbd4344352cfcca",
+        "source_sha256": "b731b653fc9288c445836315614a24eeeb1433996a3fe25f535b4634ba1ca160"
+      },
+      {
+        "node_id": 648713,
+        "doc_id": "eng:regulation:SOR-2021-160",
+        "text_sha256": "6b0255de262a255b13130c197782aaa7ca4618509df447bcdf16d828506b70c5",
+        "source_sha256": "b731b653fc9288c445836315614a24eeeb1433996a3fe25f535b4634ba1ca160"
+      },
+      {
+        "node_id": 648714,
+        "doc_id": "eng:regulation:SOR-2021-160",
+        "text_sha256": "fc1a44d56f7a2a195ab13a2b51430ea3bf504531f968b7f1b11b07db7f6e7c6f",
+        "source_sha256": "b731b653fc9288c445836315614a24eeeb1433996a3fe25f535b4634ba1ca160"
+      },
+      {
+        "node_id": 1409019,
+        "doc_id": "fra:regulation:SOR-2021-160",
+        "text_sha256": "e09ef2153df590f1474e45218c81d0b1285d441de647c903b88ea2e182f8949c",
+        "source_sha256": "af10db75e277231a540e72faaa530d85eea8c3874445e377c6085e07dc9bae91"
+      },
+      {
+        "node_id": 1409020,
+        "doc_id": "fra:regulation:SOR-2021-160",
+        "text_sha256": "f32ef169d543223284289a7d6edf04ecb5985366f940f729017b39077f853857",
+        "source_sha256": "af10db75e277231a540e72faaa530d85eea8c3874445e377c6085e07dc9bae91"
+      },
+      {
+        "node_id": 1409021,
+        "doc_id": "fra:regulation:SOR-2021-160",
+        "text_sha256": "df745920d83cba8a633d130d9d9d6e403208cd1f8e1e3dba33fc30c5da4381e5",
+        "source_sha256": "af10db75e277231a540e72faaa530d85eea8c3874445e377c6085e07dc9bae91"
+      },
+      {
+        "node_id": 1409022,
+        "doc_id": "fra:regulation:SOR-2021-160",
+        "text_sha256": "fc7b051914316229bafed291faaa6eadaa29f2b65531a99548f67fd639b30a04",
+        "source_sha256": "af10db75e277231a540e72faaa530d85eea8c3874445e377c6085e07dc9bae91"
+      },
+      {
+        "node_id": 1409023,
+        "doc_id": "fra:regulation:SOR-2021-160",
+        "text_sha256": "86611cc234c5abe811d86f1f8c19037f41e3bfa71ff4529dbf4da8bb549c9038",
+        "source_sha256": "af10db75e277231a540e72faaa530d85eea8c3874445e377c6085e07dc9bae91"
+      }
+    ],
+    "current_subsections_checked": {
+      "eng": 352,
+      "fra": 352
+    },
+    "historical_reviewed_sections": [
+      "5",
+      "51"
+    ],
+    "historical_numbered_subsections": [
+      "51(1)",
+      "51(2)",
+      "51(3)",
+      "51(4)",
+      "51(5)",
+      "51(6)",
+      "51(7)",
+      "51(8)"
+    ],
+    "normalized_historical_replacement_matches_current_english": true
+  },
+  "declarations": [
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.first_reading_reference_resolves",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.committee_reference_is_missing_in_reviewed_draft",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.current_english_reference_is_missing",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.current_french_reference_resolves",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.current_literal_targets_differ",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.original_and_french_targets_agree",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.hypothetical_repair_restores_current_target",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.hypothetical_repair_matches_french",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.english_target_section_has_different_subject",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.AccessibleReference.french_target_section_has_plan_subject",
+      "axioms": []
+    }
+  ],
+  "object_sha256": "baafc068799b595dfce60b2ee762489ff4e0c7c9270ec816f176a2cc2dbde805",
+  "log_sha256": "7b3c8a9ffacd92f68025a5cc83a7b9e87a0036b423165829a43eec4c8b04a580",
+  "historical_replay_sha256": "1f564ddb9047b788e3f59383371e1d6b29e6bdc1f7504eddfe33d0be59896f6c",
+  "trust_boundary": "Structural lookup and explicit manual subject labels only; legal interpretation, validity, enforcement, harm and novelty are not established."
+}

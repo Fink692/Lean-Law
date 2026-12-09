@@ -1,0 +1,50 @@
+{
+  "accessible-c81-first-reading.html": {
+    "url": "https://www.parl.ca/documentviewer/en/42-1/bill/c-81/first-reading",
+    "resolved_url": "https://www.parl.ca/documentviewer/en/42-1/bill/c-81/first-reading",
+    "sha256": "b640d1ddc073133274dc085604e628590a65566cb9de81e99277072276dee923",
+    "bytes": 885761,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-huma-124-minutes.html": {
+    "url": "https://www.ourcommons.ca/DocumentViewer/en/42-1/HUMA/meeting-124/minutes",
+    "resolved_url": "https://www.ourcommons.ca/DocumentViewer/en/42-1/HUMA/meeting-124/minutes",
+    "sha256": "86f44ea068c894ae1ed517add5f53e6b63d893e0b662f2ea911ed95580788c2f",
+    "bytes": 1031218,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-huma-124-evidence.html": {
+    "url": "https://www.ourcommons.ca/documentviewer/en/42-1/HUMA/meeting-124/evidence",
+    "resolved_url": "https://www.ourcommons.ca/documentviewer/en/42-1/HUMA/meeting-124/evidence",
+    "sha256": "5d2e24d59aca2f5f42788cd20a61cbcffe4b56634d1973e75394091004911361",
+    "bytes": 1698197,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-crtc-original-2021.html": {
+    "url": "https://gazette.gc.ca/rp-pr/p2/2021/2021-07-07/html/sor-dors160-eng.html",
+    "resolved_url": "https://gazette.gc.ca/rp-pr/p2/2021/2021-07-07/html/sor-dors160-eng.html",
+    "sha256": "0d0e6963a5bee9878d2f566dbafd32b144fecf5c12da0b19631e6cfd91e11ec7",
+    "bytes": 55347,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-crtc-policy-2021.html": {
+    "url": "https://crtc.gc.ca/eng/archive/2021/2021-215.htm",
+    "resolved_url": "https://crtc.gc.ca/eng/archive/2021/2021-215.htm",
+    "sha256": "2f0e721509e9437e641704ec0939a3dc8b8ba59727cda2e5fbd074b01c80d3ae",
+    "bytes": 79783,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-crtc-current.pdf": {
+    "url": "https://laws-lois.justice.gc.ca/PDF/SOR-2021-160.pdf",
+    "resolved_url": "https://laws-lois.justice.gc.ca/PDF/SOR-2021-160.pdf",
+    "sha256": "53441c2a689c82db2db74feed37bd24aea3fa978a4ce9b5f6d73a669e122c42c",
+    "bytes": 356766,
+    "retrieved_utc_date": "2026-12-08"
+  },
+  "accessible-c81-first-reading.pdf": {
+    "url": "https://www.parl.ca/Content/Bills/421/Government/C-81/C-81_1/C-81_1.PDF",
+    "sha256": "e62625c51f1d9b08d8cf4fea87add5337ae12a8c7db5cde83f877274b868bb89",
+    "bytes": 1368521,
+    "retrieved_utc_date": "2026-12-08"
+  }
+}

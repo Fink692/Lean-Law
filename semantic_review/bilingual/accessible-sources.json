@@ -1,0 +1,20 @@
+[
+  {
+    "file": "accessible-current.pdf",
+    "url": "https://laws-lois.justice.gc.ca/PDF/A-0.6.pdf",
+    "final_url": "https://laws-lois.justice.gc.ca/PDF/A-0.6.pdf",
+    "sha256": "b17a076516f2a25fb1a459ce2cb34893a85c29e3a3eee4d166128e8b9c8b0534",
+    "bytes": 817466,
+    "fetched_at_utc": "2026-12-08T20:09:57.211505+00:00",
+    "status": "saved"
+  },
+  {
+    "file": "accessible-c81-assented.html",
+    "url": "https://www.parl.ca/documentviewer/en/42-1/bill/c-81/royal-assent",
+    "final_url": "https://www.parl.ca/documentviewer/en/42-1/bill/c-81/royal-assent",
+    "sha256": "50d1d35912ceb1625587e38ce5944f09fe3c79dfaeb666ac15ea43efea92a65a",
+    "bytes": 833385,
+    "fetched_at_utc": "2026-12-08T20:09:55.775327+00:00",
+    "status": "saved"
+  }
+]

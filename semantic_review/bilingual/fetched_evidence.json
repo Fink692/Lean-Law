@@ -1,0 +1,47 @@
+[
+  {
+    "name": "tobacco-consolidation.pdf",
+    "url": "https://laws-lois.justice.gc.ca/PDF/SOR-86-239.pdf",
+    "final_url": "https://laws-lois.justice.gc.ca/PDF/SOR-86-239.pdf",
+    "bytes": 278463,
+    "sha256": "9f61169bbe3879adc55e396284ee61a73cab33099eca9b6b41577efc2318b7fc",
+    "status": "saved",
+    "fetched_at_utc": "2026-12-08T20:01:25.393444+00:00"
+  },
+  {
+    "name": "tobacco-eng.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-239/section-4.html?wbdisable=true",
+    "final_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-239/section-4.html?wbdisable=true",
+    "bytes": 17134,
+    "sha256": "97765b3d1e6c0010f42e0785dccf7d4a777c8ba6e046c7b9b7a8ca37bf22d649",
+    "status": "saved",
+    "fetched_at_utc": "2026-12-08T20:01:24.773959+00:00"
+  },
+  {
+    "name": "tobacco-fra.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-239/page-1.html",
+    "final_url": "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-239/page-1.html",
+    "bytes": 21694,
+    "sha256": "c320b9a5e235ef1fc4ad16717f86e76af93b848bdf8c5bdcce40aa8251b2b97f",
+    "status": "saved",
+    "fetched_at_utc": "2026-12-08T20:01:24.756780+00:00"
+  },
+  {
+    "name": "g2-12006-collection2017.pdf",
+    "url": "https://publications.gc.ca/collections/collection_2017/spac-pspc/SP2-2-120-6.pdf",
+    "status": "failed",
+    "error": "not PDF"
+  },
+  {
+    "name": "g2-12006-collection2016.pdf",
+    "url": "https://publications.gc.ca/collections/collection_2016/spac-pspc/SP2-2-120-6.pdf",
+    "status": "failed",
+    "error": "not PDF"
+  },
+  {
+    "name": "g2-12006-gazette.pdf",
+    "url": "https://gazette.gc.ca/rp-pr/p2/1986/1986-03-12/pdf/g2-12006.pdf",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  }
+]
