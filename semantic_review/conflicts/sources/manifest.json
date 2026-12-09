@@ -1,0 +1,77 @@
+[
+  {
+    "id": "daoust_2004_scc6",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2117/index.do",
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2117/index.do",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:07.256621+00:00",
+    "file": "semantic_review/conflicts/sources/daoust_2004_scc6.html",
+    "sha256": "fd7b295c81c26f3a0c4afdbb2922475c95f426f64409a146ac4e42e85eee687a",
+    "bytes": 35219,
+    "title": "    R. v. Daoust - SCC Cases\n",
+    "text_chars": 2042,
+    "content_warning": "Outer judgment webpage only; full reasons are in a separate iframe. Preserved HTML is not the full judgment."
+  },
+  {
+    "id": "whaling_2014_scc20",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/13543/index.do",
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/13543/index.do",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:07.351536+00:00",
+    "file": "semantic_review/conflicts/sources/whaling_2014_scc20.html",
+    "sha256": "7d2084e735b2a29dbbdc9bb11367de424727233240b4b4988915ad071af2d2a7",
+    "bytes": 35271,
+    "title": "    Canada (Attorney General) v. Whaling - SCC Cases\n",
+    "text_chars": 2066,
+    "content_warning": "Outer judgment webpage only; full reasons are in a separate iframe. Preserved HTML is not the full judgment."
+  },
+  {
+    "id": "thibodeau_2014_scc67",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/14418/index.do",
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/14418/index.do",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:07.258815+00:00",
+    "file": "semantic_review/conflicts/sources/thibodeau_2014_scc67.html",
+    "sha256": "de0ddfb65df3e93f7169ce31bf421ff18b05062c1805e165e8f7711fa3165568",
+    "bytes": 35245,
+    "title": "    Thibodeau v. Air Canada - SCC Cases\n",
+    "text_chars": 2053,
+    "content_warning": "Outer judgment webpage only; full reasons are in a separate iframe. Preserved HTML is not the full judgment."
+  },
+  {
+    "id": "rcmp_2003_scc8_docket",
+    "url": "https://www.scc-csc.ca/cases-dossiers/search-recherche/28601/",
+    "final_url": "https://www.scc-csc.ca/cases-dossiers/search-recherche/28601/",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:06.939889+00:00",
+    "file": "semantic_review/conflicts/sources/rcmp_2003_scc8_docket.html",
+    "sha256": "f134627c3fe77802b6ee2add986fe0d4ecdb2474ff793fa1e67513023e0d968e",
+    "bytes": 78962,
+    "title": "Supreme Court of Canada | 28601\n",
+    "text_chars": 14664
+  },
+  {
+    "id": "daoust_amendment_2005_44",
+    "url": "https://lois.justice.gc.ca/fra/LoisAnnuelles/2005_44/page-1.html",
+    "final_url": "https://lois.justice.gc.ca/fra/LoisAnnuelles/2005_44/page-1.html",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:12.226328+00:00",
+    "file": "semantic_review/conflicts/sources/daoust_amendment_2005_44.html",
+    "sha256": "ace3bd00bb42fda958ee832f98fdd533948181ea289e18090bd1d105edf87316",
+    "bytes": 48268,
+    "title": "Loi modifiant le Code criminel (produits de la criminalité) et la Loi réglementant certaines drogues et autres substances et modifiant une autre loi en conséquence",
+    "text_chars": 21845
+  },
+  {
+    "id": "whaling_aepa_2011_11",
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2011_11/FullText.html",
+    "final_url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2011_11/FullText.html",
+    "status": 200,
+    "retrieved_at_utc": "2026-12-08T20:01:11.910903+00:00",
+    "file": "semantic_review/conflicts/sources/whaling_aepa_2011_11.html",
+    "sha256": "9d0fa370b482beb3fb1d487a607fda639a1c78399c6b2d7b07ccd9ba810d39c2",
+    "bytes": 35556,
+    "title": "Abolition of Early Parole Act",
+    "text_chars": 13933
+  }
+]

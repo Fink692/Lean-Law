@@ -1,0 +1,157 @@
+[
+  {
+    "id": "tobacco-ontario-current",
+    "url": "https://www.ontario.ca/laws/regulation/090208",
+    "retrieved_at_utc": "2026-12-08T20:09:51.261757+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tobacco-ontario-plan",
+    "url": "https://www.ontario.ca/laws/regulation/090306",
+    "retrieved_at_utc": "2026-12-08T20:09:51.267180+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tobacco-ontario-2021-amendment",
+    "url": "https://www.ontario.ca/laws/regulation/r21302",
+    "retrieved_at_utc": "2026-12-08T20:09:51.268101+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tobacco-commission-2021-2022",
+    "url": "https://www.ontario.ca/document/ontario-farm-products-marketing-commission-annual-reports/annual-report-fiscal-2021-2022",
+    "retrieved_at_utc": "2026-12-08T20:09:51.269014+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tobacco-raw-leaf-producers",
+    "url": "https://www.ontario.ca/document/raw-leaf-tobacco-regulation/raw-leaf-tobacco-program-information-producers",
+    "retrieved_at_utc": "2026-12-08T20:09:51.269864+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tobacco-board-forms",
+    "url": "https://www.ontariotobacco.ca/copy-of-resources",
+    "retrieved_at_utc": "2026-12-08T20:09:51.271144+00:00",
+    "status": 200,
+    "final_url": "https://www.ontariotobacco.ca/copy-of-resources",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "semantic_review/conflicts/sources/tobacco-board-forms.html",
+    "sha256": "23d4568fec8474b22f6ce52382963565a72c7662595f76f91f90dea9940bc92e",
+    "bytes": 563995,
+    "text_chars": 366,
+    "title": "Formshttps://www.ontariotobacco.ca/copy-of-resources  | ontariotobacco"
+  },
+  {
+    "id": "tobacco-board-licences",
+    "url": "https://www.ontariotobacco.ca/copy-of-curing-tobacco-pdf",
+    "retrieved_at_utc": "2026-12-08T20:09:56.487318+00:00",
+    "status": 200,
+    "final_url": "https://www.ontariotobacco.ca/copy-of-curing-tobacco-pdf",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "semantic_review/conflicts/sources/tobacco-board-licences.html",
+    "sha256": "6604f9910cadbbad3d0f668f6f43111967c062f34f8e13cd4901500a6b4ce8c2",
+    "bytes": 556754,
+    "text_chars": 402,
+    "title": "Licenses/Exportshttps://www.ontariotobacco.ca/copy-of-curing-tobacco-pdf  | ontariotobacco"
+  },
+  {
+    "id": "tobacco-exchange-history",
+    "url": "https://www.elgincounty.ca/ElginCounty/CulturalServices/Archives/tobacco/auction.html",
+    "retrieved_at_utc": "2026-12-08T20:09:56.488121+00:00",
+    "status": 200,
+    "final_url": "https://www.elgincounty.ca/ElginCounty/CulturalServices/Archives/tobacco/auction.html",
+    "content_type": "text/html",
+    "file": "semantic_review/conflicts/sources/tobacco-exchange-history.html",
+    "sha256": "226d1d04d20ccceada7e30b9ece47dc1a11c6f8397e994a88ab64cb1e7590578",
+    "bytes": 5718,
+    "text_chars": 3757,
+    "title": "Tobacco in Elgin - Auction Exchange"
+  },
+  {
+    "id": "tobacco-oag-2011",
+    "url": "https://publications.gc.ca/collections/collection_2012/bvg-oag/FA1-2011-2-3-eng.pdf",
+    "retrieved_at_utc": "2026-12-08T20:09:56.489216+00:00",
+    "status": "archive_interstitial_not_requested_pdf",
+    "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2012%2Fbvg-oag%2FFA1-2011-2-3-eng.pdf",
+    "content_type": "text/html; charset=utf-8",
+    "file": "semantic_review/conflicts/sources/tobacco-oag-2011.html",
+    "sha256": "b70765ddf29632e5e320cd68ce3dcbf594d36d718a4497362544fd7c7a36d6ee",
+    "bytes": 18527,
+    "text_chars": 794,
+    "title": "Information archivée dans le Web | Information Archived on the Web",
+    "content_warning": "HTTP 200 HTML acknowledgement page; this is not the Auditor General report. Do not treat it as preserved report content."
+  },
+  {
+    "id": "grisnich-scc-bulletin",
+    "url": "https://decisions.scc-csc.ca/scc-csc/bulletins/en/45/1/document.do",
+    "retrieved_at_utc": "2026-12-08T20:09:56.531028+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "daoust-judgment",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/2117/1/document.do",
+    "retrieved_at_utc": "2026-12-08T20:09:56.569039+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "whaling-judgment",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/13543/1/document.do",
+    "retrieved_at_utc": "2026-12-08T20:09:56.586400+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "thibodeau-judgment",
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/14418/1/document.do",
+    "retrieved_at_utc": "2026-12-08T20:10:00.087156+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "pension-current-survivor-guidance",
+    "url": "https://www.canada.ca/en/treasury-board-secretariat/services/pension-plan/plan-information/survivor-benefits-pension.html",
+    "retrieved_at_utc": "2026-12-08T20:10:00.102443+00:00",
+    "status": 200,
+    "final_url": "https://www.canada.ca/en/treasury-board-secretariat/services/pension-plan/plan-information/survivor-benefits-pension.html",
+    "content_type": "text/html;charset=utf-8",
+    "file": "semantic_review/conflicts/sources/pension-current-survivor-guidance.html",
+    "sha256": "f7c5376d1c36720890bd98de087c67e7c7823dbdaa03df8f81284e031f83c5de",
+    "bytes": 43204,
+    "text_chars": 17916,
+    "title": "Survivor benefits - Pension - Canada.ca"
+  },
+  {
+    "id": "pension-dnd-2023-gap-admission",
+    "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/regs-27-nov-2023/cfsr-amendments.html",
+    "retrieved_at_utc": "2026-12-08T20:10:00.149971+00:00",
+    "status": 200,
+    "final_url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/regs-27-nov-2023/cfsr-amendments.html",
+    "content_type": "text/html;charset=utf-8",
+    "file": "semantic_review/conflicts/sources/pension-dnd-2023-gap-admission.html",
+    "sha256": "3d125565a942f3373cf84542774b7b34676fb22eaa5c3ec58dfbffd818603f9b",
+    "bytes": 58862,
+    "text_chars": 31001,
+    "title": "Canadian Forces Superannuation Regulations (CFSR) Amendments - Canada.ca"
+  },
+  {
+    "id": "rcmp-information-commissioner-guidance",
+    "url": "https://www.oic-ci.gc.ca/en/information-commissioners-guidance/exemption-disclosure-personal-information-section-19",
+    "retrieved_at_utc": "2026-12-08T20:10:00.197994+00:00",
+    "status": 200,
+    "final_url": "https://www.oic-ci.gc.ca/en/information-commissioners-guidance/exemption-disclosure-personal-information-section-19",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "semantic_review/conflicts/sources/rcmp-information-commissioner-guidance.html",
+    "sha256": "ad3f9fb2d00a1bb9c254c79dd945b09d1bda5a25920f1d70a3c60fa4d6461bf3",
+    "bytes": 92148,
+    "text_chars": 26688,
+    "title": "Exemption from disclosure: personal information (section 19)"
+  }
+]

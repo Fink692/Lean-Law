@@ -1,0 +1,35 @@
+{
+  "scope": "Independent semantic investigation and peer review; frozen v1 unchanged",
+  "artifacts": [
+    {
+      "path": "semantic_review/conflicts/PEER_REVIEW.md",
+      "sha256": "ea18f4e493cc236f56197e516b4e496a73f3d69061f811097004157a8fabb965",
+      "bytes": 18610
+    },
+    {
+      "path": "semantic_review/conflicts/SOURCE_NOTES.md",
+      "sha256": "2c4f0662f87c781736d1421a3c04f0edb2ae09a80633a6a33ede0dac555207e7",
+      "bytes": 12587
+    },
+    {
+      "path": "semantic_review/conflicts/collect_evidence.py",
+      "sha256": "df1d77fbeccd5dfeba6b6ae4eb632f1bbc774cc2f84d8b8bca550b1bc4a0e528",
+      "bytes": 7734
+    },
+    {
+      "path": "semantic_review/conflicts/frozen-excerpts.json",
+      "sha256": "c483a5377b6149bcfcee4a71727f7b2bf5fc219a0b5baf8a11f319267fe23b45",
+      "bytes": 252115
+    },
+    {
+      "path": "semantic_review/conflicts/sources/manifest.json",
+      "sha256": "0bfa9d2597602af5c49cd49624578e2a4aa49d803cc0d2e07fdc3e8ff23d7698",
+      "bytes": 3806
+    },
+    {
+      "path": "semantic_review/conflicts/sources/independent-manifest.json",
+      "sha256": "9a5f955f08de90d5290de9a1db9a2b81586b591ac4b3a52ecc13096a8216652c",
+      "bytes": 7410
+    }
+  ]
+}
