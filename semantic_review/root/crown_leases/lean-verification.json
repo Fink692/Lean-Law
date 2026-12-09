@@ -1,0 +1,65 @@
+{
+  "source": "root/crown_leases/CrownLeaseRoutes.lean",
+  "source_sha256": "36d6607c9ecee5bd7ee0a79c4c7bb7b078881c190f1cf0811cc0f7c5bad763f0",
+  "exit_code": 0,
+  "theorem_count": 10,
+  "log": ".verification/logs/root/crown_leases/CrownLeaseRoutes.log",
+  "log_sha256": "928e828a952eddd8f6d274a721ca96dc7ef0d0b4da269772b548a7b8d13bddf2",
+  "declarations": [
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.valueDoesNotFillTheLeaseRoute",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.oneDollarDispositionHasARoute",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.oneDollarLeaseLacksThatRoute",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.gicApprovalResolvesLeaseGate",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.specificStatutoryPowerResolvesLeaseGate",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.exemptionResolvesLeaseGate",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairSuppliesMissingRoute",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsUpperLimit",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsRiskCondition",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsPlanCondition",
+      "axioms": []
+    }
+  ],
+  "status": "passed",
+  "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "command": "lean CrownLeaseRoutes.lean",
+  "output": [
+    "'CanadaLaw.SemanticReview.CrownLeases.valueDoesNotFillTheLeaseRoute' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.oneDollarDispositionHasARoute' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.oneDollarLeaseLacksThatRoute' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.gicApprovalResolvesLeaseGate' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.specificStatutoryPowerResolvesLeaseGate' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.exemptionResolvesLeaseGate' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairSuppliesMissingRoute' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsUpperLimit' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsRiskCondition' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.CrownLeases.illustrativeRepairRetainsPlanCondition' does not depend on any axioms"
+  ]
+}

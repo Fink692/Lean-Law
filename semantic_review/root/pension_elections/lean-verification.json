@@ -1,0 +1,68 @@
+{
+  "source": "root/pension_elections/PensionElection.lean",
+  "source_sha256": "548a2f168b38bc895568f129316e696f7f8b327ee2e2dc82b81343c5a35c1a93",
+  "exit_code": 0,
+  "theorem_count": 10,
+  "log": ".verification/logs/root/pension_elections/PensionElection.log",
+  "log_sha256": "e04317fab7231e2525b1711b37db616ea4b9bd0a9b5f1177becce11514f97c8d",
+  "declarations": [
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.originalRelationshipBranchHasNoGap",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.expandedBranchExposesOneGap",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.oneYearCommonLawRelationshipIsStatutorilyIncluded",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.unmarriedPartnerCannotTruthfullySupplyEitherMarriageProof",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.missingCertificateSubstituteDoesNotSupplyAMissingMarriage",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.marriedCasePassesThisEvidenceGate",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.underOneYearIsNotAnEligibleMissingBranch",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairClosesThisGap",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnderOneYear",
+      "axioms": []
+    },
+    {
+      "name": "CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnrelatedPerson",
+      "axioms": []
+    }
+  ],
+  "status": "passed",
+  "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "command": "lean PensionElection.lean",
+  "output": [
+    "[]",
+    "[CanadaLaw.SemanticReview.PensionElection.Relationship.unmarriedCommonLawAtLeastOneYear]",
+    "[]",
+    "'CanadaLaw.SemanticReview.PensionElection.originalRelationshipBranchHasNoGap' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.expandedBranchExposesOneGap' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.oneYearCommonLawRelationshipIsStatutorilyIncluded' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.unmarriedPartnerCannotTruthfullySupplyEitherMarriageProof' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.missingCertificateSubstituteDoesNotSupplyAMissingMarriage' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.marriedCasePassesThisEvidenceGate' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.underOneYearIsNotAnEligibleMissingBranch' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.illustrativeRepairClosesThisGap' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnderOneYear' does not depend on any axioms",
+    "'CanadaLaw.SemanticReview.PensionElection.illustrativeRepairDoesNotAdmitUnrelatedPerson' does not depend on any axioms"
+  ]
+}
