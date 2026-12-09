@@ -1,0 +1,83 @@
+{
+  "schema": "canada-law-semantic-review-model-verification/v1",
+  "status": "passed",
+  "verified_at_utc": "2026-12-08T20:21:24.733062+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "proof_count": 19,
+  "named_declarations": [
+    "SemanticReview.Numeric.TrailerDormancy.englishSourceYear",
+    "SemanticReview.Numeric.TrailerDormancy.frenchSourceYear",
+    "SemanticReview.Numeric.TrailerDormancy.selectedSourceYearsDiffer",
+    "SemanticReview.Numeric.TrailerDormancy.raw2020Witness",
+    "SemanticReview.Numeric.TrailerDormancy.common2021Feasible",
+    "SemanticReview.Numeric.TrailerDormancy.raw2021Equivalent",
+    "SemanticReview.Numeric.TrailerDormancy.suspensionRemovesSelectedBreach",
+    "SemanticReview.Numeric.HistoricalEV.countMultiplierExact",
+    "SemanticReview.Numeric.HistoricalEV.electricNumeratorsZero",
+    "SemanticReview.Numeric.HistoricalEV.averageDenominatorsPositive",
+    "SemanticReview.Numeric.HistoricalEV.homogeneousStandard",
+    "SemanticReview.Numeric.HistoricalEV.oldFormulaExact",
+    "SemanticReview.Numeric.HistoricalEV.correctedFormulaExact",
+    "SemanticReview.Numeric.HistoricalEV.correctionHasMultiplierEffect",
+    "SemanticReview.Numeric.HistoricalEV.correctedCreditsStrictlyGreater",
+    "SemanticReview.Numeric.HistoricalEV.zeroAverageCannotChangeOldResult",
+    "SemanticReview.Numeric.OBPSUnresolved.zeroReportUndefined",
+    "SemanticReview.Numeric.OBPSUnresolved.positiveReportDefined",
+    "SemanticReview.Numeric.OBPSUnresolved.omittedTenThousandWitness"
+  ],
+  "axioms_found": [
+    "Quot.sound",
+    "propext"
+  ],
+  "module_count": 2,
+  "modules": [
+    {
+      "module": "SelectedSources",
+      "exit_code": 0,
+      "source_sha256": "39837f272a766982483bed27ee08ec3964b673e0cc48691491613f511f8dffa5"
+    },
+    {
+      "module": "ReviewModels",
+      "exit_code": 0,
+      "source_sha256": "926d1d908b3cb808877647b16a04b09548461bec15f08dbef374a8ea053e7a6b"
+    }
+  ],
+  "selected_node_count": 38,
+  "database_sha256": "feefda37dd3b9814a52da7e4538755577caa2c15c85cd78fceb0f382b945b076",
+  "corpus_manifest_sha256": "3cd79fb1dfe4c2d8e5f9d526d789c855c53cd34c6e6a99e66676dfa462580d3f",
+  "source_binding_sha256": "b84bf44aa5f97c6494236e60fb94a28e6336f68f6bf7a5ac11bbfa48c87bef89",
+  "source_sha256": {
+    "semantic_review/numeric/lean/SelectedSources.lean": "39837f272a766982483bed27ee08ec3964b673e0cc48691491613f511f8dffa5",
+    "semantic_review/numeric/lean/ReviewModels.lean": "926d1d908b3cb808877647b16a04b09548461bec15f08dbef374a8ea053e7a6b",
+    "semantic_review/numeric/verify_models.py": "f1956719b08c8c4de3bd045885aabe512cba047057cffa520f4b804e639d45d4"
+  },
+  "official_evidence_sha256": {
+    "semantic_review/numeric/evidence/trailers-2018-amendment-eng.html": "c35cbd58f02c8db7c35ac059d28ce0a37739f106c08743faf759f4cbb81e1165",
+    "semantic_review/numeric/evidence/trailers-2018-amendment-fra.html": "0d0ba319f8afc84c257b2c6147b81b44113c761254cc161f8269bde5b1eb6603",
+    "semantic_review/numeric/evidence/trailers-2026-interim-order.html": "d5ba56276ff809b86faccda64508a124fd9024e1dd6d82a12b7e6c375045e088",
+    "semantic_review/numeric/evidence/trailers-2026-approval.html": "b68c484395191c5df06e5b4c15c926b7d7738f4157cddafc99d6897bc4c835c1",
+    "semantic_review/numeric/evidence/ev-2023-permanent-correction.html": "1a4a18a55afcef064fb6cec1c690a484d72b12d069a8763b31a0dfcde4b6e36a",
+    "semantic_review/numeric/evidence/ev-2020-interim-order.html": "6c32ffe300766eb3564df07654fc22a24d3cd9080127e75e9a98896e892cfb07",
+    "semantic_review/numeric/evidence/ev-2020-approval-admission.html": "8f3f84adccb6a538908ffcdbba3aa9ea29cb3787f5556b68f8e036ede2b5d4a3",
+    "semantic_review/numeric/evidence/ev-2021-evaluation-admission.html": "1402c620deda7a34a7940414b4de1534131d7bbd7d701ad5fa50c13d0fc85e25",
+    "semantic_review/numeric/evidence/obps-verification-guidance.html": "a36599b5f46ccf4b0faed3f3686d65c84bf83c9548f15623e0b21509e2a1abff",
+    "semantic_review/numeric/evidence/obps-2023-amendment.html": "dfeeea4a3aa9db5a70f743807a92b8fbdb127ad663149bcb3ad50a8de2b9b9f1",
+    "semantic_review/numeric/evidence/ev-2014-original-amendment.html": "dace2c56d793ea3bf738a965afd2cf0901341900ffccbc4fc5d7120b06c02482",
+    "semantic_review/numeric/evidence/ev-2014-original-gazette.pdf": "8f19377f8443761f40d5ee5f23c2082c6e30e5d8cbf891a0e7a9bd3b55db4d89"
+  },
+  "compiler_log_sha256": "f094dc8fdcfcdb2e0f99eaecdad985476c1d20c7b6082e534c4b65b93024a2fd",
+  "elapsed_seconds": 2.891,
+  "classification": {
+    "HistoricalEV": "known_historical_corrected_error_positive_control",
+    "TrailerDormancy": "source_confirmed_dormant_text_discrepancy_negative_control",
+    "OBPSUnresolved": "partial_division_domain_candidate_not_confirmed_legal_error"
+  },
+  "legal_error_proved_for_current_law": false,
+  "limitations": [
+    "Manual selected semantic interpretation; no proof of full legal meaning.",
+    "No current contradictory-duty finding follows from these declarations.",
+    "The EV fleet is hypothetical; no actual manufacturer loss is asserted.",
+    "Trailer suspension is a source-reviewed assumption, not derived from the corpus snapshot.",
+    "OBPS incorporated ISO standards and legal treatment of zero reports remain unresolved."
+  ]
+}

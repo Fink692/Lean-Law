@@ -1,0 +1,86 @@
+[
+  {
+    "node_id": 216672,
+    "citation": "112(2.3)",
+    "own_text": "No deduction may be made under subsection (1) or (2) or 138(6) in computing the taxable income of a particular corporation in respect of a dividend received on a share of the capital stock of a corporation where there is, in respect of the share, a dividend rental arrangement of the particular corporation, a partnership of which the particular corporation is directly or indirectly a member or a trust under which the particular corporation is a beneficiary.",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297135\", \"{http://justice.gc.ca/lims}id\": \"297135\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[10]"
+  },
+  {
+    "node_id": 216677,
+    "citation": "112(2.4)",
+    "own_text": "No deduction may be made under subsection 112(1) or 112(2) or subsection 138(6) in computing the taxable income of a particular corporation in respect of a dividend received on a share (in this subsection referred to as the “subject share”), other than an exempt share, of the capital stock of another corporation where",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297175\", \"{http://justice.gc.ca/lims}id\": \"297175\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]"
+  },
+  {
+    "node_id": 216678,
+    "citation": "112(2.4)(a)",
+    "own_text": "any person or partnership was obligated, either absolutely or contingently, to effect an undertaking, including any guarantee, covenant or agreement to purchase or repurchase the subject share, under which an investor is entitled, either immediately or in the future, to receive or obtain any amount or benefit for the purpose of reducing the impact, in whole or in part, of any loss that an investor may sustain by virtue of the ownership, holding or disposition of the subject share, and any property is used, in whole or in part, either directly or indirectly in any manner whatever, to secure the undertaking; or",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297177\", \"{http://justice.gc.ca/lims}id\": \"297177\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[1]"
+  },
+  {
+    "node_id": 216679,
+    "citation": "112(2.4)(b)",
+    "own_text": "the consideration for which the subject share was issued or any other property received, either directly or indirectly, by an issuer from an investor, or any property substituted therefor, is or includes where that obligation or right was acquired by the issuer as part of a transaction or event or a series of transactions or events that included the issuance or acquisition of the subject share, or a share for which the subject share was substituted.",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297178\", \"{http://justice.gc.ca/lims}id\": \"297178\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]"
+  },
+  {
+    "node_id": 216680,
+    "citation": "112(2.4)(b)(i)",
+    "own_text": "an obligation of an investor to make payments that are required to be included, in whole or in part, in computing the income of the issuer, other than an obligation of a corporation that, immediately before the subject share was issued, would be related to the corporation that issued the subject share if this Act were read without reference to paragraph 251(5)(b), or",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297179\", \"{http://justice.gc.ca/lims}id\": \"297179\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]/Subparagraph[1]"
+  },
+  {
+    "node_id": 216681,
+    "citation": "112(2.4)(b)(ii)",
+    "own_text": "any right to receive payments that are required to be included, in whole or in part, in computing the income of the issuer where that right is held on condition that it or property substituted therefor may revert or pass to an investor or a person or partnership to be determined by an investor,",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"297180\", \"{http://justice.gc.ca/lims}id\": \"297180\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]/Subparagraph[2]"
+  },
+  {
+    "node_id": 1025633,
+    "citation": "112(2.3)",
+    "own_text": "Aucune déduction ne peut être faite en application des paragraphes (1) ou (2) ou 138(6) dans le calcul du revenu imposable d’une société donnée à l’égard d’un dividende reçu sur une action du capital-actions d’une société s’il existe, relativement à l’action, un mécanisme de transfert de dividendes de la société donnée, d’une fiducie dont la société donnée est bénéficiaire ou d’une société de personnes dont la société donnée est, directement ou indirectement, un associé.",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289699\", \"{http://justice.gc.ca/lims}id\": \"289699\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[10]"
+  },
+  {
+    "node_id": 1025638,
+    "citation": "112(2.4)",
+    "own_text": "Aucune déduction ne peut être faite en application des paragraphes (1) ou (2) ou 138(6) dans le calcul du revenu imposable d’une société investisseuse à l’égard d’un dividende reçu sur une action d’une autre société qui est la société émettrice — sauf s’il s’agit d’une action exclue — dans les cas suivants :",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289739\", \"{http://justice.gc.ca/lims}id\": \"289739\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]"
+  },
+  {
+    "node_id": 1025639,
+    "citation": "112(2.4)(a)",
+    "own_text": "une personne ou société de personnes a l’obligation, absolue ou conditionnelle, d’exécuter un engagement — notamment une garantie, un accord ou une convention d’achat ou de rachat de l’action — par lequel un investisseur a un droit, immédiat ou futur, de recevoir un montant ou d’obtenir un avantage afin de réduire ou supprimer l’effet d’une perte qu’un investisseur peut subir du fait qu’il est propriétaire ou détenteur de l’action ou qu’il en dispose, et un bien sert, en totalité ou en partie, directement ou indirectement, de quelque manière que ce soit, à garantir l’exécution de cet engagement;",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289741\", \"{http://justice.gc.ca/lims}id\": \"289741\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[1]"
+  },
+  {
+    "node_id": 1025640,
+    "citation": "112(2.4)(b)",
+    "own_text": "la contrepartie pour laquelle l’action est émise ou un autre bien reçu, directement ou indirectement, d’un investisseur par un émetteur ou encore un bien substitué à la contrepartie ou à l’autre bien, comprend une obligation ou un droit visés aux sous-alinéas (i) et (ii) si cette obligation est contractée, ou ce droit acquis, par l’émetteur dans le cadre d’une opération, d’un événement ou d’une série d’opérations ou d’événements qui comprennent l’émission ou l’acquisition de l’action ou d’une action y substituée :",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289742\", \"{http://justice.gc.ca/lims}id\": \"289742\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]"
+  },
+  {
+    "node_id": 1025641,
+    "citation": "112(2.4)(b)(i)",
+    "own_text": "l’obligation d’un investisseur de faire des versements à inclure, en totalité ou en partie, dans le calcul du revenu de l’émetteur — à l’exception de l’obligation d’une société qui, juste avant l’émission de l’action, serait liée à la société émettrice compte non tenu l’alinéa 251(1)b) —,",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289743\", \"{http://justice.gc.ca/lims}id\": \"289743\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]/Subparagraph[1]"
+  },
+  {
+    "node_id": 1025642,
+    "citation": "112(2.4)(b)(ii)",
+    "own_text": "un droit de recevoir des versements à inclure, en totalité ou en partie, dans le calcul du revenu de l’émetteur, si ce droit est détenu sous condition qu’il — ou un bien y substitué — puisse revenir ou passer à un investisseur ou à une personne ou société de personnes qu’un investisseur indique.",
+    "attributes_json": "{\"{http://justice.gc.ca/lims}inforce-start-date\": \"2018-12-13\", \"{http://justice.gc.ca/lims}fid\": \"289744\", \"{http://justice.gc.ca/lims}id\": \"289744\"}",
+    "source_xpath": "/Statute[1]/Body[1]/Section[236]/Subsection[15]/Paragraph[2]/Subparagraph[2]"
+  }
+]

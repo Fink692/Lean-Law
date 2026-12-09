@@ -1,0 +1,72 @@
+{
+  "schema": "canada-law-tax112-model-verification/v1",
+  "status": "passed",
+  "verified_at_utc": "2026-12-08T20:21:29.768792+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "proof_count": 15,
+  "named_declarations": [
+    "Tax112Review.englishReferenceBoundToImportedText",
+    "Tax112Review.frenchReferenceBoundToImportedText",
+    "Tax112Review.sameProvisionDifferentLiteralTargets",
+    "Tax112Review.witnessHasValidShareCounts",
+    "Tax112Review.optionWitnessHasNoActualButHasDeemedControl",
+    "Tax112Review.relatedObligationExceptionsDiffer",
+    "Tax112Review.selectedLiteralDenialPredicatesDiffer",
+    "Tax112Review.antiAvoidanceOverrideRemovesWitnessDifference",
+    "Tax112Review.absenceOf11225ScopeRemovesWitnessDifference",
+    "Tax112Review.genuinelyRelatedCompaniesAgreeInThisModel",
+    "Tax112Review.noOptionAndNoRelationshipAgreeInThisModel",
+    "Tax112Review.statutoryOptionContingencyExceptionRemovesWitnessDifference",
+    "Tax112Review.exemptShareRemovesWitnessDifference",
+    "Tax112Review.independentSecuredUndertakingRemovesWitnessDifference",
+    "Tax112Review.unknownTextIsNotAssignedAMeaning"
+  ],
+  "axioms_found": [],
+  "module_count": 2,
+  "modules": [
+    {
+      "module": "Tax112Sources",
+      "exit_code": 0,
+      "source_sha256": "dc0b16906356b957b6df9022581872cef53afe97f42bf6cea9217c4f8c8d378a"
+    },
+    {
+      "module": "Tax112Model",
+      "exit_code": 0,
+      "source_sha256": "074a5428320b50d02e92480fed1ba5c03ca28b866f12307b8bb20d596849a849"
+    }
+  ],
+  "selected_node_count": 30,
+  "database_sha256": "feefda37dd3b9814a52da7e4538755577caa2c15c85cd78fceb0f382b945b076",
+  "corpus_manifest_sha256": "3cd79fb1dfe4c2d8e5f9d526d789c855c53cd34c6e6a99e66676dfa462580d3f",
+  "source_binding_sha256": "c33c0686a518ab7385bac23f8e0d1e09190bb5fbaf90a6d7f7abbf28a51a865d",
+  "source_sha256": {
+    "semantic_review/numeric/tax112/lean/Tax112Sources.lean": "dc0b16906356b957b6df9022581872cef53afe97f42bf6cea9217c4f8c8d378a",
+    "semantic_review/numeric/tax112/lean/Tax112Model.lean": "074a5428320b50d02e92480fed1ba5c03ca28b866f12307b8bb20d596849a849",
+    "semantic_review/numeric/tax112/verify_models.py": "21fcbf2b64cbf609c04277705ee6869486b86b71821bc2aea5a51b3a9f6bbb32"
+  },
+  "official_evidence_sha256": {
+    "semantic_review/numeric/tax112/evidence/draft-1991-fra.pdf": "3d40ac13e4f445c3bbf4d6c3957c53a34c5ea13353d5db61b812ec6793cf8cf5",
+    "semantic_review/numeric/tax112/evidence/consolidated-112-fra.html": "fab33b80f0ab739dc3e0e5bcde9cb4903cfe58f1e9c6b0677f615380a538a557",
+    "semantic_review/numeric/tax112/evidence/consolidated-112-eng.html": "02f696ed4c59642244e52e202b3e08584439b0131a3d02a9c6f065d16c844c64",
+    "semantic_review/numeric/tax112/evidence/consolidated-251-eng.html": "34fd412f89b8605478b47fb831df13eb462ecc66f5fb03768db44f5b977a274e",
+    "semantic_review/numeric/tax112/evidence/statutes-1991-vol3.pdf": "6f11f0361555201c595e4677906b771f8f92e8a53f9f85fe56ab35dce15b147d",
+    "semantic_review/numeric/tax112/evidence/statutes-1994-vol1.pdf": "f38046a540c0f024a4cf2cba11aa904e54dc9ecff32aee59de1439ac9d94db19",
+    "semantic_review/numeric/tax112/evidence/technical-notes-1987-fra.pdf": "0abddd3623215f00ccecadbc0d70706df9be0c0466c81a060f8b3a7b8f54c2db",
+    "semantic_review/numeric/tax112/evidence/cra-related-persons-folio.html": "c8911cb54498bed91b7cd7340814764b9131042fcdfe64fa10cc042dde0b288b"
+  },
+  "compiler_log_sha256": "59138e235e5ef132b90685dee7bff86b01ee20bf0dff03598f64aeae12f75dc0",
+  "elapsed_seconds": 4.981,
+  "classification": "source_confirmed_enacted_bilingual_cross_reference_discrepancy_with_conditional_literal_model",
+  "case_sha256": "dc98e5834c05a0256d61e7c81216ab5cd165f51dfdbb23c206f55f1c12e808dd",
+  "review_sha256": "0f162006fcea455df091abee1b050e1dfbd8aafd469df8899d33986fd2feb710",
+  "source_defect_confirmed": true,
+  "legal_tax_liability_determined": false,
+  "limitations": [
+    "The 15 declarations concern a manually selected model, not the entire Income Tax Act.",
+    "The two language versions have equal legal authority and must be interpreted together.",
+    "The option witness is constructed; no actual taxpayer, tax saving or available loophole is asserted.",
+    "The 112(2.5) comparison and absence of a 112(2.9) avoidance-purpose finding are explicit assumptions.",
+    "No opinion is given on general anti-avoidance, other deduction limitations, or judicial resolution.",
+    "The earliest enacted occurrence verified here is 1991; first-ever introduction is not established."
+  ]
+}

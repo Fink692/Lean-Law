@@ -1,0 +1,40 @@
+{
+  "classification": "unreviewed_lexical_candidates",
+  "candidates": [
+    {
+      "node_id": 135929,
+      "doc_id": "eng:act:E-15",
+      "citation": "68.4(4)(b)",
+      "match": "before 1991 or after 1992",
+      "context": "es, in respect of fuel that is purchased or imported by the carrier or trucker, as the case may be, before 1991 or after 1992;"
+    },
+    {
+      "node_id": 135930,
+      "doc_id": "eng:act:E-15",
+      "citation": "68.4(4)(c)",
+      "match": "before 1996 or after 1999",
+      "context": "where subsection (3.1) applies, in respect of fuel that is purchased or imported by the air carrier before 1996 or after 1999; or"
+    },
+    {
+      "node_id": 221353,
+      "doc_id": "eng:act:I-3.3",
+      "citation": "127.44(9)(b)(i)",
+      "match": "before 2022 or after 2040",
+      "context": "any amount in respect of an expenditure incurred by the taxpayer before 2022 or after 2040,"
+    },
+    {
+      "node_id": 419775,
+      "doc_id": "eng:regulation:C.R.C.,_c._945",
+      "citation": "7307(2)(a)",
+      "match": "before 1997 or after 2000",
+      "context": "after August 1989 and before 1997 or after 2000 and before 2024, is $300; and"
+    },
+    {
+      "node_id": 530300,
+      "doc_id": "eng:regulation:SOR-2005-151",
+      "citation": "4(1)(e)",
+      "match": "after 1999 to an RESP that was entered into before 1999",
+      "context": "in the case where the contribution is made after 1999 to an RESP that was entered into before 1999, the RESP complies at the time of the contribution with the conditions for registration set out in "
+    }
+  ]
+}
